@@ -1043,5 +1043,24 @@
    "turns": 4
   },
   "tokenSource": "transcript"
+ },
+ {
+  "date": "2026-12-01",
+  "deck": "summaries",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-12-01T01:45:28Z",
+  "finishedAt": "2026-12-01T01:50:02Z",
+  "durationSec": 274,
+  "searches": 0,
+  "stories": 59,
+  "tokens": {
+   "input": 14,
+   "output": 28293,
+   "cacheRead": 529224,
+   "cacheWrite": 83419,
+   "total": 640950,
+   "turns": 7
+  },
+  "tokenSource": "transcript"
  }
 ]
