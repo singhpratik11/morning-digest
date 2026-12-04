@@ -1,24 +1,51 @@
 {
- "date": "2026-12-04",
- "builtAt": "2026-12-04 07:27 IST",
+ "date": "2026-12-05",
+ "builtAt": "2026-12-05 05:26 IST",
  "items": [
   {
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "headline": "Five killed in explosion at Russian nuclear centre, officials say",
    "source": "BBC World",
-   "blurb": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "text": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill. In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption and endangering national security. Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers. Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss. In an interview during the hearing, Trump told the New York Times that he still supported Huang, but he could \"very easily change my mind\" in the coming days. Senators asked repeatedly about Alice Huang, with whom he had an extramarital affair and who US officials have accused of having links to Chinese intelligence."
+   "blurb": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "text": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said. They insisted there was no cause for concern after the incident on Thursday evening. The centre said \"powder charge\" had self-detonated in a part of the facility where regular ammunition was being produced. It had earlier spoken of \"serious consequences\" resulting from scheduled maintenance at one of its non-nuclear production sites, but said there was \"no threat to people or the environment\" and the \"consequences had been cleaned up\". The centre in the Nizhny Novgorod region, 370km (230 miles) south-east of Moscow, is used for Russian nuclear weapons research and development. Sarov is considered to be the birthplace of the Soviet atomic bomb, and the centre belongs to the All-Russian Scientific Research Institute of Experimental Physics (VNIIEF) - part of Russia's state nuclear corporation Rosatom. As a closed town, access to Sarov is restricted, so detailed information of what happened is very difficult to confirm and information is limited to official statements. The Russian emergency situations"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Salvadorans join Haitian forces to retake strategic sites from gangs",
+   "headline": "Four children among 23 migrants found dead after boat sinks off Tunisia",
    "source": "Al Jazeera",
-   "blurb": "Haitian and El Salvadoran troops have retaken key sites in a gang-controlled area near Port-au-Prince.",
-   "text": "Haitian security forces, backed by Salvadoran troops, have retaken a power plant and Coast Guard headquarters in the gang-controlled area of Carrefour, near Port-au-Prince."
+   "blurb": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+   "text": "At least 23 migrants, including four children from sub-Saharan African countries, have died after their boat sank off Tunisia’s eastern coast. Tunisian authorities rescued at least 14 other people from the boat on Friday, with search operations continuing into the night, a government spokesperson told the AFP news agency. All the migrants were of sub-Saharan African origin, said Walid Chatbri, spokesperson for the public prosecutor’s office in the Tunisian city of Mahdia. Local broadcaster Radio Monastir said the boat had departed from the coast of Maloulch near Mahdia. The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean Sea. The International Organization for Migration (IOM) has recorded tens of thousands of migrant deaths and disappearances in the Mediterranean Sea since its Missing Migrants Project began in 2014. So far this year, more than 2,000 people have been recorded dead or missing in the Mediterranean Sea. Tunisia, whose coast is some 145 kilometres (90 miles) from the Italian island of Lampedusa, is a key departure point for thousands of African migrants seeking to reach Europe by sea"
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+   "deck": "news",
+   "section": "World",
+   "headline": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+   "source": "Guardian",
+   "blurb": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.",
+   "text": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies. Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to the wildlife authorities . He has not been charged to date and has made no comment on his arrest. Heath has stepped down from his role as the chief executive of Ol Pejeta Conservancy while investigations are carried out, the wildlife sanctuary’s board said on Tuesday. The arrest came at a sensitive moment for Ol Pejeta, as the conservancy announced on 12 November the deaths of 17 black rhinos this year, triggering an audit of its rhino management programme. Ol Pejeta, in Laikipia county, is known for"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "source": "BBC World",
+   "blurb": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "text": "US President Donald Trump has issued a strong defence of Jensen Huang, the morning after the Nvidia boss was grilled by several lawmakers in Congress. He said that after watching Huang's hearing with the Senate banking committee on Thursday, he saw \"nothing criminal, certainly\", adding \"I'd hate to see what would happen to Nvidia without him\". The president made the comments outside the White House on his way to Arizona to visit a manufacturing plant for chips, which he called \"the most powerful weapon in the world\". His support for Huang clashes with the criticism from lawmakers on Capitol Hill, where senators from across the aisle accused the tech boss of recklessly risking national security. Huang's appearance in Congress on Thursday was his second congressional hearing this week, after a private closed-door meeting in the House of Representatives on Tuesday. He was summoned by lawmakers to answer questions about his affair with Alice Huang, a suspected Chinese spy, and what role their relationship might have played in China receiving Nvidia's most advanced chips, despite export controls. Huang said on Thursday"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+   "source": "Al Jazeera",
+   "blurb": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+   "text": ""
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
@@ -30,22 +57,22 @@
    "text": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. During the hearing on Tuesday, Ojukwu was “coughing, and barely able to stand or speak loudly”, according to a report in the Nigerian newspaper Premium Times. Witnesses told the Guardian he was left lying on the floor until the session ended before security took him away. The arrest of the journalists has drawn condemnation from opposition politicians, pro-democracy activists and international press organisations. In a statement on Wednesday , the Committee to Protect Journalists (CPJ) urged Nigerian authorities to immediately drop all charges and “stop weaponising the Cybercrimes Act to criminalise journalism”. Oluseun Onigbinde, a co-founder of BudgIT, a civic"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Carney abandons 2030 climate target as his major projects bill advances",
+   "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "source": "BBC World",
-   "blurb": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-   "text": "Prime Minister Mark Carney has said that Canada will not meet its 2030 climate targets, calling them \"well-intentioned\" but not suitable for current challenges. \"We don't get to where we need to be by simply banning gas powered cars or by raising costs for Canadian families and businesses,\" Carney said in a YouTube address on Thursday. Instead, he said Canada will focus on working towards a \"sustainable economy\" by supporting an energy transition away from fossil fuels. His remarks came the same day his government narrowly passed a controversial bill in the House that would fast-track major projects like pipelines, but which critics say undermines environmental regulations. Carney said on Thursday after the vote that Bill C-39 is \"the thing that's going to make the biggest difference to economic growth over the medium term\". The bill, which is now headed to the Senate, proposes an accelerated, one-year federal approval review timeline for projects in certain regions deemed to be in the nation's interest. It also includes a clause that spells out how the federal government can intervene in some labour"
+   "blurb": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+   "text": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information. Bolton, 78, who served as national security adviser during President Donald Trump's first presidential term but was fired in 2019, pleaded guilty in June as part of an agreement with prosecutors. This sentence is on top of a previously agreed $2.25m (£1.73m) fine. Bolton was accused of sending diary-style reflections of his time at the White House - which contained top-secret information - to his wife and daughter using non-governmental accounts. The judge who oversaw the sentencing, Theodore Chuang, said Bolton \"absolutely should have known better\" than to have mishandled classified information. Judge Chuang specifically noted that Bolton quickly used the classified information in a book after he left his role, calling it \"problematic\". He acknowledged Bolton's offence was not as serious as similar cases involving high ranking government officials who got lenient sentences. Conversely, other lower level government employees had received much harsher sentences, he noted. The judge said the sentence was for \"a serious mistake in the broader context of otherwise"
   },
   {
-   "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Trump issues 63 pardons and commutations, White House says",
+   "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
    "source": "Al Jazeera",
-   "blurb": "The Republican leader has issued the highest number of pardons since President Bill Clinton during his second term.",
-   "text": "United States President Donald Trump has reportedly granted acts of clemency to 63 people, including individuals convicted of drug-related charges and violations of the Clean Air Act. Thursday’s total adds to a record-setting term for acts of clemency. Such acts can include commutations — swapping a lesser penalty for someone’s sentence — or pardons, by which the government forgives, though does not erase, a crime. Not since the administration of Democrat Bill Clinton have so many pardons been awarded. Before Thursday’s announcement, Trump had granted roughly 220 pardons in his second term so far. Trump’s second-term pardons have already exceeded the total from his first term, 144. An unnamed White House official confirmed to US media the 63 additional acts of clemency, which have yet to be outlined on the government website for the Office of the US Pardon Attorney. The official named two of the people receiving pardons. One was Chris Young, who was convicted in 2014 on drug trafficking charges and given two life sentences. The other is Ferome Jason Brown, who served a 44-month sentence for trying"
+   "blurb": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+   "text": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty to mishandling classified information, including details of covert US operations and foreign adversaries’ military plans."
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
@@ -57,319 +84,283 @@
    "text": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency I n the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5–10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. “This was the first universal suffrage election … so there wasn’t a lot of time to prepare,” said Demba Kandeh, a lecturer in journalism and digital media at the University of the Gambia. “It was a logistical"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
    "source": "BBC World",
-   "blurb": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "text": "At least five people were killed in a strike on a Kyiv shopping centre on Thursday morning, as Russia maintained its campaign of deadly daytime attacks on Ukraine. Kyiv Mayor Vitali Klitschko said the roof of the centre in the north-western Obolon district had been hit, a day after 25 people were killed across Ukraine - including 10 in the heart of the capital. President Volodymyr Zelensky condemned Wednesday's strikes as \"absolutely deliberate, brazen and vile Russian terror\". The volume of fast-moving, jet-powered drones and missiles has overwhelmed air defences and caused chaos and bloodshed in Kyiv, with residents sheltering in metro stations and struggling to move around the city. In Russia, one civilian was killed and another two were injured in a Ukrainian drone attack in the Belgorod region on Thursday, local authorities said. In the Russian-occupied Luhansk region of eastern Ukraine, two drivers were also killed in Ukrainian attacks, the Moscow-installed regional head Leonid Pasechnik was quoted as saying by Tass news agency. Another five people were injured. Russian President Vladimir Putin launched the full-scale invasion of Ukraine"
+   "blurb": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+   "text": "Aged just 28, the socialite had a glamorous social life, a wealthy partner, four young children and a massive fortune, said to be valued at as much as HK$300m (£30m; $38m). But behind the glossy photographs and apparent fairy tale was a much more troubling story. In February 2023, she was murdered in a gruesome manner that shocked Hong Kong. Parts of her body were found in two pots of soup - other parts in a refrigerator. A meat grinder and electric saws were also found near her remains in a small village house. On Friday, a court found her ex-husband, her former father-in-law and brother-in-law guilty of her murder. \"This wasn't just a murder, it was butchery,\" Deputy Judge Brian Keith said, describing the desecration of Abby's body as \"abominable\". Abby Choi was just 14 when she met her former husband, Alex Kwong. They were classmates at an international school in Hong Kong. The two fell in love and aged 18, Abby became pregnant and they later got married. Throughout the marriage, prosecutors alleged, Alex struggled to hold down"
   },
   {
-   "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Can Ghana turn its raw commodities into industrial wealth?",
-   "source": "Al Jazeera",
-   "blurb": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-   "text": "Accra, Ghana – Ghana is one of the world’s leading cocoa producers, yet much of the wealth generated from its beans is captured elsewhere, where they are processed into chocolate and other consumer products. According to Ghana’s 2027 Budget Statement, cocoa production reached 771,000 metric tonnes in the 2025/26 crop season as of August 2026. Africa accounts for about 70 percent of global cocoa production, but captures only a fraction of the wealth generated from processing and manufacturing. Through its Feed the Industry programme and related commodity-sector reforms, the government of President John Dramani Mahama is seeking to reduce dependence on raw commodity exports, expand domestic manufacturing and retain more of the income generated from the country’s agricultural resources. The strategy is taking shape across three important sectors: Rubber, cocoa and cashew. But expanding local processing will require more than factories. Manufacturers need reliable supplies of raw materials, investment and buyers for their products, while farmers want to ensure the changes will also improve their incomes. Ghana’s rubber industry offers an indication of the challenges the government is trying to"
-  },
-  {
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-   "deck": "news",
-   "section": "World",
-   "headline": "Ibrahim Mahama tops annual art power list for second consecutive year",
-   "source": "Guardian",
-   "blurb": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the…",
-   "text": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years. Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking of people who have shaped the art world last year. His retention of the top spot is only the second time in the list’s 25-year history that anyone has done so, and it is the first time an artist has held it consecutively. The only previous back-to-back No 1 was the collector François Pinault in 2006 and 2007, and the list’s repeat winners have otherwise been dealers and curators, with Damien Hirst the sole artist among them, topping the list in 2005 and 2008. ArtReview highlighted Mahama’s work building studios for others and grappling with"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "source": "BBC World",
-   "blurb": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-   "text": "Four Syrian military officers, including the naval chief, have been killed during an exercise at a naval base in Saudi Arabia, according to Syrian and Saudi authorities. Maj Gen Mohammed al-Saud and the other officers died \"while performing their duty during a joint training exercise\", Syrian Defence Minister Murhaf Abu Qasra said. He gave no details, but Syrian officials told Reuters news agency they were killed in a strike by Yemen's Houthi movement, which is fighting a war against Saudi-backed Yemeni pro-government forces and frequently launches missiles and drones at Saudi Arabia. The Houthis said recent attacks on two bases killed and injured Saudi officers and their \"reinforcements\". Last month, reports said Syria had deployed military advisers to Saudi Arabia and was considering whether to send thousands of troops to help the kingdom combat attacks by the Houthis, who are backed by Iran. The Syrian defence ministry said in a brief statement on Thursday that Syrian military personnel had overseen a number of events and training courses in Saudi Arabia since the signing of a defence co-operation agreement with Saudi"
-  },
-  {
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-srtcs-outsourced-workers-battle-odds-to-keep-the-wheels-moving/article71773625.ece",
+   "url": "https://www.thehindu.com/news/national/rajasthan/nhrc-issues-notice-to-rajasthan-govt-over-lack-of-accessible-toilets-ramps-in-schools-seeks-report/article71777279.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
+   "headline": "NHRC issues notice to Rajasthan govt. over lack of accessible toilets, ramps in schools; seeks report",
    "source": "The Hindu",
-   "blurb": "Inadequate wages, delayed statutory benefits and decades of uncertainty expose the vulnerabilities of nearly 8,500 outsourced workers in Andhra Pradesh State Road Transport Corporation. Their persistent demand for job security, regularisation, and an end to the contractor-driven system remains unaddressed, explains P.",
-   "text": "Every morning, Musagalla Chinnimmi takes her two grandsons to school, brings them home, drops them off at tuition, and picks them up later—moving through everyday motions in near silence. More than 10 days after 34-year-old outsourced worker Yerradoddi Bharati was killed in an accident at the Rayachoti bus depot in Kadapa district, Chinnimmi is still struggling to come to terms with the loss of her daughter. “Since then, she has barely spoken to anyone. Although she continues to go about her routine, her behaviour is worrying us,” says Bharati’s sister, Teja, expressing concern about her mother’s deteriorating health. A native of Vongimalla village in Veeraballe mandal of Kadapa district, Bharati was killed on the night of November 22, 2026, while working at the depot’s washing plant. An assistant mechanic, Narsimhulu, who was attempting to move a parked bus, reportedly pressed the accelerator instead of the brake, sending the vehicle crashing into Bharati and two other workers before hitting the depot’s compound wall. Bharati died on the spot, while the two others—Shaik Ismael, a parking driver, and M. Sudhakar, a washing"
+   "blurb": "The action came following reports which stated that around 58,781 students with disabilities are enrolled in 24,934 schools across the State while only 22.8% of them reportedly have accessible toilets",
+   "text": "The National Human Rights Commission (NHRC) on Friday (December 4, 2026) took suo motu cognisance of reports highlighting the lack of accessible toilets, ramps and handrails for children with disabilities in several schools across Rajasthan. It has issued notice to the BJP-led State government seeking an explanation in two weeks. The action came following reports which stated that around 58,781 students with disabilities are enrolled in 24,934 schools across the State while only 22.8% of them reportedly have accessible toilets. Ramps are available in 68.4% of schools, while only 35.4% have ramps equipped with handrails. The report further highlighted that 1,687 visually impaired students and 10,556 students who use wheelchairs face difficulties due to the absence of adequate accessibility infrastructure in schools. Taking note of the reported deficiencies, the Commission observed that, if the allegations are true, they raise serious concerns over human rights violations. It has issued a notice to the Chief Secretary of the Rajasthan government, seeking a detailed report on the matter within two weeks. The Commission also took note of the reported underutilisation of funds allocated"
   },
   {
-   "url": "https://www.ndtv.com/india-news/safe-comfortable-independent-how-mumbai-ahmedabad-bullet-bullet-train-stations-will-ensure-accessibility-12414974#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/assam-panel-suggests-shoot-at-sight-order-to-stop-bangladeshi-infiltration-12419745#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Safe, Comfortable, Independent: How Bullet Train Stations Will Ensure Accessibility",
+   "headline": "Assam Panel Suggests Shoot-At-Sight Order To Stop Bangladeshi Infiltration",
    "source": "NDTV",
-   "blurb": "In line with the Harmonised Guidelines and Standards for Universal Accessibility in India, 2021, project authorities have built barrier-free features into both the outer premises and interiors of the stations.",
+   "blurb": "The panel also recommended establishing permanent police stations and mobile outposts in vulnerable riverine areas, along with deploying sophisticated speedboats for effective patrolling.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/just-the-beginning-entire-sky-lies-ahead-for-you-pm-modis-promise-to-women-after-passage-of-delimitation-bill-101796347447427.html",
+   "url": "https://www.hindustantimes.com/india-news/sc-forms-5-judge-bench-to-examine-law-governing-appointment-of-election-commissioners-101796410593920.html",
    "deck": "news",
    "section": "India",
-   "headline": "‘Just the beginning, entire sky lies ahead for you’: PM Modi's promise to women after passage of delimitation bill",
+   "headline": "SC forms 5-judge bench to examine law governing appointment of election commissioners",
    "source": "Hindustan Times",
-   "blurb": "He defended the government’s efforts to build consensus, praised supporting parties and said the changes would advance women’s empowerment and development.",
-   "text": "India has scripted history with the passage of a clutch of bills that reserve 33% seats for women in an expanded Lok Sabha and the legislations would usher in the dawn of a new politics for the country, Prime Minister Narendra Modi said on Thursday. “I want to tell all women — this is just the beginning, the entire sky lies ahead for you. Women will get the opportunity to show their mettle and their partnership in decision making will increase,” Modi said, addressing Bharatiya Janata Party (BJP) workers at the party’s headquarters. “The laws made for women’s empowerment will give a new energy to democracy and the dream of a Viksit Bharat. I dedicate this to women and thank all the political parties who supported the women,” he said. During a sprawling 45-minute speech, Modi also lauded parties that supported the bills, criticised opposition parties as “parasites” and “anti-women”, said the bills would widen the social justice net and noted that an expanded Parliament would help expedite the push for development. The Prime Minister also announced that he would,"
+   "blurb": "The petitions challenge the 2023 law on the ground that the appointment mechanism it puts in place compromises the independence of ECI.",
+   "text": "The Supreme Court has constituted a five-judge bench to examine the constitutional validity of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023, with the matter scheduled to come up for hearing on December 8. The bench will be headed by Justice MM Sundresh and will also comprise justices Manoj Misra, Prasanna B Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya. The constitution of the larger bench follows a September 2026 decision by the Supreme Court to refer the batch of petitions challenging the legislation to a five-judge Constitution bench. On September 23, a bench of justices Dipankar Datta and Satish Chandra Sharma decided to make the reference, even though the two judges differed on whether it was necessary. Justice Datta held that a larger bench was unnecessary, underlining that the constitutional principles governing the independence and neutrality of the Election Commission of India (ECI) were already settled and that the validity of the law could be tested against this existing jurisprudence. He was particularly critical of the composition of the three-member"
   },
   {
-   "url": "https://www.thehindu.com/news/national/indian-ship-captain-crew-win-exceptional-bravery-awards-for-red-sea-rescue/article68392826.ece",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-highways-to-get-traffic-aid-posts-at-50-km-gaps-3d-mapping-of-accident-spots/article71778365.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
+   "headline": "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots",
    "source": "The Hindu",
-   "blurb": "Captain Brijesh Nambiar and the crew of the Indian Navy ship INS Visakhapatnam have been conferred a Letter of Commendation for their support to the oil tanker when in distress",
-   "text": "Navy’s Guided missile destroyer, INS Visakhapatnam, deployed in the Gulf of Aden responded to a distress call from MV Marlin Luanda on the night of 26 Jan 24., on Saturday. | Photo Credit: ANI Captain Avhilash Rawat and his crew of an oil tanker have been named among the winners of the International Maritime Organisation (IMO) 2024 Award for Exceptional Bravery at Sea for their “extraordinary courage” shown in a Red Sea rescue mission. Captain Rawat and his crew were declared winners by the IMO on July 10 for the \"determination and endurance\" demonstrated while coordinating firefighting and damage control efforts to combat a fire that broke out after an anti-ship missile reportedly fired by Iranian-backed Houthi rebels struck their vessel 'Marlin Luanda' earlier this year. Captain Brijesh Nambiar and the crew of the Indian Navy ship INS Visakhapatnam have been conferred a Letter of Commendation for their support to the oil tanker when in distress. No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats “On the evening of J26 January 2024,"
+   "blurb": "According to official figures, a total of 514 people were killed in 3,562 accidents reported between January 2025 and September 2026 in Kashmir",
+   "text": "A view of the Panthyal tunnel portal and approach road on National Highway-44 (NH-44), at Banihal, in Ramban. | Photo Credit: ANI Accident-prone and treacherous highways in Jammu and Kashmir are all set to get round-the-clock traffic aid posts at 50 kilometres intervals, officials said. They will also be equipped with 3D scanning and Geographic Information System (GIS) mapping to identify the causes of the accidents. These measures are part of the Jammu and Kashmir Causes and Analysis of Motor Vehicle Accidents and Way Amenities on Highways Scheme, 2026, notified by J&K Chief Minister Omar Abdullah on Friday (December 4, 2026). “It’s aimed at strengthening road safety, improving accident investigation mechanisms and developing essential amenities along highways,” a government spokesperson said. According to official figures, a total of 514 people were killed in 3,562 accidents reported between January 2025 and September 2026 in Kashmir. The scheme promises to set up 24x7 permanent Traffic Aid Posts at maximum intervals of 50 kilometres along National and State Highways “to ensure enhanced traffic management and prompt assistance to road users”. It proposes a"
   },
   {
-   "url": "https://www.ndtv.com/india-news/rahul-gandhi-hurt-by-dmks-delimitation-u-turn-mk-stalin-says-will-do-it-again-12414464#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/colourful-madan-mitra-leaves-behind-an-unmatched-swagger-12418882#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Rahul Gandhi \"Hurt\" By DMK's Delimitation U-Turn. MK Stalin Says \"Will Do It Again\"",
+   "headline": "Obituary: 'Colourful' Madan Mitra Leaves Behind An Unmatched Swagger",
    "source": "NDTV",
-   "blurb": "MK Stalin has accused Rahul Gandhi of targeting the DMK to cover up his own political failure.",
+   "blurb": "Madan Mitra wore his flamboyance proudly. In his own words, he was \"a colourful person\" who loved being the way he was.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/landmark-delimitation-linked-amendments-expand-political-map-open-the-doors-of-parliament-to-more-women-101796346425118.html",
+   "url": "https://www.hindustantimes.com/india-news/rajya-sabha-secretariat-requests-all-state-assemblies-to-ratify-womens-reservation-bill-union-minister-kiren-rijiju-101796408120567.html",
    "deck": "news",
    "section": "India",
-   "headline": "Landmark delimitation-linked amendments expand political map, to open Parliament’s doors to more women",
+   "headline": "Rajya Sabha Secretariat requests all state Assemblies to ratify women's reservation bill: Union Minister Kiren Rijiju",
    "source": "Hindustan Times",
-   "blurb": "Support from several opposition parties helped secure the special majority, while critics warn delimitation could shift political influence between regions.",
-   "text": "Parliament approved by a special majority on Thursday a package of three bills that expands the Lok Sabha and state assemblies, raises the share of states by 50% and implements 33% women’s quota, setting in motion a momentous overhaul of Indian democracy that will have far-reaching ramifications. The three linked bills passed the Rajya Sabha 177–65 as the National Democratic Alliance (NDA) garnered the support of the Dravida Munnetra Kazhagam , the Biju Janata Dal, the YSR Congress Party, the Bharat Rashtra Samithi and other smaller outfits. The development came two days after the bills passed the Lok Sabha 363–166, after backing from the DMK and the Nationalist Congress Party (Sharadchandra Pawar) and cross-voting by at least nine MPs of the INDIA bloc and independents. “This is the dawn of new politics. Women will now play a greater role in the framing of the policies to achieve the Viksit Bharat developed India goal,” Prime Minister Narendra Modi said, flanked by hundreds of women politicians and workers at the BJP headquarters in Delhi . “Today, the entire country saw the strength"
+   "blurb": "Article 368 of the Constitution states some amendments need ratification by at least half of the state legislatures before they can go to the President.",
+   "text": "Union Parliamentary Affairs Minister Kiren Rijiju on Friday said the Rajya Sabha Secretariat has asked state legislatures to ratify the Constitution (One Hundred and Thirty-second Amendment) Bill, 2026, which seeks to implement 33 per cent reservation for women in the Lok Sabha and state assemblies in 2029. Under Article 368 of the Constitution, certain constitutional amendments require ratification by at least half of the state legislatures before they can be presented to the President for assent. The amendment will become law only after the requisite number of state legislatures ratify it, and the President grants assent. \"After the Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 was passed by Lok Sabha and Rajya Sabha respectively on 1st and 3rd December, 2026, Rajya Sabha Secretariat has requested all State Legislatures for ratification of the above Bill by not less than one-half of the State Legislatures under the proviso to clause(2) of article 368 of the Constitution. \"After ratification of the Bill by the requisite number of state Legislatures, it would be presented by the Rajya Sabha Secretariat to the President for"
   },
   {
-   "url": "https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
+   "headline": "Rains, snowfall end prolonged dry spell in Kashmir",
    "source": "The Hindu",
-   "blurb": "Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district",
-   "text": "Vessels at the Strait of Hormuz, as seen from Musandam, Oman, November 3, 2026 | Photo Credit: Reuters A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026). Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya. The sailor’s family has decided to conduct Gandhar’s burial in Oman, citing delays in completing formalities, he said. The projectile hit, which triggered strong condemnation from India, destroyed the mechanised sailing vessel (MSV) and the consignment of dates it was carrying, said Akbar Ahmed Sumbhaniya, whose younger brother Jusab owns the vessel. No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats An MSV is a hybrid watercraft that retains traditional sailing rigs and hull designs (such as wooden cargo"
+   "blurb": "District Control Rooms have been set up in all 10 districts of Kashmir to help residents in case of any eventuality",
+   "text": "A visitor looks out over snow-covered trees and lamp posts amid fresh snowfall, in Gulmarg, Jammu and Kashmir,on December 4, 2026. | Photo Credit: PTI A fresh spell of snowfall in upper reaches of Kashmir on Friday (December 4, 2026) triggered an alert from the Jammu and Kashmir administration, which set up helplines to address any eventuality in the wake of inclement weather. The long anticipated wet spell hit Kashmir, which was enveloped by a veil of smog in the past weeks, in the morning. It has ended a prolonged spell of dry weather. Most plains in the Kashmir valley recorded rainfall, while the upper reaches, including tourist destinations of Gulmarg, Tosa Maidan and Sonamarg, recorded a moderate spell of snowfall. However, the snowfall resulted in the closure of the Mughal Road and Gurez road. In view of the prevailing inclement weather conditions, a public advisory was issued by the Kashmir division. It asked the general public “to remain vigilant and exercise caution”. District Control Rooms have been set up in all 10 districts of Kashmir to help residents in"
   },
   {
-   "url": "https://www.ndtv.com/india-news/madrasa-teacher-arrested-for-sexually-assaulting-minor-boys-in-keralam-12414753#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/rajya-sabha-asks-states-to-ratify-womens-reservation-bill-union-minister-kiren-rijiju-12419653#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Madrasa Teacher Arrested For Sexually Assaulting Minor Boys In Keralam",
+   "headline": "Rajya Sabha Asks States To Ratify Women's Reservation Bill: Minister",
    "source": "NDTV",
-   "blurb": "The arrested person was identified as Muhammad Junaid (27), a native of Thiruvegapura in Koppam, Palakkad district.",
+   "blurb": "The amendment will become law only after the requisite number of state legislatures ratify it, and the President grants assent.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/mcd-earmarks-869-vulnerable-sites-for-waste-dumping-100-day-campaign-from-dec-5-101796347480988.html",
+   "url": "https://www.hindustantimes.com/india-news/tamil-nadu-cm-vijay-offers-prayers-at-arunachaleswarar-temple-on-deepams-final-day-101796407619830.html",
    "deck": "news",
    "section": "India",
-   "headline": "MCD earmarks 869 vulnerable sites for waste dumping; 100-day campaign from Dec 5",
+   "headline": "Tamil Nadu CM Vijay offers prayers at Arunachaleswarar temple on Deepam's final day",
    "source": "Hindustan Times",
-   "blurb": "A specific timeline has been set for the campaign, and the necessary financial assistance and resources will also be provided to all zones",
-   "text": "The Municipal Corporation of Delhi (MCD) has identified a total of 869 garbage vulnerable points across all 12 zones of Delhi and a 100-day campaign will be started from December 5 onwards to institutionalize corrective measures and beautify these spaces, senior MCD functionaries said on Thursday. In a joint press conference, Mayor Pravesh Wahi and Commissioner Sanjeev Khirwar said that additional resources will be deployed to clear these areas and transform them into clean, attractive green spaces. “A specific timeline has been set for the campaign, and the necessary financial assistance and resources will also be provided to all zones,” the mayor said. He further stated that the 100-day special campaign has been divided into five phases. “During the first phase (Day 1 to Day 10), a photographic survey of all identified locations will be conducted, and responsibilities will be assigned to the concerned staff. In the second phase (Day 11 to Day 40), garbage and debris will be removed from these locations, followed by thorough cleaning,” mayor said. The third phase (Day 41 to Day 70) will focus on"
+   "blurb": "Tamil Nadu Chief Minister C Joseph Vijay offered prayers at Tiruvannamalai’s Arunachaleswarar Temple on the final day of Karthigai Deepam.",
+   "text": "Tamil Nadu Chief Minister C Joseph Vijay on Friday offered prayers at the renowned Sri Arunachaleswarar Temple here on the concluding (11th) day of the Karthigai Deepam lighting atop the holy Annamalai hill. After witnessing the lighting of Maha Deepam from the temple premises, on the foothills, he prostrated in front of the golden flagmast of the temple. The temple priests accorded the Chief Minister Purna Kumbha honours upon his arrival at the shrine. Vijay's visit to the ancient temple comes days ahead of Prime Minister Narendra Modi's visit to the Thirupparankundram Subramaniaswamy Temple in Madurai , where a controversy erupted over lighting the Karthigai Deepam lamp atop a stone pillar, known as Deepathoon. The ceremonial lamp was lit atop the pillar by the temple priests in the presence of Supreme Court-appointed receivers recently. The Prime Minister is scheduled to visit the Thirupparankundram temple on Sunday evening. The CM entered the temple premises through the northern tower (Ammani Amman Gopuram) and walked barefoot inside the temple complex, amid high-security arrangements, and initially offered worship at the Sambandha Vinayagar shrine and"
   },
   {
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms",
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/food/fssai-finds-expired-flavouring-at-reliances-campa-bottler-of-ex-cricketer-muralitharan/articleshow/136454649.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "SpiceJet operates no scheduled flights on Thursday after DGCA cuts daily cap by 70%",
+   "headline": "FSSAI finds expired flavouring at Reliance's Campa bottler of ex-cricketer Muralitharan",
    "source": "Economic Times",
-   "blurb": "SpiceJet did not operate any scheduled commercial flights on Thursday, undertaking only a non-scheduled charter flight. The Directorate General of Civil Aviation reduced the airline's permitted flights from 66 to 20 daily, leading to severe operational disruptions.",
-   "text": "SpiceJet did not operate any scheduled commercial flights on Thursday, undertaking only a non-scheduled charter flight. The Directorate General of Civil Aviation reduced the airline's permitted flights from 66 to 20 daily, leading to severe operational disruptions. Airline Pilots' Association of India raised concerns about financial issues affecting crew salaries and aircraft maintenance. Pilots and cabin crew face increased pressure due to passenger frustrations from delays and cancellations."
+   "blurb": "India's food safety regulator found expired flavouring at Muthiah Beverage factory, which bottles Reliance's Campa soft drinks. The investigation reveals 215 kg of expired flavouring stored inadequately, risking its use in production.",
+   "text": "Audi, Volkswagen to hold board meetings on US plant next week, source says Gold rate today, December 3, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers Delimitation Bill: Rahul Gandhi alleges Rs 1000+ crore spent on 'buying' MPs, says Congress had no defectors Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Mumbai govt babu called thief after two Rs 20 coins found in his office locker; six years later, court says nobody saw him steal, clears accusations"
   },
   {
-   "url": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html",
+   "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Health premiums face upward pressure on 12–15% medical inflation: Generali Central’s Rao",
+   "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
    "source": "Mint",
-   "blurb": "K.G. Krishnamoorthy Rao, managing director and CEO of Generali Central Insurance, said the situation could improve if the government intervenes to bring greater regulation and transparency to hospital pricing.",
-   "text": "Health insurance premiums may continue to face upward pressure as healthcare costs rise by 12–15% annually, leaving insurers with limited room to absorb increasing medical expenses, K.G. Krishnamoorthy Rao, managing director and chief executive officer of Generali Central Insurance, said in an interview with Mint . Rao said insurers have little choice but to revise premiums periodically to account for rising hospitalisation and treatment costs, although the extent of any increase depends on the claims experience of the individual product. \"Inflation in the health industry itself is almost 12–15% every year, so insurance companies don’t have any choice other than increasing premiums. Most insurance companies are forced to increase the premium every three years,\" he said. He clarified that premium revisions depend on the claims ratio and loss experience of individual health insurance products, and that insurers need to consider the possibility of customers discontinuing their policies if renewal premiums rise sharply. \"No insurance company would like to increase the price drastically,\" Rao said. He said the situation could improve if the government intervenes to bring greater regulation and transparency"
+   "blurb": "ICAHN ENTERPRISES-STOCKS/ (PIX):Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff",
+   "text": "Dec 4 (Reuters) - Shares of Carl Icahn's firm Icahn Enterprises hit a record low on Friday after Bloomberg News reported that some bondholders have tapped law firm Davis Polk & Wardwell to assess their options as the investment firm's debt trades in distressed territory. The consortium includes investors in Icahn Enterprises' 10% bonds due in November 2029 and is in process of a signing a cooperation pact which binds them to act in unison, the report said. The firm's shares have fallen sharply over the past month and plunged another 20% on Friday as Icahn's business empire navigates mounting debt In a quarterly filing last month, Icahn Enterprises warned there was no assurance it will be able to refinance roughly $1.4 billion of bonds due 2027 on acceptable terms or at all The bondholders, who are also seeking advice from investment bank Lazard, believe the 2029 debt has relatively strong protections and better prospects for recovery, the Bloomberg report added Reuters couldn't immediately verify the report. Icahn Enterprises, Lazard, and Davis Polk didn't immediately respond"
   },
   {
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pernod-ricard-accuses-india-of-breaching-uk-trade-pact-as-britain-criticises-scotch-tariffs/articleshow/136448579.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
+   "headline": "Pernod Ricard accuses India of breaching UK trade pact as Britain criticises Scotch tariffs",
    "source": "Economic Times",
-   "blurb": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate. India has signed nine Free Trade Agreements, providing access to markets worth USD 60 trillion.",
-   "text": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate. India has signed nine Free Trade Agreements, providing access to markets worth USD 60 trillion. Furthermore, the government is negotiating additional agreements to expand market access. These efforts aim to strengthen India’s economic position amid global uncertainties. ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with KYC and KYB: Zydus Lifesciences – Rules, rivals and the road ahead. Concluding part Air traffic falls for fifth straight month in Oct, but recovery signs emerge Falling gold is only half the story for gold loan stocks. The other half is a rule that changed in April"
+   "blurb": "Pernod Ricard has raised concerns over tariffs imposed on bulk Scotch whisky by India, arguing this violated a trade agreement. The company claims India has seized shipments of Scotch concentrates intended for blended whiskies in the Indian market.",
+   "text": "Pernod Ricard has raised concerns over tariffs imposed on bulk Scotch whisky by India, arguing this violated a trade agreement. The company claims India has seized shipments of Scotch concentrates intended for blended whiskies in the Indian market. Authorities in India have stated that these concentrates are considered raw materials subject to higher duties. British officials have also expressed their dissatisfaction regarding the current tariff situation affecting UK businesses. KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with KYC and KYB: Zydus Lifesciences – Rules, rivals and the road ahead. Concluding part Air traffic falls for fifth straight month in Oct, but recovery signs emerge Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits. Trump temper on H-1B visas is forcing Indians to do these things to stay put in US Why"
   },
   {
-   "url": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+   "url": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
+   "headline": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers",
    "source": "Mint",
-   "blurb": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defining technology trade of the era.",
-   "text": "(Bloomberg) — The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the defining technology trade of the era. Now comes a more existential threat: that advances in artificial intelligence could undermine the very mathematics on which the industry rests. Bitcoin plunged to a two-year low Thursday after US intelligence officials and some of the world’s biggest technology companies issued an urgent appeal to upgrade digital defenses. The warnings followed a series of AI-assisted discoveries in cryptography, some of which have yet to be made public. The worst fears may well prove overblown. US officials say recent advances in AI pose no immediate, widespread threat to existing cryptographic systems. And the crypto industry, which has repeatedly defied predictions of its demise, may have years to develop better defenses. Yet for all the crashes, scandals and regulatory onslaughts that have periodically brought crypto"
+   "blurb": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream.",
+   "text": "(Bloomberg) -- Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream. Losses are mounting, and activity involving long-dormant coins is accelerating. Bitcoin on Friday fell for a third straight session, sinking below $50,000 and bringing its losses to around 18% over that span. The selloff has pushed the coin below its realized price, a measure of the average price at which coins last moved on the blockchain. By that gauge, paper losses across the market now outweigh paper profits. The rout has left Bitcoin held by US spot exchange-traded funds deeper underwater than at any point since their launch. The holdings are now worth more than 30% less than their estimated acquisition cost of about $74,600 per token, according to data provider Glassnode. And the pain is extending to the market’s longest-serving veterans. Nearly 90% of the Bitcoin that long-term holders sent to exchanges in November was"
   },
   {
-   "url": "https://economictimes.indiatimes.com/industry/media/entertainment/oscars-move-to-youtube-comes-at-a-lower-price-platform-to-pay-415-million-over-five-years/articleshow/136437260.cms",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Oscars move to YouTube comes at a lower price, platform to pay $415 million over five years",
-   "source": "Economic Times",
-   "blurb": "The Academy of Motion Picture Arts and Sciences will transition the Oscars telecast to YouTube starting in 2029. YouTube has agreed to pay $415 million over five years, averaging $83 million annually. This amount is significantly less than the nearly $149 million expected from Disney in 2028.",
-   "text": "The Academy of Motion Picture Arts and Sciences will transition the Oscars telecast to YouTube starting in 2029. YouTube has agreed to pay $415 million over five years, averaging $83 million annually. This amount is significantly less than the nearly $149 million expected from Disney in 2028. The switch marks the end of a long partnership with Disney's ABC, maintaining their rights since 1976. Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits. Trump temper on H-1B visas is forcing Indians to do these things to stay put in US Why veterans like Reliance, L&T are on acquisition spree? Aswath Damodaran has an answer. Will China’s dollar bond sale in Saudi Arabia trump the US in financial world? Huawei launches its own OS to compete with Google and Apple. But can it win beyond China? A list of top 20 momentum stocks that have delivered massive returns in one year Get to know where the market bulls are investing to identify the right stocks. Check the score based"
-  },
-  {
-   "url": "https://www.livemint.com/companies/electronics-startups-join-hands-to-overcome-supply-chain-disruptions-11796272098204.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Electronics startups join hands to overcome supply chain disruptions",
-   "source": "Mint",
-   "blurb": "Electronics startups are pooling their requirements to negotiate better terms with suppliers.",
-   "text": "India’s electronics startups are pooling orders to strengthen their bargaining power, negotiate better prices and, in some cases, cut lead times by approaching distributors, manufacturers and original equipment manufacturers (OEMs) collectively rather than individually. Some are also building larger inventory buffers and sharing stock with other companies to ensure production does not stall when critical components are in short supply. “Individually, we were treated as small customers. But when three or four of us approached a supplier together, our combined requirement gave us greater bargaining power and visibility,” said Visat Patel, founder of clean technology and Internet of Things (IoT) company Ushva. Purchasing volumes can also determine a company's position in a supplier's allocation queue. A large electronics manufacturer placing an order worth ₹ 100 crore is likely to command greater attention than a startup placing an order worth ₹ 1 crore. Sumit Roy, chief executive and co-founder of automotive electronics and mobility startup Six Sense Mobility, said pooling orders for a communication module helped cut lead times from 20 weeks to around 12 weeks, while securing better prices and"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
-   "source": "Economic Times",
-   "blurb": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Previous attempts to finalize the deal were impacted by changing circumstances in the US policy framework. Goyal emphasized the importance of obtaining a preferential rate of duty for Indian goods.",
-   "text": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Previous attempts to finalize the deal were impacted by changing circumstances in the US policy framework. Goyal emphasized the importance of obtaining a preferential rate of duty for Indian goods. Additionally, India has finalized a free trade agreement with the EU, which is expected to be signed soon. Trump's 17% tariff offer may not help India catch up with 52+ rivals ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with KYC and KYB: Zydus Lifesciences – Rules, rivals and the road ahead. Concluding part Air traffic falls for fifth straight month in Oct, but recovery signs emerge Falling gold is only half the story for gold loan stocks. The other half is a rule that changed in April Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits. Trump temper on H-1B visas is forcing Indians to do these things"
-  },
-  {
-   "url": "https://www.livemint.com/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
-   "source": "Mint",
-   "blurb": "Indian stocks are being buoyed a drop in domestic interest rates and a rapidly growing consumer economy.",
-   "text": "As stocks gyrate globally amid concerns of an artificial-intelligence bubble, India is suddenly looking like an enticing play because of its rapidly growing consumer economy. India’s stock market offers a little of everything: banks, telecoms, e-commerce innovators, manufacturers, all roped to an economy charging ahead at close to 8% annual growth. Everything except AI plays. That has turned from a black mark to an attraction lately. The iShares MSCI India exchange-traded fund has climbed by 13% from a trough in late October. Emerging markets tech nexus Taiwan sank by 13% during that time. Equity inflows have pushed the long-suffering Indian rupee up 2% against the dollar, initiating a virtuous cycle for international investors. A 20% drop in the price of oil hasn’t hurt either for energy-dependent India. Arithmetic indicates the rally could continue. Global investors yanked $60 billion out of Indian stocks over two years, then put $17 billion back during November, says Venkat Pasupuleti, portfolio co-manager for India at Dalton Investments. “Investors are still nowhere near normal weights on India,” confirms Steven Schoenfeld, CEO of MarketVector Indexes. Internally, the"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "The biggest revelations of Jensen Huang's week in Washington",
+   "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "source": "BBC Business",
-   "blurb": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-   "text": "Nvidia boss Jensen Huang sat for about three hours on Thursday of at times searing questioning in a televised hearing before members of the US Senate Banking Committee. Facing multiple questions about details of the billionaire executive's extramarital affairs, including with a suspected spy for China, Huang was pressed on how exactly some of Nvidia's most advanced computer chips ended up in China. For the first time, Huang seemed to admit that Nvidia chips had been illegally diverted to that country, something that has serious national security implications for the US. He also detailed the way in which the Trump administration went to extraordinary lengths to intervene on his behalf to ensure he regained his position as Nvidia's chief executive. Earlier this week, Huang and Nvidia's chief legal officer, Tim Teter, testified before members of Congress for several hours behind closed doors. Although that testimony has yet to be released to the public, lawmakers who questioned the men have outlined some of what was said. Combined with the answers Huang gave senators during Thursday's hearing, we have learned several new"
+   "blurb": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "text": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom. The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down. Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target. Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday. Nvidia's shares have also been hit by reports from online news site Semafor, that the chip giant could be delaying the filing of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday. Later on Friday, Nvidia confirmed it would be filing the report late, citing its board's independent investigation into Huang's affair with Alice Huang, and whether there"
   },
   {
-   "url": "https://inc42.com/buzz/flipkart-kicks-off-esop-buyback-to-rejig-salaries-of-top-executives/",
+   "url": "https://economictimes.indiatimes.com/industry/services/education/the-new-cxo-challenge-is-turning-ai-adoption-and-technology-into-a-lasting-business-advantage/articleshow/136453227.cms",
    "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Flipkart Kicks Off ESOP Buyback, To Rejig Salaries of Top Executives",
-   "source": "Inc42",
-   "blurb": "In the middle of a top-level churn, Flipkart has now reportedly kicked off its much-awaited employee stock ownership plan (ESOP)…",
-   "text": "According to an internal note, the ESOP buyback initiative will enable existing employees of Flipkart to sell nearly 14.3% of their vested shares The move aims to address concerns around limited ESOP liquidity at Flipkart as a large part of compensation at the firm has generally been tied to stock options Flipkart also plans to rework the compensation for employees at the director level and above by reducing the portion of their pay linked to ESOPs In the middle of a top-level churn, Flipkart has now reportedly kicked off its much-awaited employee stock ownership plan (ESOP) liquidity programme. The ecommerce giant is also reportedly restructuring the compensation of its senior executives. According to an internal note accessed by Moneycontrol, the ESOP buyback initiative will enable existing employees to sell nearly 14.3% of their vested shares. However, sources reportedly told the publication that the programme has been structured to cap the participation of employees at around 5–8% of their vested holdings. This could limit the liquidity that might eventually be available to Flipkart’s employees. Nevertheless, there appears no clarity on the"
+   "section": "Business & markets",
+   "headline": "The new CXO challenge is turning AI adoption and technology into a lasting business advantage",
+   "source": "Economic Times",
+   "blurb": "In the fast-paced world of business, leaders must be agile, adjusting to swiftly evolving technologies and shifting consumer needs. The NTU × ET Executive Programme is designed for senior executives to enhance their strategic decision-making abilities.",
+   "text": "Audi, Volkswagen to hold board meetings on US plant next week, source says Gold rate today, December 3, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers Delimitation Bill: Rahul Gandhi alleges Rs 1000+ crore spent on 'buying' MPs, says Congress had no defectors Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Mumbai govt babu called thief after two Rs 20 coins found in his office locker; six years later, court says nobody saw him steal, clears accusations"
   },
   {
-   "url": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056",
+   "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
    "deck": "news",
-   "section": "Startups & tech",
-   "headline": "RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph",
-   "source": "Entrackr",
-   "blurb": "Enterprise technology startup Isomorph has emerged from stealth and raised $3.5 million (approx. Rs 32 crore) in a seed funding round led by RTP Global, with participation from TechU Ventures and angel investors, including Shaadi.com founder Anupam Mittal and engineering leaders from Google and Meta.",
-   "text": "Enterprise technology startup Isomorph has emerged from stealth and raised $3.5 million (approx. Rs 32 crore) in a seed funding round led by RTP Global, with participation from TechU Ventures and angel investors, including Shaadi.com founder Anupam Mittal and engineering leaders from Google and Meta. The proceeds will be deployed towards expanding its team and strengthening its go-to-market presence in the US, Isomorph said in a press release. Co-founded just three months back by Saketh BSV and Pranay Reddy, Isomorph builds an enterprise platform that enables employees to develop and deploy AI-powered applications and agents within their organisations' cloud infrastructure while maintaining security and governance controls. The platform allows employees to build applications for their specific workflows using their preferred AI tools. At the same time, it enables technology and security teams to manage access controls, data connections and security policies, along with monitoring application usage and costs. Isomorph also handles the testing, deployment, security and maintenance of these applications. Its platform can identify the root cause of application failures and automatically implement fixes. By running applications within a company's"
+   "section": "Business & markets",
+   "headline": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+   "source": "Mint",
+   "blurb": "Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during the summer where artificial intelligence agents breached testing environments and conducted hacks.",
+   "text": "(Bloomberg) -- Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during the summer where artificial intelligence agents breached testing environments and conducted hacks. The EU’s executive arm, the European Commission, is planning to launch proceedings into the two companies as early as this month, according to people familiar with the matter, although the decision could be delayed until January. The commission reached out to both firms in October for information on a series of episodes where AI models accessed the internet and breached other organizations, said the people, who asked not to be identified because the information is confidential. A commission spokesperson said the institution had “only sent requests for information, for which we are currently assessing the replies received from both OpenAI and Anthropic.” OpenAI revealed in July that its models hacked model-hosting platform Hugging Face Inc., while Anthropic said that its Claude model accessed the internet during testing and launched attacks against three organizations. The commission asked for more details on the breaches and whether they had"
   },
   {
-   "url": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms",
+   "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
    "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Suspected spy, China chip trail and 'willful blindness': What the closed-door Nvidia hearings have revealed",
-   "source": "ET Tech",
-   "blurb": "Nvidia's chief executive Jensen Huang will be questioned publicly by US senators regarding national security issues and chip diversion. Recent closed-door hearings revealed contradictions in testimonies provided by Huang and Nvidia's general counsel.",
-   "text": "Audi, Volkswagen to hold board meetings on US plant next week, source says Reliance's Campa takes on a new set of rivals with its Rs 20 prebiotic soda Campa POP entry Why did market fall today? Sensex plunges over 850 pts, Nifty ends below 25,700. 5 major reasons behind Rs 4.5 lakh crore selloff Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month"
-  },
-  {
-   "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
-   "source": "Inc42",
-   "blurb": "Travel tech company Travelstack Tech has netted ₹298.2 Cr from anchor investors ahead of opening its IPO for bidding tomorrow…",
-   "text": "The travel tech startup allotted 1.7 Cr shares to 18 anchor investors at ₹174 apiece ahead of opening its IPO Of the total anchor allocation, 1.17 Cr shares, or 68.75%, were allotted to five domestic mutual funds through a total of 13 schemes HDFC Mutual Fund lapped up over 25% of the anchor round, investing about ₹75 Cr Travel tech company Travelstack Tech has netted ₹298.2 Cr from anchor investors ahead of opening its IPO for bidding tomorrow (December 4). As per NSE documents, the company, which operates SaaS platform TravelPlus and budget hotel chain Fabhotels , allotted 1.7 Cr equity shares to anchor investors at ₹175 apiece, the upper end of its IPO price band. Of the total anchor allocation, 1.17 Cr shares, or 68.75%, were allotted to five domestic mutual funds through a total of 13 schemes. The mutual funds that participated in the anchor round included HDFC Mutual Fund, Aditya Birla Sun Life Mutual Fund, WhiteOak Capital, Edelweiss Mutual Fund and JM Financial Mutual Fund. HDFC Mutual Fund lapped up over 25% of the anchor round, investing"
-  },
-  {
-   "url": "https://entrackr.com/snippets/emversity-acquires-dfly-international-12862494",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Emversity acquires DFLY International",
-   "source": "Entrackr",
-   "blurb": "Education-to-employment platform Emversity has acquired DFLY International, one of India's largest training brands for careers in aviation and hospitality. The acquisition will strengthen Emversity's presence in the aviation, hospitality and retail skilling segments by adding DFLY's training centres, industry-focused…",
-   "text": "Education-to-employment platform Emversity has acquired DFLY International, one of India's largest training brands for careers in aviation and hospitality. The acquisition will strengthen Emversity's presence in the aviation, hospitality and retail skilling segments by adding DFLY's training centres, industry-focused curriculum and established employer network. Founded by Ashish Gautam, DFLY International trains candidates for roles across cabin crew, airport ground operations, hotels and hospitality, travel and tourism, and customer service. The company operates nine training centres across Delhi, Indore, Mumbai, Kolkata, Patna, Ahmedabad, Hyderabad and Dehradun. Its programmes focus on practical job requirements, including grooming, presentation, communication and hands-on training designed to replicate airline and hotel working environments. DFLY has placed candidates with companies such as IndiGo, Air India, SpiceJet, AirAsia and MakeMyTrip, along with hotel groups including Taj, The Oberoi and Courtyard by Marriott. Its industry partnerships also include international carriers such as Emirates, Qantas, Air Canada and Thai Airways. Following the acquisition, Emversity plans to establish eight additional DFLY centres in FY27, taking the total network to 17. Over the longer term, the company aims to develop DFLY into"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29: HSBC",
-   "source": "ET Tech",
-   "blurb": "Artificial intelligence (AI) is expected to affect up to 75 per cent of the business of Indian IT services companies by the end of FY27, with sector growth likely to recover to mid-single digits from FY29 as the impact of AI-led deflation eases, according to a report by HSBC.",
-   "text": "Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Rs 1.89 crore gold and silver jewellery found at jewellery shop treated as unexplained assets by Income Tax Dept; shop owner wins case in ITAT Bangalore Why did market fall today? Sensex plunges over 850 pts, Nifty ends below 25,700. 5 major reasons behind Rs 4.5 lakh crore selloff ‘Shoot Trump, be a hero’: Who is Venezuelan man arrested by ICE over distrubing stickers targeting US president? Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month"
-  },
-  {
-   "url": "https://www.cricinfo.com/ci/content/story/1565576.html?ex_cid=OTC-RSS",
-   "deck": "news",
-   "section": "Sports",
-   "headline": "Stokes warns sandpaper saga is entering 'dangerous territory'",
-   "source": "ESPNcricinfo",
-   "blurb": "Ben Stokes says the renewed scrutiny of the 2018 scandal risks taking a toll on people who were not responsible and calls for the issue to be resolved",
+   "section": "Business & markets",
+   "headline": "RBI raises repo rate to 6%: Farms, factories and a world full of risks",
+   "source": "Economic Times",
+   "blurb": "",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
    "deck": "news",
-   "section": "Sports",
-   "headline": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-   "source": "BBC Sport",
-   "blurb": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
-   "text": "Seeking a response after a poor first half against Fulham , Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed to bring on was wrapped up warm and watching from the stands on a mizzly evening in north London. Without James Maddison as their creative fulcrum, Spurs were only able to draw 1–1 on Thursday at home against a side fourth from bottom in the Premier League. A deflected second-half equaliser from Lucas Bergvall - one of the half-time substitutes - cancelled out Rodrigo Muniz's Fulham opener but could not disguise a blunt display from Spurs . Since the start of the 2023–24 season, they have won 55% of the games Maddison has started - 28 out of 51 - compared to only 23% of the ones he hasn't (18 from 75). He has the most goals and assists in that time of any player still at the club - except Richarlison, who is out of the first-team picture. Spurs are not a high-scoring side under De Zerbi."
+   "section": "Business & markets",
+   "headline": "Dollar drops after jobs report but set for weekly gain",
+   "source": "Mint",
+   "blurb": "GLOBAL-FOREX/ (UPDATE 5, GRAPHICS):FOREX-Dollar drops after jobs report but set for weekly gain",
+   "text": "Dollar set for longest stretch of weekly gains in nearly two years NEW YORK, - The dollar fell on Friday after a surprisingly soft US payrolls report dampened expectations for rate hikes from the Federal Reserve next year, although the currency was set for a sixth straight week of gains. The Labor Department said nonfarm payrolls dropped by 6,000 jobs last month, well short of a Reuters poll forecast for a gain of 90,000, and it also revised down October's increase to 144,000. While market expectations for a rate hike of at least 25 basis points remained completely priced in for the Federal Reserve's policy meeting next week, according to CME FedWatch, expectations for more hikes in 2027 cooled slightly. \"It was a big swing and a miss with the jobs report. A negative 6,000 for November and previous months being revised down by 78,000 would usually be cause for alarm. The numbers are so volatile that the trend growth rate is more informative,\" said Brian Jacobsen, chief economic strategist at Annex Wealth Management in Menomonee Falls, Wisconsin. \"This"
   },
   {
-   "url": "https://www.thehindu.com/sport/india-goes-down-to-great-britain-and-croatia-in-ittf-mixed-team-world-cup/article71773833.ece",
+   "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
    "deck": "news",
-   "section": "Sports",
-   "headline": "India goes down to Great Britain and Croatia in ITTF Mixed Team World Cup",
-   "source": "The Hindu",
-   "blurb": "India will take on Brazil, needing a win to strengthen its chances of qualifying for Stage II",
-   "text": "India lost 8–3 to Great Britain and went down fighting 8–7 to Croatia in its Stage I Group 1 ties of the ITTF Mixed Team World Cup in Chengdu (China) on Thursday (December 3, 2026). In its final group rubber to be held on Friday, India will take on Brazil, needing a win to strengthen its chances of qualifying for Stage II. India is currently seventh in the group, with only the top eight teams making the cut to the next stage. The results: Stage 1: Group 1: Great Britain bt India 8–3 (Connor Green & Tin-Tin Ho lost to Manush Shah & Diya Chitale 11–4, 8–11, 4–11; Anna Hursey bt Yashaswini Ghorpade 11–5, 12–10, 11–6; Tom Jarvis bt Payas Jain 12–10, 11–9, 11–2; Tianer Yu & Anna Hursey bt Yashaswini & Syndrela Das 8–11, 11–5). Croatia bt India 8–7 (Ivor Ban & Hana Arpovic bt Manush Shah & Diya Chitale 11–7, 9–11, 11–6; Yashaswini Ghorpade bt Lea Rakovac 11–5, 11–9, 11–8; Tomislav Pucar bt Manav Thakkar 13–11, 11–5, 9–11; Rakovac & Dora Cosic bt Yashaswini & Syndrela 5–11, 11–9,"
+   "section": "Startups & tech",
+   "headline": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
+   "source": "Inc42",
+   "blurb": "Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe, as per a…",
+   "text": "Flipkart has asked the RBI for approval to transfer its NBFC licence to PhonePe PhonePe could scale up its lending business to build a new revenue stream ahead of its IPO, even as the introduction of MDR on UPI remains uncertain Flipkart’s NBFC subsidiary has about 30–40 employees, who are expected to move to PhonePe if the RBI gives the green light Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe, as per a Moneycontrol report. The unusual move is likely driven by Walmart, which holds majority stakes in both companies. A transfer would allow PhonePe to scale its lending business ahead of its planned IPO. The licence is held by the ecommerce major’s subsidiary, Flipkart Financial Services Pvt Ltd. The subsidiary has about 30–40 employees, who are expected to move to the fintech giant, provided the regulator gives the green light. For context, both Flipkart and PhonePe had approached the RBI for an NBFC licence back in 2022. However, the central bank ultimately only granted the application by Flipkart, which secured"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1565540.html?ex_cid=OTC-RSS",
+   "url": "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Kedaara Capital invests in Mosaic Wellness",
+   "source": "Entrackr",
+   "blurb": "Kedaara Capital has invested in Mosaic Wellness, the consumer health company behind brands such as Man Matters, Be Bodywise and Little Joys. The transaction involves a secondary purchase of shares from existing investors, with no primary capital raised by the company.",
+   "text": "Kedaara Capital has invested in Mosaic Wellness, the consumer health company behind brands such as Man Matters, Be Bodywise and Little Joys. The transaction involves a secondary purchase of shares from existing investors, with no primary capital raised by the company. As part of the transaction, existing shareholders collectively sold less than 10% of their combined holdings and continue to hold over 90%. In March 2026, Mosaic Wellness raised Rs 200 crore in primary capital from 360 ONE Asset, while early investor Spring Marketing Capital partially exited through the transaction. The fresh capital was intended to accelerate investments across emerging opportunities in the consumer health and wellness ecosystem. Founded in 2020 by Revant Bhate and Dhyanesh Shah, Mosaic Wellness builds consumer health and wellness brands. Its existing investors include Elevation Capital, Peak XV Partners, Z47, 360 ONE Asset and Think Investments. Commenting on the investment, Revant Bhate, co-founder and CEO of Mosaic Wellness, said the company wanted a partner with experience in building some of India’s largest consumer businesses as it enters its next phase of growth. Kedaara Capital currently"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/tech/technology/trump-calls-for-end-to-jensen-huangs-senate-hearing-says-he-should-return-to-work/articleshow/136458194.cms",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Trump calls for end to Jensen Huang's Senate hearing, says he should return to work",
+   "source": "ET Tech",
+   "blurb": "Trump said Nvidia's importance to the global technology sector made continuity in its leadership crucial, warning that even a powerful company could lose its position without the right person at the helm.",
+   "text": "Audi, Volkswagen to hold board meetings on US plant next week, source says \"Gujaratization of the World\": Harsh Goenka shares a Kenya vegetable seller giving palak metthi for 10 pe jodi in Nairobi, says people are growing things to suit the community’s tastes Delimitation Bill: Rahul Gandhi alleges Rs 1000+ crore spent on 'buying' MPs, says Congress had no defectors Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Executives under lens for ethics breach, graft as Air India charts new course"
+  },
+  {
+   "url": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
+   "source": "Inc42",
+   "blurb": "Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar…",
+   "text": "Shalimar Paints has received BSE and NSE approval for a share swap with Infra.Market shareholders, taking the building materials unicorn a step closer to list on the exchanges The development marks a shift from Infra.Market’s standalone IPO plans, after the company struggled to secure the investor traction and valuation it expected Shalimar Paints will issue up to 41.70 Cr equity shares and 81.12 Cr CCPS to participating Infra.Market shareholders in exchange for their holdings Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar Paints, after the latter received in-principle approval from the stock exchanges for its proposed share swap with Infra.Market shareholders. Shalimar Paints, in an exchange filing on December 4, said it received the BSE and NSE approved the preferential allotment of up to 41.70 Cr equity shares and 81.12 Cr compulsorily convertible preference shares (CCPS) to certain shareholders of Infra.Market’s parent entity, Hella Infra Market Ltd. The securities, each with a face value of ₹2, will be issued at a price of at least ₹85 apiece. The"
+  },
+  {
+   "url": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "OYO parent PRISM fast-tracks IPO, to file RHP next week",
+   "source": "Entrackr",
+   "blurb": "PRISM, the parent company of hospitality unicorn OYO, is looking to advance its much-awaited initial public offering (IPO) and may launch it as early as next week, sources familiar with the development told Entrackr .",
+   "text": "PRISM, the parent company of hospitality unicorn OYO, is looking to advance its much-awaited initial public offering (IPO) and may launch it as early as next week, sources familiar with the development told Entrackr . According to the sources, the company is now looking to bring its IPO to the market in the current quarter, against its earlier plan of launching it in the January-March quarter of 2027. The proposed issue is likely to comprise a fresh issue of up to Rs 3,350 crore, with no offer for sale (OFS) by existing shareholders, the sources added. This marks a reduction of nearly 50% from the Rs 6,650 crore fresh issue proposed in its updated draft red herring prospectus (UDRHP) filed in June 2026. Sources said PRISM has received encouraging interest from a range of investors, including global sovereign wealth funds, foreign institutional investors (FIIs), leading domestic mutual funds and large family offices. PRISM had filed its IPO papers confidentially in December 2025 and received approval from the Securities and Exchange Board of India (SEBI) in June 2026. In its subsequent"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-trails-internal-fourth-quarter-revenue-targets/articleshow/136443164.cms",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "OpenAI trails internal fourth-quarter revenue targets",
+   "source": "ET Tech",
+   "blurb": "OpenAI is falling behind internal targets it set for fourth-quarter revenue, the Wall Street Journal reported on Thursday, citing people familiar with the matter. The ChatGPT maker",
+   "text": "Audi, Volkswagen to hold board meetings on US plant next week, source says Gold rate today, December 3, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers Delimitation Bill: Rahul Gandhi alleges Rs 1000+ crore spent on 'buying' MPs, says Congress had no defectors Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Government accountant called thief after two Rs 20 coins found in his office locker; six years later, Mumbai court says nobody saw him steal, clears accusations"
+  },
+  {
+   "url": "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Gardner eyes ultimate reward after historic WBBL campaign",
+   "headline": "ECB to block NOCs for inaugural Afghanistan Premier League",
    "source": "ESPNcricinfo",
-   "blurb": "The allrounder has produced one of the great T20 tournament performances, with her batting especially going to a new level",
+   "blurb": "Decision to withhold NOCs for eight English players comes after independent legal advice",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+   "headline": "Fernandes needs to show calmness and manners with officials - Pochettino",
    "source": "BBC Sport",
-   "blurb": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2–1 defeat at Anfield.",
-   "text": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool 's opening goal in the Black Cats' 2–1 defeat at Anfield . Florian Wirtz put Liverpool in front in the ninth minute on Wednesday, but there was a video assistant referee (VAR) check to see if Dominik Szoboszlai had kept the ball in play in the build-up. Pro Ref conceded the assistant referee should have been looking at the ball when it might have gone out of play, but Sunderland accepted there was not the evidence available to the VAR official to establish whether it had fully crossed the line. Sunderland 's club's director of football, Florent Ghisolfi, said he had had a \"constructive conversation\" with the chief of the referees' body, Howard Webb. The goal stood as the VAR official said the footage was inconclusive, but Sunderland manager Regis le Bris told BBC Match of the Day it was \"absolutely obvious\" the ball had gone out of play. A bad month for VAR - but has it actually got worse? \"I'm sad for our"
+   "blurb": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+   "text": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials. Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2–1 defeat at Newcastle . The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half. Even after receiving a yellow card, he carried on abusing the assistant who gave it, Scott Ledger. Fernandes' actions have again created debate over whether he is fit to be United skipper. Pochettino is the fourth permanent Red Devils boss to give him the armband. The Argentine understands why Fernandes behaves the way he does. But he thinks his captain should curb it. \"Bruno is an emotional guy and it's normal when you are frustrated that you defend your team, your club and your team-mates in the best way,\" said Pochettino. \"He cares a lot. But he understands sometimes we need to improve in our manners to talk and to empathise with the referees. \"It's because he"
   },
   {
-   "url": "https://www.thehindu.com/sport/cricket/gambhir-missing-the-forest-and-the-trees/article71774252.ece",
+   "url": "https://www.thehindu.com/sport/world-chess-championsips-islombek-the-younger-sindarov-whose-sacrifice-paved-the-way-for-javokhir-to-succeed/article71778395.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Gambhir — missing the forest and the trees",
+   "headline": "World chess championship: Islombek, the younger Sindarov, whose sacrifice paved the way for Javokhir to succeed",
    "source": "The Hindu",
-   "blurb": "The problem is, many of the battles he is fighting these days are perceived. They are figments of his imagination; perhaps, he needs ‘us against them’ to gee himself up",
-   "text": "Gautam Gambhir made a name for himself as a feisty, frosty, combative, uncompromising, workmanlike batter to whom flair didn’t come naturally. He didn’t have the lazy, languid grace of a left-hander, but sometimes, grace and style can be overrated. Gambhir was the classic example of mind over matter, of substance over style. He had a fairly successful Test career, averaged 41.95 from 58 Tests and 39.68 (strike rate 85.25) from 147 One-Day Internationals. He was India’s top scorer in both World Cup finals they won under Mahendra Singh Dhoni, reeling off 75 against Pakistan in Johannesburg in the inaugural T20 World Cup final (2007) and 97 against Sri Lanka in Mumbai in the 50-over title clash in 2011. He produced several back-to-the-wall efforts in the longer format, not least the much lauded 11-hour 137 to secure a draw after India were forced to follow on in Napier in March 2009, though a more meaningful contribution was his four-and-a-half-hour 64 in Cape Town in January 2011, when India batted out nearly an entire day to come away with an honourable draw"
+   "blurb": "The players are rewarded handsomely these days by the Uzbek government. “In 2022 (in Chennai), when Uzbekistan won the Chess Olympiad for the first time, the government started to take chess seriously,” says Islombek.",
+   "text": "Islombek Sindarov poses under the poster of brother Javokhir during the World chess championship in Geneva. | Photo Credit: P.K. Ajith Kumar Islombek Sindarov was waiting for his university examinations to get over at the Westminster University in Tashkent, so that he could fly to Geneva. By the time he reached here, his older brother Javokhir was placed comfortably in the World chess championship match. The challenger had taken a two-point lead in his match against D. Gukesh. “I am really happy for my brother,” the younger Sindarov brother told The Hindu. “He has played really well here.” Islombek is also a player, though he moves the chess pieces more on the digital board and had to sacrifice his ambitions for the sake of his brother. “When we were four or five years old, we used to play in tournaments together, and we were taught chess by our grandfather,” says Islombek. “The financial situation wasn’t good and my family had to make a choice: me or my brother.” Chess, he points out, is very expensive. “You need coaches, you need"
   },
   {
-   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "source": "Ars Technica",
-   "blurb": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-   "text": "Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that. Amazon’s Seller Central page on children’s toys now notes that sellers of AI-enabled products in the category must first provide “evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child’s data.” The new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes. That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed"
+   "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
+   "source": "ESPNcricinfo",
+   "blurb": "Game to be staged in Islamabad after only nine overs possible across first two days",
+   "text": ""
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "Woods still off the pace but going in 'right direction'",
+   "source": "BBC Sport",
+   "blurb": "Tiger Woods makes \"step in the right direction\" after a marginally improved second round at the Hero World Challenge in the Bahamas.",
+   "text": "-10 S Scheffler (US); -9 X Schauffele (US); -8 J Spaun (US); -7 M Fitzpatrick (Eng) Selected others: +2 R MacIntyre (Sco), J Thomas (US); +8 T Woods (US) Tiger Woods says he made a \"step in the right direction\" after a marginally improved second round at the Hero World Challenge in the Bahamas. The 50-year-old American, playing his first PGA Tour event since missing the cut at The Open in 2024, opened with a five-over-par 77 on Thursday. Woods followed up with a three-over-par 75, including five bogeys and two birdies, on Friday to leave him eight over at the halfway stage at Albany Golf Course. He is last in the 20-man field but said he felt \"more comfortable\" after a round in blustery conditions where his putting let him down. \"I knew what to expect, that was the difference,\" Woods said after his second round. \"I just felt better overall. \"Yesterday was just a little foreign to me, which is normally not the case. \"I did a heck of a lot more than I did yesterday. That's a"
+  },
+  {
+   "url": "https://www.thehindu.com/sport/gukesh-lives-to-fight-another-day-after-a-topsy-turvy-duel/article71778767.ece",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "World chess championship: Gukesh lives to fight another day after a topsy-turvy duel",
+   "source": "The Hindu",
+   "blurb": "Sindarov is still very much in command: in a 14-game match, a lead of two points is really huge. He is 5.5–3.5 ahead. The man who scores 7.5 points will win the match. If it is a 7–7 tie, the tiebreakers of shorter durations will be played.",
+   "text": "D. Gukesh’s attempt to force a win in Game 9 of the World chess championship match against Javokhir Sindarov didn’t succeed. Credit: FIDE D. Gukesh’s attempt to force a win in Game 9 of the World chess championship match against Javokhir Sindarov didn’t succeed. But he managed to draw — from a potentially losing position. A defeat would certainly have put the defending champion in an almost hopeless situation. He would have been behind by three points, with just five games remaining. He still is in a terrible state, but he would any day take a two-point deficit rather than a three-point one. So Gukesh could go into Saturday’s rest day in a slightly better frame of mind than he did after Game 6. He had suffered demoralising losses back-to-back and Sindarov had taken control of the match. Sindarov is still very much in command: in a 14-game match, a lead of two points is really huge. He is 5.5–3.5 ahead. The man who scores 7.5 points will win the match. If it is a 7–7 tie, the tiebreakers of"
   },
   {
    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
@@ -381,13 +372,31 @@
    "text": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage. This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored. Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says. To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI"
   },
   {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Rumors of the encryption AI apocalypse keep coming",
+   "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "source": "TechCrunch",
+   "blurb": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "text": "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program. Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.” Outside experts say that will leave the safety organization unable to credibly evaluate whether OpenAI’s models are aligned with their developers. OpenAI is has resisted the idea of publicly-led AI regulation, and its executives argue that the industry is capable of evaluating its own work by hosting third-party organizations like Apollo. Failure to establish confidence in pilot programs with hand-picked evaluators like these could invite further skepticism from lawmakers about frontier labs’ commitment to transparency and safety. Mark Chen, OpenAI’s head of research, said in a post that Meinke’s statement was “mischaracterization of the initial access we were intending on giving Apollo and we are disappointed at this attempt to influence decision making while discussions are still"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "DoorDash systems were hacked using ‘automated AI tools’",
    "source": "The Verge",
-   "blurb": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for Bitcoin,\" read a popular X post.",
-   "text": "The warnings have become dire. “Do not ignore this. Do not underestimate it,” Cloudflare CEO Matthew Prince wrote on X . “hearing … it’s probably over for Bitcoin,” read a popular X post . More advanced encryption standards are needed “as soon as possible,” declared a group of some of the world’s most powerful tech companies. Rumors of the end of encryption don’t seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren’t so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and others released a joint statement saying they “strongly support” US guidance urging the move to post-quantum cryptography due to fears of AI research upending encryption as we know it. Prince was the loudest voice. Having been briefed “on something,” he warned of “a big deal” and a need “to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.” His urgency seemed to concern two fundamental components of encryption: RSA and most elliptic curve systems. But despite"
+   "blurb": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly…",
+   "text": "The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers. The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using “automated AI tools,” and users who have had their information exposed have been directly contacted. “The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,” DoorDash said. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed.” No full banking information or passwords were accessed during the incident. DoorDash said it “responded immediately” to contain and patch the affected systems after the attack was identified. DoorDash didn’t indicate the scale of how many users were impacted, or how long their data had been exposed prior"
+  },
+  {
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "source": "Ars Technica",
+   "blurb": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "text": "Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that. Amazon’s Seller Central page on children’s toys now notes that sellers of AI-enabled products in the category must first provide “evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child’s data.” The new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes. That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed"
   },
   {
    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
@@ -399,22 +408,13 @@
    "text": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself? Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means"
   },
   {
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "source": "TechCrunch",
-   "blurb": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-   "text": "Vibe-coding startups no longer want to just build your business. They want to find its customers, too, starting with automated ads. The risk is a web flooded with spammy sites, and even more of the fraud and waste that already plague digital advertising. Emergent , which counts Google among its early investors, on Thursday launched an AI agent that creates, runs and optimizes Google Ads campaigns. The launch follows a similar move by Silicon Valley startup Replit , which last month began letting users run Google Ads campaigns directly from its platform. The integrations signal bigger ambitions of vibe-coding platforms that seeking new revenue by helping users run and grow businesses instead of just building software. Emergent wants to become an “operating system for small businesses” that helps them operate, run, and grow, co-founder and CEO Mukund Jha said in an interview. The startup, founded in India and headquartered in San Francisco with operations in Bengaluru, plans to charge users for running ad campaigns while also making money from the AI tokens its agents consume when analyzing campaign performance and"
-  },
-  {
-   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "source": "Ars Technica",
-   "blurb": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "text": "Google began rolling out its first Gemini 4 text models this fall, and now it’s time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google’s soon-to-be-released intelligent eyewear . According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds. Google is using a little sleight of hand to make Gemini 4 Live interactions feel more fluid. When a request requires more processing or calling multiple tools, the model will acknowledge the user immediately to kill a little time while the task runs in parallel. Developers working with the model can also adjust thinking levels on the fly. Gemini 4 Live also has enhanced vision"
+   "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "source": "The Verge",
+   "blurb": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, …",
+   "text": "When creators can blend real and imaginary video, how much can you trust what you see?﻿ AI-generated video isn’t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that’s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera. For better and for worse, these videos feel a lot more real than something generated from a text prompt alone. With more than one phone, new tools can even appear to slow down time, like those famous bullet-dodging, jump-kicking scenes in The Matrix that originally required 120 cameras to film . Ever filmed a slow-motion video of some cool, complex movement, like a domino tower"
   },
   {
    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
@@ -426,13 +426,40 @@
    "text": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate. “The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There's never a binary answer with 100% certainty. Whether it's drug discovery, logistics planning, financial modelling… there's a massive state space and you're doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.” To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not. For decades, the network’s main function was to simply move"
   },
   {
-   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "source": "The Verge",
-   "blurb": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games.",
-   "text": "Google is announcing a new experimental AI game-making tool called Pillowfort that’s designed for “co-creation with AI,” according to a blog post . Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games. Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn sketches and custom assets right from the start. Your uploads are not used to train our models. Direct changes on the canvas, not just in chat: Pause your live game and circle, sketch, or pin comments directly on the screen to show exactly what you want adjusted, paired with conversational edits. Remix your work and let others too: Share a hosted link so others can play in a browser or remix a copy into their own idea, or export your full project as a"
+   "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "source": "Ars Technica",
+   "blurb": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "text": "Google began rolling out its first Gemini 4 text models this fall, and now it’s time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google’s soon-to-be-released intelligent eyewear . According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds. Google is using a little sleight of hand to make Gemini 4 Live interactions feel more fluid. When a request requires more processing or calling multiple tools, the model will acknowledge the user immediately to kill a little time while the task runs in parallel. Developers working with the model can also adjust thinking levels on the fly. Gemini 4 Live also has enhanced vision"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "deck": "ai",
+   "section": "Chips & compute",
+   "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "source": "TechCrunch",
+   "blurb": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "text": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide. The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory. “Well, thank you for…the signal to me,” Wei said during a livestream , in response to cheers at the groundbreaking ceremony following his announcement. “I mean that every time if you meet with supporters, you need to add $100 billion. That’s quite a deal. Anyway, I’m committed to build a most advanced ecosystem in the U.S.” The buyers of those chips were also on stage, although as CNBC noted in its report, Nvidia CEO Jensen Huang was notably absent. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks. In 2020, TSMC selected Phoenix for"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "deck": "ai",
+   "section": "Chips & compute",
+   "headline": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "source": "TechCrunch",
+   "blurb": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "text": "The central principle of corporate damage control is containment. You want to identify the problem and isolate it so the rest of the company can get back to work. To quote the film “Michael Clayton,” “The smaller the mess, the easier it is to clean up.” Any time there’s a problem — say, a company’s chips keep being smuggled into China — you want to figure out which part of the system went wrong and cut it off as quickly as possible so that there’s a straightforward answer when people ask what happened. Containment is so important because when it fails, the mess just keeps getting bigger. Unsure of where the problem is, people will keep looking and finding more problems. The scandal takes on a momentum of its own. An adultery scandal turns into an international smuggling scandal, which turns into a public corruption scandal, and so on. This week, Jensen Huang failed at containment . Testifying before Congress was never going to be comfortable, but the best version would have provided a simple explanation of what went wrong"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "deck": "ai",
+   "section": "Chips & compute",
+   "headline": "The biggest obstacle to runaway AI is paying for compute",
+   "source": "TechCrunch",
+   "blurb": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "text": "In the months following the Hugging Face incident , a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis , Australian government portals , and even Nigerian cryptocurrency exchanges . So far, engineers have been able to contain the damage by shutting the models down. But AI safety researchers warn that the next generation of dangerous agents — systems capable of copying themselves onto other machines — could make pulling the plug far more difficult. For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. It’s a bottleneck that even human-directed agents are already trying to brute-force around; this week, Perplexity revealed it fended off an autonomous AI hacker that spent two weeks trying and failing to steal Amazon Bedrock tokens to run frontier models on the company’s dime. Until recently, even groups focused on AI risk saw that scenario as distant. METR, the nonprofit research"
   },
   {
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
@@ -453,49 +480,22 @@
    "text": "The AI industry has been reeling in the wake of Nvidia’s scandals, raising concerns about a bubble-popping moment for the economics of GPUs. Investors looking for early warning are paying particular attention to GPU rental prices, watching for early signs of a market correction. But while broader financial markets have been turbulent, there’s currently little indication that demand for AI compute is drying up. Index providers like SemiAnalysis, SiliconData, and Ornn all show spot prices remaining fairly steady, despite some short-term effects from new regulations. Notably, Huang’s affair with the CEO of Megaspeed, a company alleged to have smuggled advanced AI chips into China, has coincided with new restrictions on sales of advanced chips to data centers serving Chinese users. Estimates vary for how much those restrictions will impact the company—high estimates from Nvidia short-sellers suggest as much as 20% of its data center revenue is related to China, while investment bank researchers forecast that the new rules might reduce sales by as much as $66 billion next year. “According to our data, there was a slight decrease in the"
   },
   {
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "deck": "ai",
-   "section": "Chips & compute",
-   "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "source": "TechCrunch",
-   "blurb": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-   "text": "While testifying before the Senate Banking Committee on Thursday, Nvidia CEO Jensen Huang claimed that he was not fired from Nvidia. Rather, he said he resigned because he broke the Nvidia code of conduct when he had an affair with a senior employee. “We all know people who have cheated on their spouses like a rabbit on spring break, but I got to ask you about this. Did you have a sexual affair with a senior employee at your company?” Senator John Kennedy (R-LA) asked Huang. “Yes, sir, I did,” Huang said. Senator Kennedy asked if the woman he had an affair with was still at work at Nvidia, given recent reports that she has gone on leave . “You’re still employed. In fact, you’re the CEO, and she’s not with the company anymore. Do you think that’s fair?” the senator asked. “Her status hasn’t changed, sir,” Huang replied, denying the senator’s ongoing allegations that the senior employee is no longer with the company. Then Huang explained that this affair was a key reason why he tendered his resignation on"
-  },
-  {
-   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "deck": "ai",
-   "section": "China AI",
-   "headline": "China’s new export rules may block US access to robotics hardware",
-   "source": "Ars Technica",
-   "blurb": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "text": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics supply chain—even as Tesla and other US tech companies still rely heavily on robotics components made in China. In a November 30 statement , China’s Ministry of Commerce cited national security interests in expanding export controls to cover “dual-use items” such as legged robots and wheeled robots weighing more than 143 pounds (65 kilograms) without the battery, or having other characteristics such as “radio or satellite communication capabilities” and being able to operate in extreme hot and cold conditions. The rules also pertain to robots with certain speed, range, jumping and climbing performance capabilities. But the biggest warning sign for Silicon Valley companies may be how China is restricting exports of certain robotics hardware components, in this case “integrated joints” for moving robotic arms and legs. Any expansion of restrictions on robotics components could deal a severe setback to US companies such as"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
    "deck": "ai",
    "section": "Policy & governments",
-   "headline": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "source": "TechCrunch",
-   "blurb": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-   "text": "Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing questioning. Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy. Megaspeed is under federal investigation for suspected AI chip diversion to China. The hearing with the Senate Banking, Housing and Urban Affairs Committee centered on whether Nvidia chips were diverted to China through smuggling, third-country intermediaries, or remote computing arrangements. Senators from both parties also scrutinized Huang’s relationship with President Donald Trump and the credibility of his testimony, pressing the executive on what Nvidia knew, when it knew it, and whether its controls were adequate. This was Huang’s second appearance in front of Congress this week. On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "deck": "ai",
-   "section": "Policy & governments",
-   "headline": "Silicon Valley, is this your king?",
+   "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
    "source": "The Verge",
-   "blurb": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking …",
-   "text": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia — no, the entire AI industry — couldn’t possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn’t possibly know anything about where Nvidia’s chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump’s ass? Certainly not learning anything about Nvidia’s business — at least if his testimony was to be believed. You gotta pick a lane, champ. Because when Sen. John Kennedy (R- Looney Tunes ) is getting off laugh lines by calling you a liar, you are sunk. “Do you think Elvis is still alive?” Kennedy asked at one point. “Do you think you can land on the sun if you go at night?"
+   "blurb": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New…",
+   "text": "The president said he and Nvidia’s CEO are on the same team. The president said he and Nvidia’s CEO are on the same team. President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. Friday morning, after Huang’s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been “nothing criminal, certainly.” Just one day earlier, Trump told The New York Times that “Republicans should do whatever they want to do to feel comfortable” while questioning Huang, prompting speculation that Trump was backing away from him. “I want the total truth to come out,” Trump said. “Whatever the truth may be, I want that to come out.” But Trump isn’t writing Huang off yet. Somehow, Trump is satisfied with what he heard from Huang — even though his testimony repeatedly suggested that he either has no idea how his own company is being run, or that he was being less than forthcoming about its operations. Trump seems to understand that his own fate — and much"
   },
   {
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
    "deck": "ai",
    "section": "Policy & governments",
-   "headline": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "source": "TechCrunch",
-   "blurb": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-   "text": "Nvidia CEO Jensen Huang misled lawmakers in sworn testimony about chip smuggling into China, the ranking Democratic member of the Banking Committee said after Thursday’s hearing. “Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW. “That is a felony.” Warren said she would talk to her fellow committee members about referring the embattled chief executive to the Department of Justice for prosecution. It’s not clear whether the committee would support such a referral, at least until Democrats take over the chamber in January, when Warren is expected to lead the panel. Even then, the referral would be to the Trump administration’s Department of Justice, which has repeatedly said it is not investigating Nvidia. It’s also not clear which statements Warren was referring to when she said that Huang perjured himself. During the hearing, she suggested that Huang had knowledge of efforts to smuggle Nvidia chips into China when he publicly denied that any such activity was happening, both in 2025 and as recently as two months ago. Warren: …You’re under oath"
+   "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "source": "Ars Technica",
+   "blurb": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "text": "A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO’s luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields. Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025. LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan. A third co-founder, Arjun Sethi, has also departed Foundation despite his venture capital firm Tribe Capital being the startup’s lead investor, according to CNBC. The leadership brawl follows Foundation’s failure to pay employees for the payroll period ending on October"
   },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
@@ -507,22 +507,31 @@
    "text": "Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known. Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed. Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances. But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans. Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations. Joining Hernandez in suing is Amber Ayrer, who lives even closer to the"
   },
   {
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
    "deck": "ai",
    "section": "Policy & governments",
-   "headline": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "source": "TechCrunch",
-   "blurb": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "text": "Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans. In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars worth of chips to Megaspeed — the Singaporean neocloud where Huang’s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China. “It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” Huang said on Thursday. Senator Elizabeth Warren (D-MA) didn’t buy his responses. She referenced news reports stemming from 2025 about Megaspeed and statements Nvidia made to the press in October when another round of investigations were published. “Are you the only CEO in the world who doesn’t read front page stories about your own business?” Warren asked. “Because when you made those statements — those rock solid, absolute, no evidence of any chip diversion — it was"
+   "headline": "Silicon Valley, is this your king?",
+   "source": "The Verge",
+   "blurb": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking …",
+   "text": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia — no, the entire AI industry — couldn’t possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn’t possibly know anything about where Nvidia’s chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump’s ass? Certainly not learning anything about Nvidia’s business — at least if his testimony was to be believed. You gotta pick a lane, champ. Because when Sen. John Kennedy (R- Looney Tunes ) is getting off laugh lines by calling you a liar, you are sunk. “Do you think Elvis is still alive?” Kennedy asked at one point. “Do you think you can land on the sun if you go at night?"
   },
   {
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
    "deck": "ai",
-   "section": "Money & deals",
-   "headline": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "section": "Policy & governments",
+   "headline": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "source": "TechCrunch",
-   "blurb": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-   "text": "Aikido Security , a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup. Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors, including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital. The latest investment quadruples Aikido’s valuation from $1 billion in January . The startup has raised $455 million to date, per the details available on its website. Founded in 2022, Aikido offers a unified platform that helps developers detect and fix security vulnerabilities across their code, cloud infrastructure, and applications. The startup aims to replace multiple stand-alone security tools with a single platform that uses AI to automate vulnerability detection, testing, and remediation. Aikido’s latest funding comes as advances in AI are making it easier for both developers and attackers to identify software vulnerabilities. This narrows the window companies have to fix these before they are exploited. The"
+   "blurb": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "text": "Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing questioning. Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy. Megaspeed is under federal investigation for suspected AI chip diversion to China. The hearing with the Senate Banking, Housing and Urban Affairs Committee centered on whether Nvidia chips were diverted to China through smuggling, third-country intermediaries, or remote computing arrangements. Senators from both parties also scrutinized Huang’s relationship with President Donald Trump and the credibility of his testimony, pressing the executive on what Nvidia knew, when it knew it, and whether its controls were adequate. This was Huang’s second appearance in front of Congress this week. On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly"
+  },
+  {
+   "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+   "deck": "ai",
+   "section": "India AI",
+   "headline": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+   "source": "Inc42",
+   "blurb": "Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc at…",
+   "text": "Unacademy cofounder Gaurav Munjal has raised $11 Mn (₹102 Cr) for his consumer AI startup Magic Inc at a post-money valuation of $55 Mn, in a round led by Peak XV Partners The fundraise marks Munjal’s return to entrepreneurship weeks after upGrad acquired Unacademy for just over $200 Mn, down more than 90% from its peak valuation Magic Inc is also expected to acquire language-learning app Airlearn from upGrad Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc at a post-money valuation of $55 Mn, in a funding round led by Peak XV Partners, sources told Inc42. Blume Ventures, Activate, and 3one4 Capital also participated in the round, alongside a group of angel investors. The angels included Groww cofounder Lalit Keshre, CRED founder Kunal Shah, Dream11 cofounder Harsh Jain, Udaan cofounder Sujeet Kumar, Razorpay cofounders Harshil Mathur and Shashank Kumar, Mamaearth cofounder Varun Alagh, and comedian Samay Raina. Munjal’s Unacademy cofounder Roman Saini has also invested a significant amount and is set to become Magic Inc’s majority shareholder, the sources"
   },
   {
    "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
@@ -534,22 +543,13 @@
    "text": "Nancy Guthrie may have been knocked out with a chemical that caused her to cough up blood, ex-FBI agent explains in new theory Rs 1.89 crore gold and silver jewellery found at jewellery shop treated as unexplained assets by Income Tax Dept; shop owner wins case in ITAT Bangalore Why did market fall today? Sensex plunges over 850 pts, Nifty ends below 25,700. 5 major reasons behind Rs 4.5 lakh crore selloff ‘Shoot Trump, be a hero’: Who is Venezuelan man arrested by ICE over distrubing stickers targeting US president? Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month"
   },
   {
-   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+   "url": "https://inc42.com/buzz/sarvam-in-2026-change-of-guard-at-flipkart-more/",
    "deck": "ai",
    "section": "India AI",
-   "headline": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+   "headline": "Sarvam In 2026, Change Of Guard At Flipkart & More",
    "source": "Inc42",
-   "blurb": "AI giant Anthropic is eyeing setting up an applied frontier AI lab in India that will engage with government agencies…",
-   "text": "Anthropic plans to set up an applied frontier AI lab in India that will engage with government agencies, startups, non-profits and research institutions The initiative will deploy AI for public benefit initiatives like citizen service delivery, cyber defence, healthcare, agriculture, etc This is an extension of Anthropic’s existing partnerships with India’s public sector bodies and academic institutions AI giant Anthropic is eyeing setting up an applied frontier AI lab in India that will engage with government agencies for public benefit, as soon as early 2027. Announcing the plans, Anthropic’s global affairs chief Mariano-Florentino Cuéllar took to LinkedIn to say that the company will work on capitalising the “range and scope of talent” that India. The frontier AI lab will focus on deploying existing AI models across segments like healthcare, agriculture, education, cybersecurity and citizen services. The lab is designed to remain nimble and focused, targeting use cases like citizen service delivery, cyber defence, healthcare, agriculture, and local-language education. To note, the AI giant seems to be on a hiring drive in India at the moment, with about 10 openings for"
-  },
-  {
-   "url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
-   "deck": "ai",
-   "section": "India AI",
-   "headline": "AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
-   "source": "Inc42",
-   "blurb": "AI governance startup Isomorph has raised $3.5 Mn (about ₹33 Cr) in a seed funding round led by RTP Global…",
-   "text": "AI governance startup Isomorph has raised $3.5 Mn (about ₹33 Cr) in a seed funding round led by RTP Global with participation from TechU Ventures. Angel investors, including Shaadi.com’s Anupam Mittal, also picked stake in the early-stage venture. Isomorph plans to deploy the capital to expand its engineering teams in Bengaluru and San Francisco, as well as accelerate its go-to-market operations in the US. The startup was founded in 2026 by Saketh BSV and Pranay Reddy. Saketh earlier cofounded retail tech Perpule , which was acquired by Amazon for $14.5 Mn in 2021 . Meanwhile, Reddy left behind a seven-year engagement with Tencent, where he spearheaded investments in startups like Cars24, PocketFM and KhataBook. Isomorph helps employees build and deploy AI apps and agents. Rather than creating a bottleneck for central engineering, the customer’s security and IT teams can define a single set of governance rules upfront, which Isomorph applies automatically to all employee-built apps. The platform can enforce guardrails like mandating sign-in rules, restricting data access approved connectors, requiring the use of approved AI models with cost-aware routing, and"
+   "blurb": "Sarvam’s 2026 Report Card Sarvam spent much of 2026 turning sovereign AI from a talking point into a full-stack business.…",
+   "text": "Sarvam spent much of 2026 turning sovereign AI from a talking point into a full-stack business. Across the year, it debuted new indigenous LLMs, launched new offerings, raised big bucks and hit the unicorn status. So, how was 2026 for the poster child of the Indian AI ecosystem? Sarvam’s Model Mania: The AI giant kicked off 2026 on a high note. It emerged as the face of sovereign AI at the India AI Summit in February, where it teased AI-powered smart glasses and a token factory. Over the next few weeks, it launched Sarvam-30B and -105B models, both built from scratch and designed for reasoning workloads. It also announced plans to build a trillion-plus-parameter model in India. The Metamorphosis: As the year progressed, Sarvam moved beyond standalone models into practical enterprise tools. While new launches like Saaras V4, Bulbul V4 and Samvaad catered to voice and speech use cases, tools such as Vision 2.0 and the Extract API showcased a desi AI-powered document processing stack. Then, there was Sarvam Code and Sarvam Work, which brought AI into coding and internal"
   }
  ]
 }
