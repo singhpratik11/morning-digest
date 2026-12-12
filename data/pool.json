@@ -1,24 +1,51 @@
 {
- "date": "2026-12-11",
- "builtAt": "2026-12-11 07:19 IST",
+ "date": "2026-12-12",
+ "builtAt": "2026-12-12 07:22 IST",
  "items": [
   {
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
    "source": "BBC World",
-   "blurb": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-   "text": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country, after his new minority government won a confidence vote in parliament Eisenkot and his fragile coalition of right-wing, ultra-Orthodox Jewish, centrist and left parties won 58 votes in support, six weeks after Israel's inconclusive general election. He told a sometimes fractious session of the Knesset on Thursday that Netanyahu's government had not delivered and it was time to heal divisions in Israeli society. In a combative response, Netanyahu - Israel's longest-serving PM - praised his own record and accused Eisenkot of being dishonest and in league with extremists. Gadi Eisenkot is Israel's new PM – how could it change Israel? Eisenkot, 66, is the son of working class Moroccan Jewish immigrants, and the country's first Mizrahi prime minister - a Jew with roots elsewhere in the Middle East or in North Africa. \"Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history,\" Eisenkot said"
+   "blurb": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+   "text": "Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump. Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal. Volodymyr Zelensky also spoke to Trump, writing on social media that Ukraine supported the US proposal for ceasefires - but he stopped short of confirming it was agreed. He said he expected that \"all the details, all the aspects, all the proposals that were made today will be worked out by our teams as quickly as possible\". Trump also discussed a prisoner exchange with both leaders, which he said would see 3,404 prisoners return home, 1,702 from each country. Zelensky described it as \"the largest exchange in this war\", and said he expected it to happen in the near future. The ceasefires proposal came on the same day that 29 people were killed in separate attacks across Ukraine, according to local officials."
   },
   {
-   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+   "headline": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
    "source": "Al Jazeera",
-   "blurb": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
-   "text": "Nvidia CEO Jensen Huang has pledged to overhaul how the United States technology giant supplies advanced artificial intelligence systems to cloud customers to prevent restricted chips from being diverted to China. Huang’s pledge on Thursday came in remarks prepared for a closed-door House Intelligence Committee hearing into the suspected smuggling of Nvidia chips to China and the executive’s affair with Alice Huang, a former executive at Singapore-based Megaspeed International. After the hearing, Jim Himes, the committee’s top Democrat, pointed his finger at the administration of President Donald Trump, calling the affair “a massive counterintelligence failure”, adding: “We still don’t know precisely who Alice Huang is.” “She’s called a spy. She had contact apparently with the MSS,” Himes said, referring to China’s Ministry of State Security. “Let me be clear: We comply with export control laws and we have fully cooperated with the Justice Department … but compliance alone is not enough,” Huang said in a statement released as he arrived for the hearing. “That is why we are making a significant change in how we do business, to stop diversion"
+   "blurb": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.",
+   "text": "A 19-year-old gunman killed one person and wounded another at an Islamic centre in Milwaukee, in what the city’s police chief has described as a ‘targeted attack on the Muslim community’."
+  },
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+   "deck": "news",
+   "section": "World",
+   "headline": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "source": "Guardian",
+   "blurb": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+   "text": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. He said Britain was responsible for the high number of Eritrean arrivals on its shores because of its “misguided policy” of granting automatic asylum to Eritreans who evade or flee national service. Yemane claimed 40% to 60% of asylum seekers falsely presented themselves as Eritrean to benefit from fast-tracked asylum procedures. He added: “The government here strongly opposed this misplaced policy that has given to human trafficking and that essentially amounted to strategic depopulation.” UK officials disputed Yemane’s reported claims that Britain grants automatic asylum to Eritrean nationals and that 40% to 60% of asylum seekers falsely present themselves as Eritrean. Instead, officials said asylum applications were decided on merit, and robust identity and nationality checks were carried out to ensure that asylum was granted"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "source": "BBC World",
+   "blurb": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+   "text": "Twenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers. One attack on a passenger bus in the southern city of Zaporizhzhia left 20 people dead and 11 injured, a local official said. President Zelensky called it \"absolutely insane, savage\". Earlier on Wednesday, five people were killed when a minibus was hit in the same city. The US, Russia and Ukraine later floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump. Trump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through to 2 January, and then from 6 January through to 8 January - the Orthodox Christmas period in Russia. Putin's senior adviser Yuri Ushakov said the Kremlin leader suggested the two ceasefires \"along the entire line of contact\", referring to the vast frontline of 1,000–1,200km (620–745 miles). Ukraine and Russia signal support for Trump-backed Christmas and New"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Somali military helicopter crash kills 13",
+   "source": "Al Jazeera",
+   "blurb": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
+   "text": "A military helicopter has crashed in southern Somalia, killing all 13 people on board, the country’s Ministry of Defence said. In a statement posted on X on Friday, the ministry said that “a Somali National Army aircraft – a vertical take-off and landing (VTOL) aircraft – was involved in an accident while returning to Mogadishu”. It did not say whether the dead were soldiers or civilians, or what caused the crash. The crash comes as the military fights forces loyal to a former regional leader for control of Baidoa, a city where hundreds of thousands of displaced people are sheltering. The aircraft had earlier carried military supplies from Mogadishu to Baidoa, the largest city in South West state, according to the ministry. The Somali military has been fighting forces loyal to Abdiaziz Hassan Mohamed Laftagareen, the former leader of South West state, who took control of Baidoa this week in clashes that killed at least 40 people . Military and medical sources say as many as 100 people have been killed since fighting erupted on Sunday. Baidoa has seen several"
   },
   {
    "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
@@ -30,22 +57,22 @@
    "text": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. It means no visas for visits to the UK – including for holidays, to see family and business trips – will be granted to nationals of the east African country. Standard visitor visas typically allow people to come to the UK for up to six months. An hour after the ban was announced, an official at the country’s embassy in Islington, north London, said he was not aware of it. An official statement is yet to be released. The official, speaking in an upstairs office adorned with a portrait of the country’s totalitarian"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
    "source": "BBC World",
-   "blurb": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-   "text": "Museo de la Moda (Fashion Museum) in Santiago, Chile, has been revealed as the buyer of the \"revenge dress\" worn by Diana, Princess of Wales, three decades ago. The museum made the winning bid of $5.8m (£4.5m) in Wednesday's auction at Sotheby's in New York. The final cost rose to $7.2m after Sotheby's added a fee known as the \"buyer's premium\". Sotheby's said the museum plans to display the dress in Paris next summer during an exhibition dedicated to Diana, presented in collaboration with France's Musée des Arts Décoratifs (Museum of Decorative Arts). Museo de la Moda Founder Jorge Yarur said it was a \"great privilege to become the custodian of such an extraordinary piece of fashion history\". \"The dress holds a unique place in our cultural history, and we are delighted to play a part in preserving it for future generations,\" Yarur said. He added that he was \"particularly excited\" about the dress's upcoming display in Paris because it would give visitors the opportunity to \"celebrate Princess Diana's remarkable legacy\". Opened to the public in 2007, Museo de la"
+   "blurb": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "text": "A 19-year-old gunman wearing body armour with a swastika on it fatally shot one person dead and wounded another at an Islamic centre in the US state of Wisconsin. The suspect emerged from a vehicle outside the Milwaukee mosque on Friday afternoon and began shooting, before he was shot dead by a \"heroic\" armed individual, said police. Worshippers were gathered at the Islamic Dawah Center for a prayer service when gunfire rang out. Milwaukee's police chief called it a \"targeted attack on the Muslim community\", which was livestreamed by the gunman. Milwaukee Police Chief Jeffrey Norman told a news conference that the gunman had opened fire, injuring the first victim and killing the second, at about 13:15 local time (19:15 GMT). \"By his quick and courageous actions, this individual prevented multiple casualties\", the chief added. \"His actions were heroic and we are grateful as he prevented others from harm.\" Abdul El-Sayed, who was elected last month by Michigan voters to be the first Muslim US senator, posted on X that it was a security guard who had intervened. The gunman"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Israel’s new PM Eisenkot holds first cabinet meeting",
+   "headline": "Why some Sikhs say Modi isn’t welcome in Canada",
    "source": "Al Jazeera",
-   "blurb": "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging service to all Israelis.",
-   "text": "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging unity and service to all Israelis amid deep divisions. Eisenkot was sworn in Thursday after a narrow Knesset confidence vote, ending Benjamin Netanyahu’s tenure."
+   "blurb": "Indian PM Narendra Modi is visiting Canada, but activists say he’s not welcome after the 2023 killing of a Sikh leader.",
+   "text": "Indian PM Narendra Modi is visiting Canada, but Sikh activists say he’s not welcome after the 2023 killing of Hardeep Singh Nijjar, who advocated for an independent Sikh homeland known as Khalistan. Canada implicated Indian agents in his killing, an allegation New Delhi denies."
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
@@ -57,148 +84,175 @@
    "text": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty. Senior UN officials this week warned they expected new areas in Sudan to be declared at risk of famine shortly. The technical committee that makes the decision, the IPC, has been looking closely at Dilling, the second city of South Kordofan, and El Obeid, the capital of North Kordofan. Last week, the UN Food and Agriculture Organization and the World Food Programme placed Sudan, South Sudan and Somalia among five hunger spots of high concern. The agencies said 13 areas of Sudan were expected to remain at risk of famine through January. The UN appealed"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
    "source": "BBC World",
-   "blurb": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-   "text": "Fourteen people have died as a result of a Ukrainian drone strike on the southern Russian city of Taganrog, local authorities have said. Another nine people were still unaccounted for and 69 were hospitalised after Wednesday's strike, according to Rostov region Governor Yuri Slyusar, in one of the deadliest carried out by Ukraine against Russia since the start of the war. \"Throughout the day today, search and rescue operations to clear the ​rubble ​have ⁠been under way at the site ​of the tragedy ​in ⁠Taganrog,\" Slyusar said on Thursday. The Ukrainian military said its objective had been the Altant-Aero drone plant. It added the factory \"develops and produces combat drones\" and that its strike would \"disrupt the entire supply chain for these drones. \"Every workshop put out of action means fewer enemy drones over Ukrainian positions,\" the military said. But Russian authorities said several private homes, commercial properties and vehicles had been damaged, as well as an academic building of the Taganrog Mechanical College and a workshop at a commercial equipment plant. The BBC has not been able to verify"
+   "blurb": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+   "text": "A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex. Eaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed. He also shared passports appearing to belong to former prime ministers Sir Tony Blair and Boris Johnson, which he said he accessed through Nigeria, and visa applications for French President Emmanuel Macron and OpenAI founder Sam Altman. Nigeria said it had strengthened its systems after the 2025 breach, while Prime Minister Andy Burnham said the hack had \"implications for British security\". He pointed out that the breach happened outside the UK and said the Home Office was conducting a review of the matter. In a blog post on Thursday, Zveare said he had found the six different nations - Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka - had \"exposed national security and border control infrastructure\". He told BBC Radio 4's Today programme he was able"
   },
   {
-   "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "World reacts as Gadi Eisenkot prepares to lead Israel",
-   "source": "Al Jazeera",
-   "blurb": "Global leaders welcome new prime minister following Israel's international isolation under Netanyahu.",
-   "text": "Israel’s parliament has approved a government led by Gadi Eisenkot, the Yashar party leader and former army chief, bringing an end to Benjamin Netanyahu’s term as prime minister. Eisenkot’s win is expected to boost international support for Israel, which has been isolated by Netanyahu’s hard-right leadership, including the Gaza genocide, West Bank pogroms and the war on Iran. The new prime minister ran on restoring Israel’s reputation globally. Here are some of the reactions from leaders and officials around the world and the region: US President Donald Trump congratulated new Israeli Prime ‌Minister Gadi Eisenkot in a ‌call, according to a White House official and ‌Israel’s embassy ⁠in Washington. Eisenkot thanked Trump for his commitment to Israel’s security and stressed that Israel sees the United States as “a key partner in addressing the security and political challenges in the region”. They agreed to maintain close contact, the embassy said. Shortly before the vote, Trump said he believes that Eisenkot will “do a great job” , saying, “I think he’ll be excellent.” Eisenkot and Trump are expected to meet at Mar-a-Lago"
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-   "deck": "news",
-   "section": "World",
-   "headline": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "source": "Guardian",
-   "blurb": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found.",
-   "text": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry. Laboratory testing by Microtex , commissioned by the campaign group World Animal Protection, found genuine ostrich feathers in all seven products marketed as containing faux feathers. These included a £56 black satin cape with feather trim at River Island and Anthropologie’s strapless crop top and matching maxi skirt embellished with feathers. Testing was also conducted on shoes and clothing sold by Farfetch, Neiman Marcus, Nordstrom, Saks Fifth Avenue and Revolve. Olivia Charlton, campaign lead at World Animal Protection, said: “Behind real ostrich feathers lies an industry built on animal suffering. “Ostriches are cornered, hooded and have their feathers pulled out with pliers, with no pain"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "source": "BBC World",
-   "blurb": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-   "text": "Almost 40 years ago, Sir Elton John hosted the rowdy inaugural edition of Australia's biggest music awards. Last month he was back - but this time it was to send an \"important message\" to the government. \"Don't let AI use any Australian artist's work without full permission,\" he said in a video beamed into the audience of luminaries at the Arias in Sydney. The country has been tempted by offers of huge investment from AI companies in infrastructure and support in developing cutting-edge technology, including in the realm of national security, an area where Australia, geographically distant from its Western allies, can feel vulnerable. If OpenAI and Anthropic were to train their models here, it would make Australia the second country outside the US where major training takes place, in theory giving the country a bigger role in regulating the industry and enabling it to reap the benefits. Proponents of change argue that Australia cannot afford to be left behind in the AI race. It's better for the country to host AI training and be able to set its own"
-  },
-  {
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhr-pradeshs-traditional-terracotta-artisans-stare-at-crumbling-future/article71801171.ece",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/vandalur-tiger-expression-hunt-doesnt-necessarily-mean-shooting-down-madras-high-court-told/article71805231.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Andhra Pradesh’s traditional terracotta artisans stare at crumbling future",
+   "headline": "Vandalur tiger: Expression ‘hunt’ doesn’t necessarily mean shooting down, Madras High Court told",
    "source": "The Hindu",
-   "blurb": "At Gantavuru village in Chittoor district, nearly 300 Kummari artisans work from pre-sunrise to post-midnight, shaping clay into idols and vessels to sell and earn a living from it. Yet behind the vibrant roadside displays lies an uncertain struggle for survival.",
-   "text": "Artistic clay idols of terracota tradition along the national highway to Bengaluru near Gantavuru village in Chittoor district. | Photo Credit: Uma Shanker Before sunrise at Gantavuru village in Andhra Pradesh’s Chittoor district, 62-year-old R. Muniramaiah is already knee-deep in wet clay. Nearly twenty hours later, long after midnight, he is still awake, watching smoke curl from his brick kiln as rows of terracotta idols slowly bake into shape. Terracotta, meaning “baked earth”, has a history stretching back more than 5,000 years to the Indus Valley Civilisation. Across Chittoor district in the Rayalaseema region, Kummari potters have long supplied objects for village rituals, weddings, and everyday use. For generations, the gruelling cycle of shaping earth into idols, lamps, vessels, and decorative articles has sustained potter families like Muniramaiah’s in the region. According to the Chittoor district administration, the Gantavuru cluster has around 287 artisans from nearly 40 potter households. About 70% of adult family members in these households are directly involved in clay processing, wheel work, moulding, painting, or sales. Every member of a potter household has a role. Men"
+   "blurb": "The Principal Chief Conservator of Forests-cum-Chief Wildlife Warden says he had used the expression ‘hunt’ in his December 8, 2026 proceedings in the statutory sense, which includes live capture of the animal",
+   "text": "Surveillance footage of a tiger that escaped, at a location given as Vandalur, Tamil Nadu, India, video released on December 7, 2026. Photo: X/@RvRanjithtvk. The Principal Chief Conservator of Forests-cum-Chief Wildlife Warden (PCCF-cum-CWC) Rakesh Kumar Dogra on Friday (December 12, 2026) clarified to the Madras High Court that the permission granted by him on December 8, 2026, to “hunt” an elusive 12-year-old male tiger at Vandalur in Chennai did not mean that the scheduled animal must be necessarily shot dead. In a status report filed before a Division Bench comprising Justices N. Sathish Kumar and G. K. Muthukumaar, Mr. Dogra referred to the definition of the expression “hunting” in Section 2(16) of the Wildlife (Protection) Act, 1972, and stated that the meaning of the term includes killing, injuring, capturing, coursing, snaring, trapping, driving, or baiting any wild animal or captive animal. “Thus, the statutory expression ‘hunting’ is not confined to the killing of an animal but also encompasses live capture, trapping and attempts to capture the animal... Further, the statutory definition of ‘weapon’ under Section 2(35) is not restricted to"
   },
   {
-   "url": "https://www.ndtv.com/india-news/karnataka-passes-bill-to-repeal-bjp-era-anti-conversion-law-amid-protest-12447845#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/finance-minister-nirmala-sitharaman-in-sikkim-for-public-sector-banks-review-meeting-12452605#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Karnataka Passes Bill To Repeal BJP-Era Anti-Conversion Law Amid Protest",
+   "headline": "Nirmala Sitharaman Arrives In Sikkim For Public Sector Banks Review Meeting",
    "source": "NDTV",
-   "blurb": "The Karnataka Societies Registration (Amendment) Bill, which requires registration of an association with more than 100 members or volunteers and annual receipts exceeding Rs 10 lakh, was the third to be passed.",
+   "blurb": "During her official visit to the state, Nirmala Sitharaman is scheduled to attend a Public Sector Banks (PSBs) Review Meeting in Gangtok on Saturday, December 12, 2026.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/cyber-fraudsters-use-common-service-centre-platform-to-divert-stolen-money-2-held-101796952418519.html",
+   "url": "https://www.hindustantimes.com/india-news/pm-narendra-modi-toronto-canada-indian-diaspora-speech-rogers-stadium-india-latest-news-rogers-stadium-trade-deal-101797034850565.html",
    "deck": "news",
    "section": "India",
-   "headline": "Cyber fraudsters use Common Service Centre platform to divert stolen money, 2 held",
+   "headline": "Modi thanks Carney for 'new energy, new momentum' in India-Canada ties",
    "source": "Hindustan Times",
-   "blurb": "The two accused have been arrested from Indore in Madhya Pradesh for allegedly facilitating the movement of the cheated money through the platform",
-   "text": "Two persons have been arrested for allegedly using a Common Service Centre (CSC) account, meant to facilitate government and utility services, to launder money stolen from a Delhi resident by routing the proceeds of cyber fraud into payments for customers’ electricity and other utility bills in Madhya Pradesh, police said on Thursday. The two accused, Mahendra Malviya and Yogesh Bhedekar, have been arrested from Indore in Madhya Pradesh for allegedly facilitating the movement of the cheated money through the platform. The case came to light after a resident of Mahalaxmi Enclave reported that cyber fraudsters gained unauthorised access to his State Bank of India account, prematurely closed his fixed deposit and transferred ₹ 8.10 lakh through two real-time gross settlement (RTGS) transactions in August. Police said an FIR was lodged on August 23. During the investigation, police traced ₹ 1.99 lakh of the cheated amount to a wallet linked to a Common Service Centre (CSC) ID operated by one of the accused, Malviya. “The money was subsequently used to pay utility bills and for other services on behalf of customers"
+   "blurb": "Over 30,000 people of the Indo-Canadian community gathered for the event at Rogers Stadium.",
+   "text": "India-Canada ties have received a new momentum and the credit goes to Canadian Prime Minister Mark Carney's visionary leadership, Prime Minister Narendra Modi said in Toronto on Saturday. He made the remarks as he arrived for his first bilateral visit to the country since 2015. “As I stand among you today, I express my heartfelt gratitude to the people of Canada, and especially to Prime Minister Mark Carney. Today, we feel a new energy and new momentum in the India–Canada partnership and a major credit for this goes to the visionary leadership of my friend PM Carney,\" he said in his address to the Indian diaspora at Rogers Centre. “Since our first meeting at the G7 Summit last year, wide-ranging talks and key visits have taken place between both nations, and PM Mark Carney himself visited India, giving us the honour of hosting him. Amid today's global uncertainty, thinking with clarity is essential for a better world order. Fortunately, PM Carney walks this path with great clarity. When PM Carney speaks, the world listens,” he added. His remarks came as"
   },
   {
-   "url": "https://www.thehindu.com/news/national/karnataka/riding-on-uncertainty-karnatakas-bike-taxi-riders-and-commuters-await-policy-clarity/article71798577.ece",
+   "url": "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Riding on uncertainty: Karnataka’s bike taxi riders and commuters await policy clarity",
+   "headline": "Keralam student held for selling stolen SBI customer data on dark web; 3,500 customers affected",
    "source": "The Hindu",
-   "blurb": "As Karnataka prepares new regulations for bike taxis, commuters and gig workers see an affordable mobility option and a source of income, while traditional transport operators raise concerns over livelihoods, safety and fair competition, reports Darshan Devaiah B.P.",
-   "text": "A bike taxi rider in Bengaluru. Bike taxis have emerged as a livelihood means for many in a city where cost of living is high. | Photo Credit: SUDHAKARA JAIN For Ajith K.M., a college student living in Wilson Garden, bike taxis are an essential part of his daily commute. Whether travelling to college, going to the metro station or making short trips across Bengaluru, the service helps him save around ₹100 to ₹150 a day while navigating the city’s congested roads. However, with the Karnataka government yet to frame a policy allowing bike taxis to operate legally and the Transport Department continuing its enforcement drives and seizures of bike taxis, Ajith is uncertain about the future of this service. “Taking a bike taxi instead of an autorickshaw saves me some money. Over a month, that is a substantial saving for students like me. The service is also quicker during peak hours, when getting through the traffic in a cab or auto can take longer,” he said. Ajith frequently uses bike taxis to travel between Namma Metro stations and his"
+   "blurb": "Around 3.75 lakh data records, including sensitive customer information and account-opening documents, were compromised",
+   "text": "Maharashtra Cyber police personnel escort 20-year-old BCA student Mohammed Ansil, arrested from Keralam in connection with the alleged State Bank of India (SBI) customer data breach on December 11, 2026 | Photo Credit: ANI Maharashtra Cyber on Friday (December 11, 2026) announced the arrest of a 20-year-old student from Keralam for allegedly selling stolen State Bank of India (SBI) customer data on the dark web and through Telegram channels. The data breach involved approximately 3.75 lakh records pertaining to nearly 3,500 customers, the police said. The accused, identified as Mohammed Ansil, is a third-year Bachelor of Computer Applications (BCA) student and a resident of Aluva in Keralam’s Ernakulam district. He allegedly operated under the dark web alias ‘drazexx’ and had developed an Application Programming Interface (API) to facilitate access to and the sale of the compromised data. Addressing a press conference on Friday (December 11), Additional Director-General of Police (Maharashtra Cyber) Yashasvi Yadav said the stolen data had also been sold overseas. However, investigators had not yet established any cross-border links involving the accused. Ansil was produced before a court"
   },
   {
-   "url": "https://www.ndtv.com/india-news/rights-body-issues-notice-to-keralam-government-over-furniture-video-ad-12447823#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/new-rift-in-trinamool-punches-rain-during-meeting-at-mamata-banerjees-home-12452240#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Rights Body Issues Notice To Keralam Government Over Furniture Video Ad",
+   "headline": "New Rift In Trinamool? Punches Rain During Meeting At Mamata Banerjee's Home",
    "source": "NDTV",
-   "blurb": "According to the proceedings of the case, dated December 10, the complainant alleged that the promotional video also \"demeaned religious figures\" and has the \"potential to disturb religious harmony and public order\".",
+   "blurb": "A Mamata camp leader has alleged that he was assaulted by another party leader during a meeting of student and youth workers held at Mamata Banerjee's home.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/9-prohibited-e-cigarettes-seized-from-gurugram-s-galleria-market-shop-fir-filed-101796951758713.html",
+   "url": "https://www.hindustantimes.com/india-news/india-admitted-as-full-member-state-ancient-civilizations-forum-shekhawat-101797014296013.html",
    "deck": "news",
    "section": "India",
-   "headline": "9 prohibited e-cigarettes seized from Gurugram’s Galleria Market shop; FIR filed",
+   "headline": "India admitted as full member state Ancient Civilizations Forum: Shekhawat",
    "source": "Hindustan Times",
-   "blurb": "The raid was conducted at Real Magic Paan, Shop No. 007, following a tip-off about the alleged illegal stocking and sale of e-cigarettes and tobacco products",
-   "text": "A joint team of the Food and Drugs Administration (FDA) and the Gurugram health department seized nine prohibited electronic cigarettes and several packets of imported cigarettes during a raid at a shop in Gurugram’s Galleria Market on Thursday. A first information report (FIR) has been registered at Sector 29 police station following a complaint by the officials. The raid was conducted at Real Magic Paan, Shop No. 007, following a tip-off about the alleged illegal stocking and sale of e-cigarettes and tobacco products, officials said. The team recovered nine ELFBAR Ice King electronic cigarettes in five different flavours, along with packets of imported cigarettes and other tobacco products. Officials also found tobacco products without the mandatory pictorial health warnings, a violation of the Cigarettes and Other Tobacco Products Act (COTPA), 2003. The raid was conducted by Dr Ajay Kumar, nodal officer for the National Tobacco Control Programme (NTCP) and COTPA, and Dr Suresh Kumar, drugs control officer, FDA Gurugram-II, along with other officials. The seized products were inventoried, sealed and handed over to the police. A written complaint was submitted"
+   "blurb": "India admitted as full member state Ancient Civilizations Forum: Shekhawat",
+   "text": "New Delhi, India has been admitted as a \"full member state\" of the Ancient Civilizations Forum, Union Culture Minister Gajendra Singh Shekhawat said on Friday, asserting the country joins the forum with a commitment to champion its civilisational heritage and strengthen cooperation in heritage preservation and restitution. \"Honoured to address the Ministerial Meeting of the Ancient Civilizations Forum in Rome following India's admission as a Full Member State. On behalf of 1.4 billion Indians, expressed gratitude to all Member States for this recognition,\" he said on X. \"​India joins the Forum with a commitment to champion its civilisational heritage, strengthen cooperation in heritage preservation and restitution, promote cultural exchanges and foster intercultural understanding guided by the timeless philosophy of Vasudhaiva Kutumbakam – The World is One Family,\" he added. Shekhawat said from ancient trade links with Rome to India's enduring knowledge traditions, our civilisational connections offer a strong foundation for deeper global partnerships. \"​India looks forward to contributing meaningfully to this important platform. #AncientCivilizationsForum,\" the minister said. Shekhawat has returned from an official visit to Rome, during which he meet"
   },
   {
-   "url": "https://www.thehindu.com/news/national/assam/in-assam-alleged-mafia-payments-hiked-land-revenue-rates-hurt-families-already-facing-high-inflation/article71800437.ece",
+   "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
    "deck": "news",
    "section": "India",
-   "headline": "In Assam, alleged mafia payments, hiked land revenue rates hurt families already facing high inflation",
+   "headline": "What next after lapse of Ganga Water Treaty? | Explained",
    "source": "The Hindu",
-   "blurb": "Raijor Dal MLA Akhil Gogoi revives accusations that BJP-led Assam government is running an ‘illegal syndicate raj’; land revenue rates have recently shot up by up to 233%; families slash food expenses to save for education",
-   "text": "‘Allegations of trade syndication, involving the illegal collection of money at most stages from farm or mine to market or factory, have been common since the 1980s, when armed groups began running parallel governments in Assam and elsewhere in the northeast.’ | Photo Credit: ANI Rakmi Marak, 52, a Garo vegetable vendor, has made the 90 km journey from her Assam-Meghalaya border village in Kamrup district to Guwahati, six days a week, for the last 30 years. She pays ₹200 per day — the unofficial rate varies from ₹20 to ₹1,000 depending on the area and specific dates — to a local strongman in one of Guwahati’s commercial zones to keep her footpath space. “It used to be ₹10 a few years ago. We have to pay along the way, too. If we do not factor these ‘taxes’ into the prices of our vegetables, how can we sustain?” she says. She is paying the price for living in what Raijor Dal MLA Akhil Gogoi called an “illegal syndicate raj” run by Assam’s Bharatiya Janata Party-led government, an alleged mafia network"
+   "blurb": "Though the agreement is no longer in force, water will not stop flowing to Bangladesh, but India will be free of its treaty commitments that it adhered to for the past three decades",
+   "text": "Indo-Bangladesh water management dispute: Map shows India, Bangladesh, Bhutan and Nepal and the rivers Brahmaputra, Yamuna, Ganga and others. (1988) | Photo Credit: The Hindu The story so far: The India-Bangladesh Ganga Water Treaty, signed in 1996, lapsed on Saturday (December 12, 2026), ending three decades of cooperation between the two countries over sharing of the waters of the Ganga, which flows as Padma in the lower riparian country. The treaty guaranteed “fair and equitable” sharing and provision of “immediate consultation” in case water in the Farakka barrage in West Bengal fell below 50,000 cusecs “in any 10-day period” and resolution of water-sharing issues “in accordance with the principles of equity, fair play and no harm to either party”. With the treaty no longer in force, water will not stop flowing to Bangladesh, but there will be an element of unpredictability, as India will be free of its treaty commitments that it has adhered to for the past three decades. The treaty, which does not have a provision for automatic extension, can be renewed by mutual consultation. But the two"
   },
   {
-   "url": "https://www.ndtv.com/india-news/2-couples-among-5-linked-to-conversion-racket-targeting-dalits-held-in-up-12447261#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/how-punjab-doctor-turned-rehab-centres-into-rs-417-crore-drug-racket-12452304#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "2 Couples Among 5 Linked To Conversion Racket Arrested In UP: Cops",
+   "headline": "How Punjab Doctor Turned Rehab Centres Into Rs 417-Crore Drug Racket",
    "source": "NDTV",
-   "blurb": "The police also seized Christian religious books, diaries, attendance records of people attending religious meetings, nine mobile phones and a motorcycle allegedly used for the activities.",
+   "blurb": "Bansal was arrested on December 10 under the Prevention of Money Laundering Act (PMLA) and produced before a special court in SAS Nagar, which granted the ED five days of custody.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/50-of-states-ratify-delimitation-bill-over-to-president-murmu-now-for-final-assent-101796950629514.html",
+   "url": "https://www.hindustantimes.com/india-news/any-capable-woman-can-aspire-for-top-post-amruta-fadnavis-amid-cm-sule-buzz-101797009195633.html",
    "deck": "news",
    "section": "India",
-   "headline": "50% of states ratify delimitation bill, over to President Murmu now for final assent",
+   "headline": "Any capable woman can aspire for top post: Amruta Fadnavis amid 'CM Sule' buzz",
    "source": "Hindustan Times",
-   "blurb": "With this, half of India’s 28 states have ratified the bill, clearing a key hurdle in implementing the landmark plan that will reshape India’s democracy.",
-   "text": "The Bharatiya Janata Party-ruled states of West Bengal, Odisha, Uttarakhand and Gujarat ratified the 132nd Constitution amendment bill on Thursday, bringing to 14 the number of provinces that have approved the landmark legislation that expands the Lok Sabha and legislative assemblies and paves the way for 33% women’s quota in these bodies. With this, half of India’s 28 states have ratified the bill, clearing a key hurdle in implementing the landmark plan that will reshape India’s democracy. It will now be sent to Rashtrapati Bhavan for the President’s assent. A notification following the Presidential assent is likely next week, said people aware of the details. According to functionaries aware of the details, the Union government wants to fast-track the legal process as the delimitation panel will get less than three years to redraw the constituencies. “We are on a fast track… as soon as 14 states ratify the bills and they get the Presidential approval, then these will be notified in the gazette,” said a senior government functionary. Earlier, the 101st Amendment Act, 2016 (Goods and Services Tax) was also"
+   "blurb": "Amruta Fadnavis's statement came amid some leaders of the NCP (SP) pitching for party MP Supriya Sule as Maharashtra's first woman chief minister.",
+   "text": "Mumbai, Dec 11 (PTI) Maharashtra Chief Minister Devendra Fadnavis' wife Amruta Fadnavis on Friday said a woman should become the state's chief minister, adding that \"any woman who has that spark\" has as much chance to reach the top post as \"Supriya Tai\". Her statement came amid some leaders of the Sharad Pawar-led NCP (SP) pitching for party MP Supriya Sule as Maharashtra's first woman chief minister. \"A woman should become the chief minister of Maharashtra. Your daughter too can become the chief minister. If she is capable, encourage her, educate her and allow her to work. Any woman who has that spark can become the chief minister. She has as much chance as Supriya Tai (Sule),\" she told reporters when asked about the ongoing political buzz. NCP (SP) MP Dhairyasheel Mohite-Patil recently urged the BJP to consider Sule for"
   },
   {
-   "url": "https://economictimes.indiatimes.com/industry/energy/india-us-launch-energy-security-partnership-ahead-of-modis-visit/articleshow/136639885.cms",
+   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-iron-and-steel-to-merge-three-subsidiaries/articleshow/136666142.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "India, US launch Energy Security Partnership ahead of Modi's visit",
+   "headline": "Vedanta Iron and Steel to merge three subsidiaries",
    "source": "Economic Times",
-   "blurb": "The United States and India formally launched the Energy Security Partnership to enhance bilateral energy ties. This initiative aims to expand trade and investment while promoting cooperation on critical minerals.",
-   "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Gold rate today, December 10, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers Canada's PM Carney to skip Modi's Toronto rally, focus on trade talks during Ottawa meeting Audi, Volkswagen to hold board meetings on US plant next week, source says 8th Pay Commission salary structure: How much extra salary can Level 3–10 employees get from 2 DA hikes in 2027?"
+   "blurb": "Under the proposed scheme of arrangement, shareholders of ESL will receive 107 equity shares of VISL for every 196 equity shares held in ESL. No shares will be issued or allotted by VISL pursuant to the amalgamation of SRL and SMCL, as both are direct or indirect wholly owned subsidiaries of VISL.",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 1 crore turned into Rs 13.5 crore in 5 years: India’s 10 fastest wealth creators Tata Sons 'forced' listing a 'coerced transfer of control': Rahul Gandhi says India Inc watches like lambs to the slaughter Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means"
   },
   {
-   "url": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html",
+   "url": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX",
+   "headline": "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration",
    "source": "Business Standard",
-   "blurb": "Corporate banking infrastructure startup TBX, formerly TransBnk, will use the funds to scale its trade finance and commercial cards businesses and expand into the US and Middle East",
+   "blurb": "The $11.75 billion acquisition places Sun Pharma among the world's top 25 drugmakers, expands its innovative medicines portfolio and increases the company's debt burden",
    "text": "Don't miss the most important news and views of the day. Get them on our Telegram channel"
   },
   {
-   "url": "https://www.livemint.com/companies/news/us-lawmakers-slam-nvidia-ceo-jensen-huang-after-closed-door-hearing-i-don-t-think-he-should-be-ceo-11796951776675.html",
+   "url": "https://www.livemint.com/companies/news/n-chandrasekaran-shapoor-mistry-discuss-buyback-of-sp-group-s-18-37-stake-in-tata-sons-report-11797039153452.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "US lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing: 'I don’t think he should be CEO'",
+   "headline": "N Chandrasekaran, Shapoor Mistry discuss buyback of SP Group’s 18.37% stake in Tata Sons: Report",
    "source": "Mint",
-   "blurb": "Republican House lawmakers slammed Huang on Thursday after a closed-door, classified hearing on Capitol Hill, as Huang made his third appearance before Congress in 10 days.",
-   "text": "Republican House lawmakers slammed Huang on Thursday after a closed-door, classified hearing on Capitol Hill, as Nvidia CEO Jensen Huang made his third appearance before Congress in 10 days. Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers investigating how his company’s most high-end chips made their way to China, according to the Associated Press. Lawmakers are probing his affair with Alice Huang and the role that the Singapore-based company, Megaspeed, which formerly employed her, might have played in getting Nvidia chips to China. Both Democratic and Republican lawmakers dig into Nvidia’s business with China, the United States’ chief rival in developing artificial intelligence technology. Senators are also expected to hear soon from Commerce Secretary Howard Lutnick as they question whether his department adequately enforced export controls. In prepared remarks, Huang said his affair with a Chinese businesswoman who US officials believe was a spy for Beijing and his use of his personal devices while visiting China were “mistakes” he is making sure won't"
+   "blurb": "The discussion centred on what exactly the SP Group was demanding so that three-way discussions involving SP Group, Tata Sons and Tata Trusts Chairman Noel Tata could be initiated, sources said.",
+   "text": "Tata Sons Chairman N Chandrasekaran and Shapoorji Pallonji Group Chairman Shapoor Mistry held discussions in Mumbai on a proposed share buyback deal to raise about ₹ 25,000 crore by monetising up to 5 per cent of the SP Group’s 18.37 per cent stake in Tata Sons, sources told The Statesman on Friday. The discussion centred on what exactly the SP Group was demanding so that three-way discussions involving SP Group, Tata Sons and Tata Trusts Chairman Noel Tata could be initiated, sources said. Executives from both Tata Sons and the SP Group are also reportedly working on a framework based on the discussions ahead of a formal meeting involving the SP Group, Tata Sons and Tata Trusts Chairman Noel Tata. Meanwhile, Chandrasekaran is said to be keen to get a sense of the SP Group's expectations before initiating formal discussions involving Noel Tata. \"The idea is to gain a clearer understanding of what the SP Group needs so that the three-way discussions can begin with a broad alignment on the way forward,\" a source told the Economic Times. The report"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-free-trade-pact-with-canada-an-explainer/articleshow/136654622.cms",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "India's free trade pact with Canada: An explainer",
+   "source": "Economic Times",
+   "blurb": "India and Canada are set to announce the conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA) following talks between Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney.",
+   "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Gold rate today, December 10, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers Tata Sons 'forced' listing a 'coerced transfer of control': Rahul Gandhi says India Inc watches like lambs to the slaughter Audi, Volkswagen to hold board meetings on US plant next week, source says One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means"
+  },
+  {
+   "url": "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Pros and cons of investing in Afcons Infrastructure",
+   "source": "Mint",
+   "blurb": "Should investors consider the stock of Afcons Infra?",
+   "text": "Shares of infrastructure engineering and construction company Afcons Infrastructure Ltd have been in the news recently. After a sharp jump at the start of the month, Afcons Infra gave up its gains rather quickly. Investors in this stock have not had anything to celebrate over the last two years. The stock is down over 60% from its January 2025 peak. In this editorial, we will discuss the pros and cons of investing in the stock of Afcons Infra. Well-established position: Incorporated in 1959, Afcons Infrastructure, the flagship of the Shapoorji Pallonji Group, is a pioneering infrastructure engineering and construction company. With a six-decade legacy of delivering complex projects, the Mumbai-based firm is one of the top companies in India's burgeoning infrastructure sector. It primarily operates as an engineering, procurement, and construction (EPC) company. It has a presence in over 30 countries across diverse engineering verticals: Major projects the company has completed include the Chenab rail bridge (the world’s highest railway arch bridge), the Atal tunnel (the world’s longest highway tunnel above 10,000 feet), the Kolkata east-west metro (India’s first underwater"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Ryanair reports data breach, affecting half a million passengers",
+   "source": "BBC Business",
+   "blurb": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "text": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident. The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said. UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information. The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since. This week alone Woolworths in Australia and Australia Post experienced cyber-attacks affecting millions of customers. Changi airport in Singapore said the personal data of about 1.7 million passengers had been stolen. Hungarian low-cost airline Wizz Air has confirmed several customer accounts were affected in a security incident on Thursday. Food manufacturer Nestle also confirmed on Thursday that hackers had accessed some of its data, including information about staff and customers. In the UK"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/hc-sets-aside-vedanta-arbitration-win-on-rajasthan-oil-costs-backs-govt/articleshow/136666079.cms",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt",
+   "source": "Economic Times",
+   "blurb": "The ruling is a significant victory for the government in a long-running dispute over cost recovery and the sharing of petroleum revenues, with potential implications for the state's entitlement to profits from one of India's most important oil-producing blocks.",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 1 crore turned into Rs 13.5 crore in 5 years: India’s 10 fastest wealth creators Tata Sons 'forced' listing a 'coerced transfer of control': Rahul Gandhi says India Inc watches like lambs to the slaughter Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/coca-cola-india-enters-wellness-segment-with-mankind-launches-nyte-don-126121101145_1.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Coca-Cola India enters wellness segment with Mankind, launches Nyte Don",
+   "source": "Business Standard",
+   "blurb": "Developed in collaboration with Mankind Consumer Products, Nyte Don contains extracts of ashwagandha and safed musali and is priced at ₹100 for a 330 ml can",
+   "text": "Coca-Cola India has launched Nyte Don, a wellness beverage made with ashwagandha and safed musali extracts, in partnership with Mankind Consumer Products. (Photo/Unsplash) Don't miss the most important news and views of the day. Get them on our Telegram channel"
+  },
+  {
+   "url": "https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "SAT order gives Jane Street fresh ammunition to challenge Sebi’s manipulation case",
+   "source": "Mint",
+   "blurb": "The SAT, in an order dated 9 December, directed Sebi to provide Jane Street with missing trade and order log data, along with details of counterparties’ trades, with their names, broker details and permanent account numbers masked.",
+   "text": "The Securities Appellate Tribunal’s (SAT) decision to grant Jane Street access to additional trading data may help the US hedge fund test Sebi’s allegations of market manipulation and build a stronger defence against the regulator’s case, according to legal experts. The SAT, in an order dated 9 December, directed the Securities and Exchange Board of India (Sebi) to provide Jane Street with missing trade and order log data, along with details of counterparties’ trades, with their names, broker details and permanent account numbers (PAN) masked. While granting partial relief, SAT rejected the firm’s broader demand for access to documents collected during Sebi’s ongoing investigation. The additional data could allow Jane Street to reconstruct trading activity and test Sebi’s allegation that it artificially influenced the Bank Nifty index by combining trades in the underlying stocks and futures with positions in index options. The firm could also examine whether the price movements cited by the regulator were caused by its own trades or reflected broader market activity, experts said. “This allows Jane Street to reconstruct trading activity more comprehensively and examine whether"
   },
   {
    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/hemraj-group-builds-rice-plants-in-nigeria-expands-export-reach-across-asia-and-africa/articleshow/136620669.cms",
@@ -210,175 +264,130 @@
    "text": "Hemraj Group, an agro-processing and export company founded in 1958 in West Bengal, has grown into a business of around ₹2,000 crore with plants in India and Nigeria, operations in Vietnam and trade partners across Asia, Africa, Europe, Australia and the Americas. The group is led by Managing Director Rishi Agarwal, the third generation of the founding family. KYC and KYB: Narayana Hrudayalaya – What a new hospital bed costs, and who pays for it. Part 2 of 3 Bitcoin was built to have no boss. Is that now its biggest problem? Warren Buffett and gold: Why even he was caught on the wrong foot KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3"
   },
   {
-   "url": "https://www.livemint.com/market/bonds/the-bond-market-is-on-the-brink-of-sending-a-scary-economic-signal-11796952754253.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "The bond market is on the brink of sending a scary economic signal",
-   "source": "Mint",
-   "blurb": "Currently, a 10-year note is yielding just 0.15% more than a 2-year note, the slimmest gap since Dec. 18, 2024. That means the curve is close to inverting, which will happen if and when that differential flips into negative territory.",
-   "text": "The bond market is on the cusp of signaling that Federal Reserve’s rate increases will cause a recession. Close attention is being paid to the yield curve, which compares the rates on short-term U.S. government bonds with longer-term rates. The curve’s slope reflect bond investors’ collective views about the future. Historically, a positive slope indicates that the U.S. economy is about to expand, while a downward slope—known as an inversion of the yield curve—portends a recession in about a year. Currently, a 10-year note is yielding just 0.15% more than a 2-year note, the slimmest gap since Dec. 18, 2024. That means the curve is close to inverting, which will happen if and when that differential flips into negative territory. The Fed’s projection of two rate hikes next year has shoved the market toward this potential inversion scenario. “Investors are betting the tightening will bite into the economy,” writes David Rosenberg, founder of Toronto-based Rosenberg Research & Associates. These concerns are reflected in key stock indexes, which fell about 3% on Thursday while the U.S. dollar rose by 1%. The"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "source": "BBC Business",
-   "blurb": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "text": "Drivers are being charged 10 to 12 pence more per litre of petrol in parts of the country where there were fewer retailers to choose from, the competition regulator has warned. The Competition and Markets Authority (CMA) found retailers were setting higher prices in some \"blackspots\" where there were fewer options for drivers, describing it as a \"postcode lottery\" for drivers. The regulator advised that some drivers could save up to £200 per year by using fuel price comparison tools. Motoring organisation, the AA, said the report was a \"devastating indictment\" of the way the industry operated. Another motoring organisation, the RAC, said the findings were \"disappointing\", especially given the ongoing squeeze on household budgets. The blackspots - where petrol stations charge higher prices due to weaker competition in their locations - are dispersed across the country and appear in most regions, rather than being concentrated in one part of the UK. Some are in remote areas, but they were also found in relatively populated places such as Braintree in Essex, and Hull. The CMA said despite the wholesale cost"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/industry/services/education/parul-university-hosts-10th-convocation-with-manoj-bajpayee-p-v-sindhu-and-palki-sharma-as-guests/articleshow/136629341.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Parul University hosts 10th convocation with Manoj Bajpayee, P. V. Sindhu and Palki Sharma as guests",
-   "source": "Economic Times",
-   "blurb": "Parul University celebrated its remarkable 10th Convocation Ceremony, welcoming more than 23,000 attendees to honor the achievements of graduates. Esteemed speakers like Manoj Bajpayee, P. V. Sindhu, and Palki Sharma inspired students during the event.",
-   "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Man declared Rs 20.70 lakh income in ITR but tax dept found undisclosed foreign bank account and issued notice; taxpayer fought back and won in Delhi HC on this ground Canada's PM Carney to skip Modi's Toronto rally, focus on trade talks during Ottawa meeting Audi, Volkswagen to hold board meetings on US plant next week, source says Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks"
-  },
-  {
-   "url": "https://www.business-standard.com/companies/news/ranjan-pai-s-claypond-capital-leads-250-crore-funding-round-in-frido-126121001517_1.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Ranjan Pai's Claypond Capital leads ₹250 crore funding round in Frido",
-   "source": "Business Standard",
-   "blurb": "Existing investor OrbiMed participated in the funding round of the consumer health brand, whose annualised revenue run rate grew tenfold to ₹600 crore in less than three years",
-   "text": "Ganesh Sonawane, co-founder and CEO, and Arif Khan, co-founder and COO of Frido. Don't miss the most important news and views of the day. Get them on our Telegram channel"
-  },
-  {
-   "url": "https://www.livemint.com/companies/people/tata-sons-listing-ipo-shriram-group-thyagarajan-11796897489535.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Don't kick a machine that works’: R. Thyagarajan's warning on Tata Sons listing",
-   "source": "Mint",
-   "blurb": "The 89-year-old founder of Shriram Group warns that forcing Tata Sons to list will quietly damage its culture. The Gandhian entrepreneur also speaks candidly on Ajay Piramal, crony capitalism and executive pay.",
-   "text": "Ramamurthy Thyagarajan—known simply as RT in corporate circles—shuns the spotlight. After founding the Shriram Group, the 89-year-old entrepreneur gave up his personal stake in favour of a trust that now owns a portion of the group’s businesses. Fiercely outspoken against over-regulation, he runs his enterprises through an uncompromising Gandhian lens. In an industry obsessed with outsized payouts, many of his employees reportedly draw below-market salaries—a deliberate choice rooted in his conviction that extreme executive wealth has no place in a country still grappling with poverty. In a rare interview with Mint at the group’s Chennai headquarters, he weighed in on a range of issues—crony capitalism in India, the Tata Sons listing debate, why he has kept his family out of Shriram, and Piramal’s entry and exit as a shareholder, among others. Being an entrepreneur is a thankless job. I saw somebody’s interview on YouTube—that person says that the rules and regulations governing his business are the worst in India. My feeling has always been that if you put constraints on people doing things, everything will only slow down. When you"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-seek-intelligence-sharing-safeguards-after-2023-diplomatic-rupture-pact-likely-during-modi-visit/articleshow/136617518.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "India, Canada seek intelligence-sharing safeguards after 2023 diplomatic rupture; pact likely during Modi visit",
-   "source": "Economic Times",
-   "blurb": "India and Canada are working towards finalizing an accord to protect classified government information. Prime Minister Narendra Modi's bilateral visit to Canada is scheduled for December 11 and 12. This proposed agreement aims to enhance cooperation in defense, security, and advanced technology sectors.",
-   "text": "India and Canada are working towards finalizing an accord to protect classified government information. Prime Minister Narendra Modi's bilateral visit to Canada is scheduled for December 11 and 12. This proposed agreement aims to enhance cooperation in defense, security, and advanced technology sectors. Relations between the two countries have been strained due to recent diplomatic issues. Both governments are hopeful that this agreement will rebuild trust and facilitate deeper collaboration. KYC and KYB: Narayana Hrudayalaya – What a new hospital bed costs, and who pays for it. Part 2 of 3 Bitcoin was built to have no boss. Is that now its biggest problem? Warren Buffett and gold: Why even he was caught on the wrong foot KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3 Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits. Trump temper on H-1B visas is forcing Indians to do these things to stay put in"
-  },
-  {
-   "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/",
+   "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Govt Withdraws SIM Binding Mandate Amid Industry Outcry",
+   "headline": "Amid Skirmishes With Meta, Instinct Brings Personal AI Agents To Android & iOS Apps",
    "source": "Inc42",
-   "blurb": "The Centre has reportedly withdrawn its SIM binding mandate, which would have required messaging apps like WhatsApp and Telegram to…",
-   "text": "The telecom ministry has now directed messaging platforms to take a “graded” approach towards compliance with the SIM binding mandates The directive, which was slated to come into effect from January 1, would have locked out anyone who accessed a single account on multiple handsets According to data sourced from the home ministry, Indians lost ₹22,495 Cr to cyber fraud in 2025 compared with ₹22,845 Cr in 2024. The directive, which was slated to come into effect from January 1 , would have locked out anyone who accessed a single account on multiple handsets or whose registered SIM card was not in their phone. According to a letter seen by Reuters, the government backed away from the fraud-prevention measure that Meta opposed as impractical. A government official also told the news agency that mandating SIM binding “at once” could have potentially risked chaos, adding that many users in rural areas would not have “even know what the mandate was”. “Target is not to give panic to legitimate ​users. It is to … stop cyber fraud,” the official quoted above reportedly"
+   "blurb": "Amid its tug of war with social media giant Meta, AI-powered personal assistant platform Instinct has rolled out its maiden…",
+   "text": "Instinct CEO Noah Shinn said that the platform’s Android app is currently live, adding that an iOS version is rolling out slowly to early-access users As Instinct charts its future course of action, industry watchers believe that the restriction could open Meta to scrutiny from the CCI Amid its tug of war with social media giant Meta, AI-powered personal assistant platform Instinct has rolled out its maiden mobile app. In a post on X, Instinct cofounder and CEO Noah Shinn said that the platform’s Android app is currently live, adding that an iOS version is rolling out slowly to early-access users. Meanwhile, the agent will remain available for access on other messaging platforms such as Telegram and Signal. Besides the app, the startup is also expanding to other messaging channels. Shinn said the company also debuted on the RCS (rich communication services) for Android users in the US this week. He added that the feature will be expanded to countries “soon”. For context, RCS is an upgraded form of text messaging, which allows users to send photos, read receipts, and"
   },
   {
-   "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
+   "url": "https://entrackr.com/news/table-space-gets-sebi-nod-for-rs-800-cr-fresh-issue-12900154",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+   "headline": "Table Space gets SEBI nod for Rs 800 Cr fresh issue",
    "source": "Entrackr",
-   "blurb": "Consumer appliances maker Atomberg Technologies has raised Rs 596.41 crore from anchor investors ahead of its initial public offering (IPO), according to an exchange filing. The company allotted 4.69 crore equity shares to anchor investors at Rs 127 per share on December 10.",
-   "text": "Consumer appliances maker Atomberg Technologies has raised Rs 596.41 crore from anchor investors ahead of its initial public offering (IPO), according to an exchange filing. The company allotted 4.69 crore equity shares to anchor investors at Rs 127 per share on December 10. The anchor book saw participation from several domestic and global investors, including Fidelity, SBI Mutual Fund, ICICI Prudential, HDFC Mutual Fund, Nippon India Mutual Fund, Aditya Birla Sun Life Mutual Fund and BlackRock. Other participants included T. Rowe Price, Motilal Oswal, Kotak Mahindra Mutual Fund, UTI Mutual Fund, Mirae Asset, DSP Mutual Fund, Invesco, HSBC and 360 ONE. Insurance companies such as Bajaj Life Insurance, Kotak Mahindra Life Insurance, Axis Max Life and Bharti AXA Life Insurance also participated in the anchor round. The OFS will see existing investors, including A91 Partners, Temasek-backed V-Sciences Investments, Jungle Ventures, Inflexor Ventures, Steadview Capital and Survam Partners, partially offload their stakes. A91 Partners is the largest seller in the OFS and is set to make around 14X returns on its investment. On the financial front, Atomberg reported a 34.8% year-on-year"
+   "blurb": "Managed workspace provider Tablespace Technologies (Table Space) has received final observations from the Securities and Exchange Board of India (SEBI) for its proposed initial public offering (IPO).",
+   "text": "Managed workspace provider Tablespace Technologies (Table Space) has received final observations from the Securities and Exchange Board of India (SEBI) for its proposed initial public offering (IPO). The proposed IPO comprises a fresh issue of equity shares worth up to Rs 800 crore and an offer for sale (OFS) of up to 6.54 crore equity shares. Hillhouse-backed AGS TS II Holdings Pte Ltd, the largest shareholder, will offload up to 4.98 crore shares through the OFS. Co-founders Karan Chopra and Kunal Mehra will sell up to 13.11 lakh and 1.01 crore shares, respectively. The OFS will also include shares from Srinivas Prasad (19.67 lakh), Narendra Kumar Kamaraju (7.24 lakh), RSP Real Estate LLP (8.40 lakh) and Ramachandra Venkatasubba Rao (7.24 lakh). The company had filed its draft red herring prospectus (DRHP) with SEBI in August 2026. It plans to use the fresh issue proceeds primarily to repay or prepay borrowings worth Rs 550 crore, besides funding inorganic growth through acquisitions and general corporate purposes. Founded in 2017, Bengaluru-based Table Space provides managed workspace solutions to global capability centres (GCCs), Fortune"
   },
   {
-   "url": "https://economictimes.indiatimes.com/tech/technology/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/articleshow/136621086.cms",
+   "url": "https://economictimes.indiatimes.com/tech/tech-and-gadgets/amazon-quick-commerce-fast-growing-in-india-learning-help-serve-other-markets-amit-agarwal/videoshow/136656915.cms",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+   "headline": "Amazon quick commerce fast-growing in India, learnings help serve other markets: Amit Agarwal",
    "source": "ET Tech",
-   "blurb": "Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to",
-   "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Man declared Rs 20.70 lakh income in ITR but tax dept found undisclosed foreign bank account and issued notice; taxpayer fought back and won in Delhi HC on this ground Canada's PM Carney to skip Modi's Toronto rally, focus on trade talks during Ottawa meeting Audi, Volkswagen to hold board meetings on US plant next week, source says Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks"
+   "blurb": "",
+   "text": "India is embracing AI-driven quick commerce at unexpected pace. It's the most advanced emerging market for Amazon, says Amit Agarwal, Senior Vice President, Emerging Markets and Selling Partner Services. The Seller-Platform partnership is getting AI integrated and helping better reach and faster delivery. India is embracing AI-driven quick commerce at unexpected pace. It's the most advanced emerging market for Amazon, says Amit Agarwal, Senior Vice President, Emerging Markets and Selling Partner Services. The Seller-Platform partnership is getting AI integrated and helping better reach and faster delivery. India is embracing AI-driven quick commerce at unexpected pace. It's the most advanced emerging market for Amazon, says Amit Agarwal, Senior Vice President, Emerging Markets and Selling Partner Services. The Seller-Platform partnership is getting AI integrated and helping better reach and faster delivery. India is embracing AI-driven quick commerce at unexpected pace. It's the most advanced emerging market for Amazon, says Amit Agarwal, Senior Vice President, Emerging Markets and Selling Partner Services. The Seller-Platform partnership is getting AI integrated and helping better reach and faster delivery. India is embracing AI-driven quick commerce at unexpected"
   },
   {
-   "url": "https://inc42.com/buzz/apple-to-open-seventh-india-store-in-hyderabads-kukatpally/",
+   "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Update Apple Opens Seventh India Store In Hyderabad’s Kukatpally",
+   "headline": "Update InCred IPO Closes With 4.41X Oversubscription",
    "source": "Inc42",
-   "blurb": "Update | December 11, 02:22 IST Apple has opened its seventh official store in India in Hyderabad. Located at Lake…",
-   "text": "The new store, which will open at Lake Shore Mall in Hyderabad’s Kukatpally, will offer the complete lineup of Apple products and services With the latest store, Apple will be looking to further deepen its presence in India, drive sales and streamline user experience Buoyed by strong demand, Apple India’s net profit zoomed 66% YoY to ₹5,311 Cr in FY26, while operating revenue grew 31.4% YoY to ₹1.04 Lakh Cr Apple has opened its seventh official store in India in Hyderabad. Located at Lake Shore-Y Junction Mall, the store allows customers to purchase the company’s products and access customer care services. In a statement, Apple said that the new store launch builds on its existing presence in the city, which is home to the iPhone maker’s R&D and retail customer care teams. “We’re delighted to open Apple Kukatpally, our first store in Hyderabad, and bring the very best of Apple to even more customers in India,” said Apple’s senior vice president of retail and people Deirdre O’Brien. Apple continues to expand its retail footprint in India. The iPhone maker is"
+   "blurb": "Update | December 11, 2026, 20:10 IST Subscription for InCred Holdings’ IPO ended the third day of bidding with an…",
+   "text": "The ₹1,494 Cr IPO includes a ₹750 Cr fresh issue to strengthen InCred Finance’s capital base and support lending. Ahead of the public issue, InCred raised ₹445.2 Cr from anchor investors , including BlackRock, Abu Dhabi Investment Authority (ADIA), and SBI Mutual Fund, on Tuesday. The company has set its IPO price band at ₹123-₹130 per share , valuing it at about ₹9,475 Cr ($1 Bn) at the upper end. At the upper end of the price band, the ₹1,494 Cr issue comprises a fresh issue of up to ₹750 Cr and an OFS of up to ₹744 Cr by existing shareholders. KKR India Financial Investments and Moore Strategic Ventures are among the selling shareholders. InCred plans to invest the net fresh issue proceeds in its wholly owned subsidiary, InCred Financial Services, which operates under the InCred Finance brand. The infusion will strengthen the lending arm’s Tier I capital base and support onward lending. On the financial front, InCred Holdings’ consolidated net profit rose 65.4% to ₹320.5 Cr in H1 FY27 from ₹193.8 Cr a year earlier. Operating revenue increased"
   },
   {
-   "url": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881",
+   "url": "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "LIC, GIC and Khazanah lead OYO parent PRISM’s Rs 1,507 Cr IPO anchor book",
+   "headline": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
    "source": "Entrackr",
-   "blurb": "OYO parent PRISM (formerly Oravel Stays) has raised Rs 1,507 crore from anchor investors ahead of its initial public offering (IPO), with Singapore’s GIC, Malaysia’s Khazanah and India’s Life Insurance Corporation (LIC) as the lead investors, according to the sources familiar with the matter.",
-   "text": "OYO parent PRISM (formerly Oravel Stays) has raised Rs 1,507 crore from anchor investors ahead of its initial public offering (IPO), with Singapore’s GIC, Malaysia’s Khazanah and India’s Life Insurance Corporation (LIC) as the lead investors, according to the sources familiar with the matter. PRISM has allotted shares to more than 25 anchor investors at Rs 13 per share. As per the sources, GIC and LIC have been allocated shares worth Rs 250 crore each, while Khazanah received an allocation of Rs 122 crore. Other prominent investors participating in the anchor book include MetLife (PineBridge), ICICI Prudential Life Insurance, Helios, SBI General, SIG, Lucky Securities, Authum and Arrow Multi Asset Fund. Among the other key allocations, MetLife (PineBridge) and Authum received Rs 100 crore each, while Arrow Multi Asset Fund was allotted shares worth Rs 96 crore. Axis Capital, Citigroup Global Markets India, Goldman Sachs, ICICI Securities, InCred Capital, Intensive Fiscal Services, JM Financial and SBI Capital Markets are the book-running lead managers to the issue. The company has reduced the fresh issue size by nearly 50% from Rs 6,650"
+   "blurb": "Global clean energy and technology company Octopus Energy has acquired a majority stake in Noida-based energy technology startup Flock Energy, marking its entry into India's emerging energy flexibility market.",
+   "text": "Global clean energy and technology company Octopus Energy has acquired a majority stake in Noida-based energy technology startup Flock Energy, marking its entry into India's emerging energy flexibility market. The partnership aims to make electricity more affordable and sustainable by helping households and businesses optimize power consumption and maximise the use of renewable energy. As part of the collaboration, the companies plan to launch what they describe as India's largest consumer-led virtual power plant (VPP). The initiative will bring together households, businesses and electricity distribution companies (DISCOMs) to manage energy consumption more efficiently, support grid stability and incentivise consumers to shift electricity usage to periods when renewable power is more readily available. The development comes amid rising electricity demand in India, which is projected to grow by more than 6% annually during the current decade. With the country targeting 500 GW of non-fossil fuel energy capacity by 2030, demand-side flexibility is expected to play an important role in integrating renewable energy into the power grid. Through the partnership, Flock's relationships with Indian utilities will be combined with Octopus Energy's technology"
   },
   {
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february/articleshow/136620905.cms",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-researchers-create-font-to-frustrate-ai-bots/articleshow/136645552.cms",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "DeepSeek weighs $250 billion IPO valuation, filing by early February",
+   "headline": "Australian researchers create font to frustrate AI bots",
    "source": "ET Tech",
-   "blurb": "DeepSeek, which is backed by a clutch of state and private investors, was valued at over 600 billion yuan ($90 billion) after raising over 100 billion yuan in a funding round that concluded in October, said one of the people and two separate people with knowledge of the matter.",
-   "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Man declared Rs 20.70 lakh income in ITR but tax dept found undisclosed foreign bank account and issued notice; taxpayer fought back and won in Delhi HC on this ground Canada's PM Carney to skip Modi's Toronto rally, focus on trade talks during Ottawa meeting Audi, Volkswagen to hold board meetings on US plant next week, source says Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks"
+   "blurb": "Readable to humans, illegible to machines -- a new font launched by an Australian university aims to make it difficult for AI crawlers to scrape published text in order to protect original work.",
+   "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Gold rate today, December 10, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers Canada's PM Carney to skip Modi's Toronto rally, focus on trade talks during Ottawa meeting Audi, Volkswagen to hold board meetings on US plant next week, source says 8th Pay Commission salary structure: How much extra salary can Level 3–10 employees get from 2 DA hikes in 2027?"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1566502.html?ex_cid=OTC-RSS",
+   "url": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
+   "headline": "Gay fifty eases finger fears after van Schalkwyk century",
    "source": "ESPNcricinfo",
-   "blurb": "South Africa maintain dominance by cruising to seven-wicket win in Kimberley",
+   "blurb": "Jorich van Schalkwyk makes century to give England bowlers a stiffer work-out",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "Could Fury-AJ superfight signal new era for boxing?",
+   "headline": "Littler sweeps past Kist to start Worlds title defence",
    "source": "BBC Sport",
-   "blurb": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.",
-   "text": "It is being billed as British boxing's biggest fight in a generation. Heavyweights Tyson Fury and Anthony Joshua will finally meet in Cardiff in the climax to what has become a classic sporting rivalry. But the politics and money that surround this momentous sporting occasion could be just as intriguing as the drama that unfolds inside the ring. So what does Fury versus Joshua tell us about the future direction of boxing and the power struggles in the sport? Since showing the controversial fight between former heavyweight champion Mike Tyson and influencer Jake Paul in 2024, Netflix has become a major force in boxing, a development that will be reinforced by Fury v Joshua, for which the streaming giant has the exclusive live rights. \"Historically, pay-per-view has really narrowed the audience to people who have to pay in the US upwards of $100 (£77) for the biggest fights,\" Gabe Spitzer, vice-president of live sports at Netflix, tells BBC Sport. \"About 125 million people were watching Tyson v Paul live on the same day. The biggest pay-per-view fights of all time"
+   "blurb": "Luke Littler starts his PDC World Championship title defence with a comfortable 3–0 victory over Christian Kist.",
+   "text": "Luke Littler started his PDC World Championship title defence with a comfortable 3–0 victory over Christian Kist. The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he could not have wished for a better start. There was very little jeopardy for the number one seed, with only a break of throw in the third set briefly halting his charge into the second round. Littler has only played seven competitive matches since late September and been struggling with a rare blip in form, but the Warrington-born teenager looked relaxed, gesturing with the crowd as they sang along between sets. He averaged 102.10 and his recent struggles on doubles were not evident as he checked out at 64.29%. \"It was a good game,\" Littler, who also beat Kist in his first ever World Championship game in 2024, told Sky Sports. \"In the first set I was a bit nervous, with a new arena and then losing the bull before, so Christian threw first. \"I just said, 'try"
   },
   {
-   "url": "https://www.thehindu.com/data/champions-in-blue-strangers-in-white-womens-cricket-at-50/article71801133.ece",
+   "url": "https://www.thehindu.com/sport/andhra-fielding-coach-avinash-eyes-india-role/article71805429.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Champions in blue, strangers in white: women’s cricket at 50",
+   "headline": "Andhra fielding coach Avinash eyes India role",
    "source": "The Hindu",
-   "blurb": "Fifty years after their first Test, the Indian women’s team are ODI world champions; now, they need to make a mark in the Test format",
-   "text": "India’s players celebrate with the trophy after winning the ICC Women's Cricket World Cup 2025 one-day international (ODI) final match between India and South Africa at the DY Patil Stadium in Navi Mumbai on November 3, 2025 | Photo Credit: PUNIT PARANJPE Fifty years ago, on October 31, 1976, India’s women played their first international match, a three-day Test against the West Indies in Bengaluru. Last year, on November 2, they beat South Africa by 52 runs at Navi Mumbai to become ODI world champions. Between those two moments lie 626 internationals, and they tell us both how far the team has come and where it is still held back. For three decades, the game was run by the Women’s Cricket Association of India, formed in 1973, on thin resources (Chart 1). India played their first ODI in 1978 and hosted the World Cup the same year. The 2006 merger with the BCCI (Board of Control for Cricket) brought the women’s game into the mainstream, and the first T20 International followed. Two decisions off the field mattered most: equal match"
+   "blurb": "",
+   "text": "Avinash says it is important to be a friend of the players, hear them out and help them through difficult moments. | Photo Credit: EMMANUAL YOGINI It is not so much in victory as in defeat that the true measure of a coach is revealed. On a night when Andhra fell agonisingly short of creating history in the Syed Mushtaq Ali Trophy, the men behind the scenes had little time to come to terms with their own disappointment. They had a heartbroken bunch of cricketers to lift. For A. Avinash, the joys of winning championships and the agony of losing finals are not unfamiliar. Having tasted success with Tamil Nadu earlier in his career, the Andhra fielding coach spoke exclusively to The Hindu about his coaching philosophy and the relationship with his mentor — former India fielding coach R. Sridhar. Avinash had a simple message for his wards ahead of the final. “On such a big occasion, people want to do extraordinary things. But if you do the ordinary things better, that’s more than enough.” For the 44-year-old, knowing when"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1566487.html?ex_cid=OTC-RSS",
+   "url": "https://www.cricinfo.com/ci/content/story/1566610.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Gay finger injury mars England progress in Durban warm-up",
+   "headline": "Swanepoel banned for six matches for leaving in the middle of a final",
    "source": "ESPNcricinfo",
-   "blurb": "England dominate SA Invitational XI but preparations take a blow ahead of Johannesburg Test",
+   "blurb": "The former Lions now Titans allrounder receives punishment for offence made in March",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+   "headline": "Rosenior, a Paris derby and the Ligue 1 title race",
    "source": "BBC Sport",
-   "blurb": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
-   "text": "Sunderland fans flew into Milan from Australia. One even travelled all the way from China just so they could say: \"I was there when we played at the San Siro.\" Yet one of the most glamorous fixtures in the club's 147-year history threatened to turn ugly in front of their huge travelling army of fans as the Black Cats quickly fell 3–0 behind to AC Milan after Noah Sadiki joined an expanding injury list. They dug in after half-time and kept a clean sheet in the second half. But they were unable to give their supporters a Europa League result to remember and after all the excitement of facing the seven-time champions of Europe in their iconic home, Sunderland are heading home - and straight back into a relegation battle. \"It's part of our learning process,\" said Sunderland boss Regis le Bris after his side were taught a lesson by AC Milan. Sunderland are 18th in the Premier League table and host Nottingham Forest on Sunday (14:00 GMT) in a game of huge significance in the relegation fight. \"We want"
+   "blurb": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.",
+   "text": "Before this Saturday's Paris derby, the city hall launched an advertising campaign to promote the match. One of the posters shows both teams' scarves wrapped around the Eiffel Tower. Its caption is fitting, given that Paris St-Germain and Paris FC were once the same club, and reflects the fixture's novelty and lack of animosity: \"Two teams. One Parisian pride.\" Generally speaking, local derbies in French football are a rarity, partly because most stadiums are owned by local councils, which lease to a single club. Until Paris FC's promotion to Ligue 1 in 2025, the French capital had not seen a men's top-flight derby in more than three decades. Now, PSG have competition right on their doorstep. This contrast with neighbouring countries was especially clear in the capital, where the footballing landscape below PSG had long been made up of a patchwork of unstable lower-league clubs. Paris FC, an offshoot of the merger through which PSG themselves were founded in 1970, had spent much of their history meandering around the non-professional divisions. It wouldn't be entirely accurate to paint Paris FC"
   },
   {
-   "url": "https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece",
+   "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-is-the-pressure-on-shreyas-odi-spot-justified/article71804956.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Sindarov — the new monarch on the chess throne",
+   "headline": "IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot justified?",
    "source": "The Hindu",
-   "blurb": "The 21-year-old ends Gukesh’s reign, becomes the 19th World champion; in the youngest-ever battle for the coveted prize, the Uzbek completes the formalities with a game to spare",
-   "text": "Chess grandmaster Javokhir Sindarov of Uzbekistan reacts during a press conference after winning against grandmaster Gukesh Dommaraju of India in round 13 of the FIDE World Chess Championship 2026, in Cologny, near Geneva on December 10, 2026. | Photo Credit: AFP The defending champion had nothing else to do but concede. It was 23 minutes past eight here on a cold, windy, wet night. It was 23 minutes past midnight in Tashkent, the hometown of the new World chess champion. It is about 5,000 km away from here, but you could almost hear the loud cheers and loud cheer from Uzbekistan. Sindarov’s brother Islombek, just the other day, was telling The Hindu how big the World championship match was for people back home. The match was being shown live on large screens in public spaces. The country’s President was talking about the game every day. On this night, he would have to say a lot of things. This could, after all, be possibly the greatest sporting moment in the history of the country that was born only in 1991, following"
+   "blurb": "It may not bode well for the team environment if senior players such as Shreyas aren’t granted a bit more leeway during a lean trot",
+   "text": "Left is right? It remains to be seen whether Kishan, second from left, replaces Shreyas in the XI. | Photo Credit: K.R. DEEPAK As an international cricketer who has been around for nearly a decade, Shreyas Iyer is accustomed to the many vagaries of elite sport. But he wouldn’t have quite envisaged that immediately after standing in for Shubman Gill and leading India to victory in the final ODI of the previous series against New Zealand, he would be stripped of the vice-captaincy for the three-match affair versus Sri Lanka. It has opened the possibility of Shreyas even being dropped from the playing XI. How has it come to this? Current form, admittedly, isn’t in Shreyas’ favour. In 2026, the 32-year-old’s ODI tally is a paltry 286 runs in 13 innings at an average of 23.83. He hasn’t breached the three-figure mark even once, and a highest score of 66 is his only half-century in the entire year. The numbers are unflattering, but form, as the old adage goes, is temporary. If Shreyas has represented the country 87 times, it"
   },
   {
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "source": "TechCrunch",
+   "blurb": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "text": "At a swanky venue on the top floor of San Francisco’s Ferry Building on Thursday, a small crowd of well-dressed onlookers erupted in applause after a robot delivered a salad to a woman’s table. The salad delivery — and no, it was not a lobster salad — was meant to be more than a party trick. It was the public showcase of Roobot, the newest creation from Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay. Hyprlabs has spent the past four years developing Roobot, a robot outfitted with oversized, and sometimes brightly colored tires that’s designed to ferry food from restaurants to customers’s homes or offices. While there are plenty of competitors in this category, including Serve Robotics, Starship, and DoorDash, the Roobot has some unique design features that Kentley-Klay hopes will distinguish it from the burgeoning fleet of delivery bots that increasingly scurry about America’s streets. One of its biggest selling point has nothing to do with hardware. Hyprlabs says it won’t charge a delivery fee — customers who get food delivered by Roobot won’t"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
    "source": "The Verge",
-   "blurb": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
-   "text": "With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3 , which launched today as the first major software update for the recently-released smart display , as reported by 9to5Mac . As part of the update, “Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,” Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a conversation with its AI chatbot. In HomeView Software Version 27.3, Apple also fixed an issue that prevented Siri from not opening or unlocking secure smart home"
+   "blurb": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "text": "Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI , Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets used in the image, and a timeline of changes to the file. Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID. Additionally, Google Cloud"
   },
   {
    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
@@ -390,13 +399,22 @@
    "text": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg’s Power On podcast. Panay didn’t specify the types of mobile AI gadgets that Amazon is exploring but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.” “There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. They want it.” Bloomberg reported that the executive “stopped short of confirming plans for a smartphone,” which is notable, considering that in May, Panay told the Financial Times that an Amazon smartphone is “just not the goal.” Speaking with Bloomberg, Panay was more forthcoming about smart glasses, which Amazon hasn’t released since its third-generation Echo Frames in 2023. “I like glasses. I like the form factor,” Panay told Bloomberg. “I’m not sitting here saying we’re not"
   },
   {
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "headline": "Why dim software factories are the way forward",
    "source": "MIT Technology Review",
-   "blurb": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
-   "text": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday"
+   "blurb": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset.",
+   "text": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it. Software is facing similar challenges with coding agents. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose 2,450% while releases rose just 30%. We’ve gotten very good at producing code with AI, but haven’t figured out how to ship it with confidence. A typical response to"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "source": "The Verge",
+   "blurb": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.",
+   "text": "OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits. The model is better at creating and editing videos as well, and uses fewer tokens"
   },
   {
    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
@@ -408,40 +426,31 @@
    "text": "Gemini Notebook (previously known as NotebookLM ) was one of Google’s earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate. Google began releasing models in the Gemini 4 family this fall, once again making Google’s AI products competitive with those from other leading AI labs. While basic notebook functionality was already available with the updated models in the Gemini app, adding Gemini 4 to the core Gemini Notebook product unlocks additional functionality. According to Google , Gemini Notebook’s outputs will now be much more grounded in reality. In the company’s internal NotebookBench test, the move to Gemini 4 reduced total hallucinations by 93 percent. Citation accuracy was improved by 21 percent as well. Google also dubiously claims that Gemini 4 eliminated 100 percent of “major factual errors” compared to Gemini 3. The vibes people get from Gemini"
   },
   {
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Fraud prevention as a catalyst for growth",
+   "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
    "source": "MIT Technology Review",
-   "blurb": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
-   "text": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring lengthy follow-up, and the information was too readily falsified. To address these challenges, Fundwell adopted direct access to verified financial data. As a result, Fundwell saw its mobile application completion rate increase from 53% to 83% . In today’s environment—especially with the rise of AI agents—businesses need to make rapid assessments of customer legitimacy. Organizations require earlier prevention as the scale of fraud increases, while smoothly onboarding legitimate customers is the path to success. This is where fraud meets growth. Traditionally, fraud prevention was a gatekeeper. The wider organization viewed the fraud team as acompliance or loss-prevention function rather than adriver of broader performance indicators. But fraud prevention can do much more than that, such as help companies grow. Antifraud tools enable companies to approve"
+   "blurb": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
+   "text": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday"
   },
   {
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-   "source": "TechCrunch",
-   "blurb": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-   "text": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Specifically, Klingner said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.” “When AI is used to improve AI, things move faster than we can handle,” Klingner wrote in his public resignation letter, noting that he has been increasingly worried about “AI’s ability to enable the creation of engineered pandemics, and its general economic and social impact.” Klingner joins a growing list of AI lab workers who have departed this year over concerns that companies are pushing the boundaries of safe behavior and racing toward a world where humans are no longer in control of AI. Earlier this week, former Anthropic researcher Gavin Weinberg shared that he left the company in September for similar reasons and has gone on to fight for AI regulation at nonprofit Encode. In September, another Anthropic researcher, Jacob Coxon, famously left the company after"
-  },
-  {
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Google’s new Gemini transcription models are built right into the app",
+   "headline": "The minimalist phones are starting to figure it out",
    "source": "The Verge",
-   "blurb": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.",
-   "text": "Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. Google is launching two new AI models for audio transcription, and they’ll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, “deliver higher accuracy” and let users add as many as 1,000 custom terms, according to Google. Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1 : Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes. Google also claims that Gemini Transcribe 1 can process pre-recorded audio around 30 percent faster than the Gemini 3.5 Transcribe it released in August . The launch of these transcription-focused “ Gemini Audio ” models follows Google’s announcement of two Gemini 4 audio models"
+   "blurb": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone …",
+   "text": "Everybody needs something their non-smartphone can’t do. Now they can get it. Everybody needs something their non-smartphone can’t do. Now they can get it. For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone , people always say, and once it has this one other thing, I’m in . Over time, Light has added some of those things to its phones; the Light Phone was at one point an E Ink gizmo the size of a credit card that could only make phone calls, but now is a squared black slab of metal and plastic that has a touchscreen and a camera — and a navigation app, and a music player. Any company trying to build a more minimalist take on the smartphone has had to reckon with the “one other thing” problem. A growing number of people really do want to put down their smartphone, either sometimes or forever, but they want to do so without making their lives more difficult or"
   },
   {
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "deck": "ai",
-   "section": "Labs & models",
-   "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "source": "MIT Technology Review",
-   "blurb": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
-   "text": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be. That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information"
+   "section": "Chips & compute",
+   "headline": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "source": "TechCrunch",
+   "blurb": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "text": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling. When Karman launched just over two years ago with a $4 million pre-seed round, it had its eye on replacing natural gas in industrial applications with high-powered heat pumps built using turbomachinery similar to those used in rocket engines. But as the data center boom took hold, the company used its expertise in moving heat to launch a cooling system it calls a heat processing unit, or HPU, earlier this year . As server racks become denser — Nvidia’s Rubin Ultra rack will reportedly draw 600 kilowatts when it debuts next year — managing the heat they generate has become a significant challenge for data center operators. Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power. The compressor within turbomachinery typically spins at tens of thousands of rotations per minute. That high speed allows the"
   },
   {
    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
@@ -449,17 +458,8 @@
    "section": "Chips & compute",
    "headline": "Nvidia’s stock gives back its Huang bump entirely",
    "source": "TechCrunch",
-   "blurb": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "blurb": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
    "text": "Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov. 23. The rally that added nearly $1 trillion in value upon his reinstatement has all but vanished. The company, unfortunately for its employees and investors, isn’t back to where it started but is arguably worse off. A filing on Wednesday laid out fresh risks , including possible fines tied to export rules that could be material. Also, its “neocloud” partners, newer companies that rent out AI computing power, have already had trouble raising money. One, Nscale, said this week it will pause work on a major West Virginia data center while it figures out its financing situation. And Congress is really just starting to dig in. Think what you like of the man; by sheer dint of his own evolving circumstances, he is now dragging down the company he founded, drawing attention to it for all the wrong reasons. A comedown was probably inevitable either way. Investors were already getting nervous about AI, and Nvidia would have"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "deck": "ai",
-   "section": "Chips & compute",
-   "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "source": "TechCrunch",
-   "blurb": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-   "text": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility. “We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing,” Nscale wrote on the project’s Facebook page . The halt comes as Nvidia rethinks its data center financing strategy. The chip company has frequently served as a backstop for deals, using its financial might to help data center developers secure more favorable terms and earning it the “Bank of Nvidia” nickname. This year, the company has reportedly committed over $40 billion in equity investments in other AI companies, and it has offered to prop up prices for its GPUs on the resale market if a data center owner goes belly-up. Such circular financing has fed fears that if the AI bubble bursts, it could do so in spectacular fashion. Work on Monarch was due to pause for the holidays, though the pause now looks likely to extend into 2027. Nscale said that it hopes to"
   },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
@@ -471,6 +471,33 @@
    "text": "This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release , officials alleged that text messages exposed a multibillion-dollar conspiracy between a 52-year-old Chinese citizen, Shuwei “Sam” Shao; a 71-year-old US citizen, Yih-Shyan “Wally” Liaw; and a 53-year-old Taiwanese citizen, Ruei-Tsang “Steven” Chang. A US attorney for the Southern District of New York, Jamie McDonald, told ABC News that their “elaborate ruse” relied on front companies and a 100-person operation setting up “dummy servers” to conceal from customs officials orders for Megaspeed and other customers that were destined for China. The dummy servers were “non-working, physical replicas of servers” that conspirators “staged.” Using hair dryers, co-conspirators removed labels and serial numbers from real servers and stuck them on the dummy servers instead. This helped ensure the servers could “pass inspections at locations where the US Manufacturer was told the servers would be stored, when in fact the actual servers had already been unlawfully"
   },
   {
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "deck": "ai",
+   "section": "Policy & governments",
+   "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "source": "TechCrunch",
+   "blurb": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "text": "Good walls make good neighbors, the saying goes. Does it also hold for data centers? SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it. Fox13 Memphis reported that the 64-foot wall is expected to be operational by the end of January, according to Southaven mayor Darren Musselwhite. Musselwhite has been fielding complaints about the noise for a while now. In November 2025, he told Mississippi Today that “the noise is mostly temporary construction noise that will go away within days. xAI has assured the City that any and all necessary adjustments will be made within days to mitigate any noise and not negatively impact surrounding developments and neighborhoods in any way.” SpaceX already has a shorter wall spanning part of the site’s border, but it doesn’t appear to be taller than the exhaust stacks for the site’s gas turbines. Neighbors have complained about the noise for well"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "deck": "ai",
+   "section": "Policy & governments",
+   "headline": "Jensen Huang had another bad day in Congress",
+   "source": "TechCrunch",
+   "blurb": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "text": "Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Because it’s classified, we don’t know exactly what was said, but the early responses from lawmakers seem almost catastrophically bad. “I don’t know if it’s criminal activity or just incredible negligence,” Rep. Pat Fallon (R-Texas) told reporters . “It’s just nothing good.” “I was hoping to come out of this and be less concerned, and I’m not less concerned,” Rep. Dan Crenshaw (R-Texas) told reporters, per CNBC . In advance of the hearing, Nvidia had prepared the most detailed explanation yet for how its chips could be guarded against smuggling — but it seems like lawmakers were not impressed. In the wake of the hearing, the Wall Street Journal is reporting that lawmakers are taking Nvidia’s Megaspeed problems as a chance to launch a broader investigation into how Trump’s Commerce Department has managed export controls. As I wrote last week , Nvidia’s best path out of this is giving lawmakers a specific explanation of what went wrong and"
+  },
+  {
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "deck": "ai",
+   "section": "Policy & governments",
+   "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "source": "The Verge",
+   "blurb": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.",
+   "text": "The incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.﻿ The incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.﻿ Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI — even if it means threatening executives with prison. “Companies and executives shouldn’t be able to escape civil and criminal accountability for harms their AI models cause,” Warren said in a speech at the Council on Foreign Relations on Wednesday. “The executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt.” Fresh off of last week’s high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulating AI once Democrats are sworn in to the majority on January 3rd. She advocates for a new AI regulator and stringent safeguards on the technology, including banning self-improving models and blocking the release of new models"
+  },
+  {
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
    "deck": "ai",
    "section": "Policy & governments",
@@ -480,40 +507,22 @@
    "text": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers. Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia. Before providing access to those users, the cloud providers will have to obtain licensing from the U.S. Department of Commerce in cases when it’s required. Huang says these changes will “give Nvidia visibility into where every system is and who is using it.” Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards. As Nvidia previously stated , the company will also now require all non-U.S. neocloud customers to use its"
   },
   {
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
    "deck": "ai",
-   "section": "Policy & governments",
-   "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "source": "The Verge",
-   "blurb": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers…",
-   "text": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg . “Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,” Huang’s prepared remarks say. The new framework will give Nvidia “visibility into where every system is and who is using it,” according to Huang, and will also include physical equipment inspections. Huang resigned from his role at Nvidia last month following reports of affairs with two employees and former Megaspeed executive Alice Huang, who is accused of being a Chinese spy. Weeks after his return , federal prosecutors announced that they tied Megaspeed to an alleged scheme that involved funneling Nvidia’s AI chips to China. “Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China."
+   "section": "India AI",
+   "headline": "Amid Skirmishes With Meta, Instinct Brings Personal AI Agents To Android & iOS Apps",
+   "source": "Inc42",
+   "blurb": "Amid its tug of war with social media giant Meta, AI-powered personal assistant platform Instinct has rolled out its maiden…",
+   "text": "Instinct CEO Noah Shinn said that the platform’s Android app is currently live, adding that an iOS version is rolling out slowly to early-access users As Instinct charts its future course of action, industry watchers believe that the restriction could open Meta to scrutiny from the CCI Amid its tug of war with social media giant Meta, AI-powered personal assistant platform Instinct has rolled out its maiden mobile app. In a post on X, Instinct cofounder and CEO Noah Shinn said that the platform’s Android app is currently live, adding that an iOS version is rolling out slowly to early-access users. Meanwhile, the agent will remain available for access on other messaging platforms such as Telegram and Signal. Besides the app, the startup is also expanding to other messaging channels. Shinn said the company also debuted on the RCS (rich communication services) for Android users in the US this week. He added that the feature will be expanded to countries “soon”. For context, RCS is an upgraded form of text messaging, which allows users to send photos, read receipts, and"
   },
   {
-   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "url": "https://inc42.com/features/the-year-of-neoclouds-indias-data-centre-in-the-ai-era/",
    "deck": "ai",
-   "section": "Policy & governments",
-   "headline": "Cryptography for normies",
-   "source": "The Verge",
-   "blurb": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid…",
-   "text": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it’s hard to avoid feeling anxious about the possibility of AI breaking encryption. And it’s even harder to understand what the real experts, cryptographers who have spent years, even decades thinking about these problems, are talking about without knowing some basic terminology. This is a high-level crash course. There are two broad categories of cryptography: symmetric and asymmetric. This matters because concerned reports so far only point at asymmetric algorithms, meaning that the findings likely don’t apply to everything that’s encrypted. In symmetric cryptography , the same secret key is used to encrypt and decrypt data. Symmetric key encryption is widely used to encrypt databases, files, and disk drives, as well as Wi-Fi traffic. In addition to encryption, symmetric keys can also be used for message authentication. A widely used symmetric encryption algorithm is the Advanced Encryption"
-  },
-  {
-   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "deck": "ai",
-   "section": "Policy & governments",
-   "headline": "Meet the man who designed Anthropic’s wild corporate structure",
-   "source": "The Verge",
-   "blurb": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism…",
-   "text": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees to override this entire system with a majority vote. All of this was designed to keep Anthropic’s safety mission from being swallowed by profit motives. And now that the company has gone public, we’re about to see if any of it can actually withstand the pressure. This might be the most Decoder episode in the history of Decoder . Noah has a fascinating résumé for this kind of work. He started out in constitutional design, advising on the Iraqi and Tunisian constitutions. About a decade ago, he came up with the idea for Facebook’s Oversight Board, basically a Supreme Court for content moderation, while taking a bike ride in Silicon Valley. And if Noah sounds familiar, you might also recognize him from the"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "deck": "ai",
-   "section": "Money & deals",
-   "headline": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "source": "TechCrunch",
-   "blurb": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-   "text": "We’re living in an age where anyone can ship an app over a weekend, but Sunflower’s new take on an AI-enhanced email experience has been more than two years in the making. On Thursday, the startup is opening up its app publicly , offering a new take on an intelligent, personalized inbox that’s designed to make checking email a calm experience, which, many will agree, is the opposite of what it feels like today. “Email brings people such anxiety, and it’s a stressful experience by default,” Sunflower’s co-founder and CEO Bobby Goodlatte told TechCrunch. “So we really focused from day one on making email this calming space that you actually enjoy spending time in. I think we landed in a space that feels really different from virtually every other email app out there.” Goodlatte started his career in product design at Facebook, where he worked on Facebook Photos, and later became an angel investor, backing startups like Coinbase and Linear. He started Sunflower with co-founders Michael Brooks Jr., who leads design, and CTO Lee Adkins, both of whom previously worked"
+   "section": "India AI",
+   "headline": "The Year Of Neoclouds: India’s Data Centre In The AI Era",
+   "source": "Inc42",
+   "blurb": "For India’s data centre industry, the biggest swing in 2026 was one it knew was coming. Artificial intelligence (AI) became…",
+   "text": "Reliance, Adani, Yotta, Neysa and other players committed billions to AI-ready data centres and GPU infrastructure, accelerating India's shift beyond conventional cloud capacity. Neoclouds and hyperscalers expanded their India presence, while GPU procurement, utilisation challenges and demand from overseas customers shaped the economics of the sector. Government incentives fuelled investments, but questions around domestic AI adoption, commercial viability, job creation and resource consumption remain. For India’s data centre industry, the biggest swing in 2026 was one it knew was coming. Artificial intelligence (AI) became the single biggest driver of new investments, new businesses and new partnerships. It brought more global technology companies to India’s doorsteps while domestic conglomerates also committed billions of dollars to increase India’s AI computing capacity. The landmark deals announced in 2026 reflected a shift in India’s data centre ambitions, from providing conventional cloud and enterprise infrastructure to building facilities capable of supporting large-scale AI training and inference workloads. Then, we cannot talk about data centres in India in 2026 without covering the neocloud model that has become the new face of the AI infrastructure wave in"
   },
   {
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms",
@@ -525,13 +534,13 @@
    "text": "Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Man declared Rs 20.70 lakh income in ITR but tax dept found undisclosed foreign bank account and issued notice; taxpayer fought back and won in Delhi HC on this ground India seeks Canada investment pledge in return for market access in trade deal, envoy says Audi, Volkswagen to hold board meetings on US plant next week, source says 8th Pay Commission news: Will minimum pension rise from Rs 9,000 to Rs 45,000?"
   },
   {
-   "url": "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan/",
+   "url": "https://inc42.com/features/ai-acquisition-playbook-buy-time-talent-and-a-shortcut-to-customers/",
    "deck": "ai",
    "section": "India AI",
-   "headline": "Fireflies.ai Eyes Cheaper India Subscriptions, Recorder Preorders To Open In Jan",
+   "headline": "AI Acquisition Playbook: Buy Time, Talent And A Shortcut To Customers",
    "source": "Inc42",
-   "blurb": "AI-powered meeting assistant startup Fireflies.ai will open preorders for its hardware recorder, Fly, next month, cofounder and CEO Krish Ramineni…",
-   "text": "Fireflies AI will open preorders for its Fly recorder in January 2027, with the entry model expected to cost about $150. The recorder gives Fireflies a dedicated device to capture offline conversations and feed them into its expanding suite of AI tools. The unicorn is exploring lower rupee-denominated pricing for its AI notetaker Fred in India, its second-largest market. “It (the price) will vary depending on whether someone is an early adopter, an existing Fireflies Business customer or a regular customer who doesn’t use Fireflies,” he added. The move into hardware follows demand from customers who were already using separate recording devices and bringing the resulting transcripts and notes into Fireflies. “I initially had no intention of entering hardware (space). However, customers were trying different hardware tools to record meetings and take notes during phone calls, and they weren’t getting the results they wanted. Some customers even started using other tools to record their conversations and then sending the transcripts and notes back to their Fireflies repository,” Ramineni said. Fly is part of the San Francisco-headquartered startup’s broader expansion beyond"
+   "blurb": "Why reinvent the wheel when someone else has already built it? For established companies racing to keep pace with the…",
+   "text": "Info Edge has acquired Spleen AI’s recruitment technology and signed a separate agreement to buy the AI behind dating app Schmooze. Fractal too is on the hunt. Indian enterprises are earmarking more capital for AI, and acquisitions offer a faster way to turn that spending into capability by bringing in teams with technology they have already built and tested. Fractal Analytics is in talks with 20–25 potential targets, while Deloitte is reportedly looking to hire about 50 employees from vibe-coding startup Rocket as it winds down. For established companies racing to keep pace with the ever-evolving AI, acquiring a startup can offer a faster route to new technology, specialist talent and capabilities that could take years to develop in-house. Companies are increasingly opting to buy niche AI products or absorb entire engineering teams rather than build from scratch. The strategy offers a head start in a market where lower development barriers and rapidly improving models are reshaping competition. But it also raises a question: what makes an AI startup worth acquiring if its technology could soon become obsolete? Crisil Ratings’"
   }
  ]
 }
