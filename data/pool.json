@@ -1,24 +1,51 @@
 {
- "date": "2026-12-15",
- "builtAt": "2026-12-15 07:21 IST",
+ "date": "2026-12-16",
+ "builtAt": "2026-12-16 07:22 IST",
  "items": [
   {
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "headline": "G20 exposes rifts between Trump and allies on Russia",
    "source": "BBC World",
-   "blurb": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-   "text": "President Vladimir Putin has denied that Russia invaded Ukraine in defiant remarks to the G20 summit hosted by President Donald Trump at his Florida golf resort. Speaking to the gathering of world leaders by video link, Putin also criticised Western sanctions against Russia. Moments before the Russian leader spoke, British Prime Minister Andy Burnham condemned the \"illegal invasion\" of Ukraine. Chinese President Xi Jinping, President Macron of France and President Lula of Brazil are among other world leaders at the two-day summit, which Washington says will be about returning the G20 to its \"core mission\" of economic growth. Putin's virtual remarks on Monday as the event kicked off at Trump National Doral in Miami were the first time in years he had the chance to address the leaders of so many countries he now sees as hostile to Russia. It was a typically boisterous message from Putin - trumpeting what he presented as achievements of the Russian economy, despite the huge pressures of the war in Ukraine, massive military spending, high inflation and limited growth. Before his address, the Kremlin"
+   "blurb": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+   "text": "The Russia-Ukraine war dominated G20 talks as President Donald Trump invited Vladimir Putin to participate in the summit. Trump later said \"it takes two to tango\" to end the conflict, while the UK Prime Minister Andy Burnham said it's \"very clear that there is only one aggressor\" in the war. The BBC's North America editor Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Mexican influencer shot dead during livestream",
+   "headline": "Trump criticises Zelenskyy, talks China AI in final G20 address",
    "source": "Al Jazeera",
-   "blurb": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion",
-   "text": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion for his store in Irapuato, Guanajuato. His killing is the latest in a series of attacks targeting social media personalities in Mexico."
+   "blurb": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+   "text": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia. The president also addressed US restrictions on AI tech to China. Al Jazeera’s Kimberly Halkett has the details from Miami."
+  },
+  {
+   "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+   "deck": "news",
+   "section": "World",
+   "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+   "source": "Guardian",
+   "blurb": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
+   "text": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele. “It’s the hardest thing a woman can experience.” In the Democratic Republic of the Congo (DRC), Adele’s story is one of tens of thousands. She was, however, one of the few able to find help eventually. A new report by Physicians for Human Rights , released this week, documents an escalating crisis, with more than 90,000 reported cases of sexual violence perpetrated by armed groups over a nine-month period of 2025 in the eastern DRC’s North and South Kivu provinces. The upsurge in brutality has"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "source": "BBC World",
+   "blurb": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "text": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place in Belarus, Moscow and Kyiv have said. Five hundred people on each side were exchanged on Tuesday, with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000. Ukrainian President Volodymyr Zelensky said \"seriously ill and severely wounded\" people were among the Ukrainians who were freed. Others had been held in Russian captivity since the start of Moscow's full-scale invasion in 2022, he said. Each former prisoner arriving from Russia was wrapped in a Ukrainian flag as he stepped down into the snow. Some wanted a cigarette, while many had important phone calls to make to relatives. Families were not allowed so close to the border - those reunions will have come later. Others wanted to simply stand and breathe the cold, crispy air freely once more. Some met soldiers they had served alongside, or been previously detained with. Many of these prisoners have been held for years, and their sunken faces and shaven heads tell stories of mistreatment"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+   "source": "Al Jazeera",
+   "blurb": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+   "text": "Rain drums against the windows of the cabin Palestinian activist Mohsen Mahdawi built in the leafy hinterland of Vermont, in the northeastern United States. Mahdawi is the first in three generations of his family to own land. The small plot is no substitute for the acres his family was deprived of after the establishment of Israel and the occupation of the West Bank. But Mahdawi still feels pleasure in putting down roots, tending a patch of earth and seeing the fruits of his labour take shape. “It’s magical, and I wish for every Palestinian and all humans to experience it on their own terms,” he told Al Jazeera. Built during the COVID-19 pandemic, the cabin is modest in size, measuring 2.4 metres by 4.9 metres (8 by 16 feet). It is just 30cm (1 foot) wider and 1.2 metres (4 feet) longer than the holding cell Mahdawi spent 16 days in after being detained by Immigration and Customs Enforcement (ICE) agents in April 2025. Mahdawi, a 36-year-old student, was one of several pro-Palestinian activists targeted under US President Donald Trump"
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
@@ -26,26 +53,26 @@
    "section": "World",
    "headline": "Morocco appoints first ambassador to Israel to deepen ties",
    "source": "Guardian",
-   "blurb": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the…",
+   "blurb": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after…",
    "text": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime minister ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Israelis of Moroccan ‌descent form one of Israel’s largest communities with roots in ‌the Arab world. Eisenkot thanked the Moroccan king for what he called a historic decision, saying it offered “an opportunity to write a new chapter in relations between the countries”. Israel and Morocco agreed months ago to upgrade diplomatic ties including ‌opening embassies and appointing ambassadors. An Israeli foreign ministry spokesperson told Reuters that Bentahila was Morocco’s first ambassador ​to Israel and that prior to her appointment diplomatic representation was"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
    "source": "BBC World",
-   "blurb": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-   "text": "At least sixteen people have died and dozens are injured after a magnitude 5.8 earthquake struck Gansu province in China's north-west, state media report. The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday. It had a depth of 10km, Chinese authorities say. Authorities have dispatched hundreds of emergency responders, but snowy weather and icy roads are complicating search and rescue operations, state media report. Reports say some people are trapped in their homes and some have been rescued from the rubble. Among the casualties, 14 were from Huining county , where the quake's epicentre was, while two died in Xiji county 37km away. More than 60 people have been injured, according to state broadcaster CCTV. The earthquake hit a region of rugged mountainous terrain and arid weather. Temperatures on Monday are sub-zero, and security camera footage show snow-covered rooftops and ground when the quake hit. Chinese President Xi Jinping, who is in the US to attend the G20 Leaders' Summit, has called for \"all-out efforts search and rescue efforts\" and \"minimise casualties to the"
+   "blurb": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+   "text": "The singularity – a hypothetical moment at which technology becomes more intelligent than humans – has arrived, according to Jack Clark, the British co-founder of the AI giant Anthropic. \"The thing that I'm spending all of my time on at Anthropic now is preparing for the singularity, which we basically think started this summer,\" he said. Clark offered the recent AI-enabled mathematical breakthroughs as evidence, and said that a spate of similar discoveries would now sweep through the sciences. He was speaking in London at a conference organised by the firm. Last month a mathematician claimed to have used Anthropic's model Claude to solve the Riemann hypothesis , which has baffled experts for 170 years. The breakthrough prompted questions about the future of the subject - and also helped fuel concerns about about the future of encryption, which is also based on very complex maths problems that have so far been unsolvable by humans. \"Suddenly the science of mathematics is now running far ahead of humans' ability to understand the advances,\" Clark said. Sam Altman, the boss of rival firm"
   },
   {
-   "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+   "headline": "Former Spanish interior minister sentenced to 12 years in corruption case",
    "source": "Al Jazeera",
-   "blurb": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
-   "text": "North Korean leader Kim Jong Un has visited a nuclear weapons base and laid out extensive goals for the country’s nuclear programme in response to growing military threats, according to state media, in defiance of calls from the United States and South Korea to denuclearise. The KCNA news agency said the North Korean leader visited the unnamed site on Monday as a year-long inspection of the nuclear sector was completed. In a statement carried by KCNA on Tuesday, senior Workers’ Party official Kim Jong Sik said pressure from Washington and Seoul had provided “further impetus for accelerating our nuclear activities” and warned that enemies would witness “unimaginable radical change”. The US and South Korea agreed last week to resume stalled negotiations over Seoul’s plans to build nuclear-powered submarines and expand its nuclear fuel capabilities, according to South Korean National Security Adviser Wi Sung-lac. Kim Jong Sik said some nuclear build-up plans would be revised and additional measures to strengthen nuclear forces proposed at a year-end party meeting, citing growing threats from the US, South Korea and Japan. He singled out"
+   "blurb": "Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.",
+   "text": "Former Spanish Interior Minister Jorge Fernandez Diaz has been sentenced to 12 years and three months in prison for his role in an illegal police operation linked to a corruption scandal. Tuesday’s High Court ruling comes as his party, the conservative People’s Party (PP), is preparing to return to power in the coming weeks after winning last month’s snap election. Fernandez Diaz served in Prime Minister Mariano Rajoy’s cabinet between 2011 and 2016. He and his deputy, Francisco Martinez, were convicted of two counts of discovering and revealing secrets, one of covering up and one of embezzling public funds, receiving the same sentence. The court said the defendants deserved the maximum punishment permitted by law, finding that they had “used the structures of the state, and specifically the interior ministry, to distort and pervert its objectives”. The former minister’s trial concerned events in 2013, during Rajoy’s tenure, following the Gurtel corruption scandal, one of the largest in the country’s history, which exposed a network of kickbacks involving businessmen and politicians linked to the party. Rajoy’s seven years as prime minister"
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
@@ -57,328 +84,364 @@
    "text": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Odipo Dev’s report , Goonland Part 2, examines how part of the trade in hired intimidation has moved online and into public view. It is a follow-up to research published last year by Odipo Dev and the civic tech organisation Tribless Youth examining how and why young Kenyans become involved in political violence work. The authors searched for TikTok accounts featuring people exhibiting four behaviours: threats and intimidation, political connection, self-identification as goons or a variant of the word, and organised mobilisation. They found eight public TikTok accounts that met the criteria and reviewed 693 videos and 62 photo posts. The"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
    "source": "BBC World",
-   "blurb": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "text": "Israel's new government has unanimously approved the establishment of the highest level of inquiry into the Hamas-led attack on 7 October 2023. Prime Minister Gadi Eisenkot said his cabinet was \"taking responsibility for our past\". The state commission of inquiry will look at the political and security failures in the decade preceding the unprecedented cross-border attack from Gaza, when about 1,200 people were killed and 251 were taken hostage, as well as what happened during the war it triggered. Former Prime Minister Benjamin Netanyahu called the commission a \"whitewash\". He had vehemently opposed establishing one, arguing the Supreme Court's leaders would form a panel biased against him. But the cabinet's decision was welcomed by families of those killed three years ago, former hostages and many others in Israel. \"We cannot erase the failures of the past and we cannot erase the pain of the war, but we can take responsibility for our past and our future. That is what we seek to do today,\" Eisenkot, whose son was killed in Gaza while fighting for the Israeli military, told the cabinet."
+   "blurb": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+   "text": "The newly elected far-right leader of Saxony-Anhalt in eastern Germany has said he plans to immediately set up a \"co-ordination office for remigration\" to combat illegal immigration. Ulrich Siegmund listed a string of policies based on his Alternative for Germany (AfD)'s 100-day programme in his first speech as state premier. Remigration is a highly contentious term widely seen as relating to mass deportations, although the AfD insists its focus is on deporting foreign criminals or people who are in Germany unlawfully. Siegmund leads a minority government in Saxony-Anhalt after several state delegates broke ranks to vote his party into office last week. While his AfD regional branch is classed by domestic intelligence service BfV as a confirmed right-wing extremist group, party officials accuse their detractors of being politically motivated in their assertions. \"We will immediately set up a Remigration Co-ordination Office in the state chancellery,\" Siegmund told the state parliament on Tuesday. \"This is simply because we want to combat the incentives for illegal migration.\" He suggested that remigration would also involve voluntary migrant departures as well as encouraging Germans"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Is US political rhetoric fuelling anti-Muslim violence?",
-   "source": "Al Jazeera",
-   "blurb": "Following the deadly attack on Milwaukee’s Muslim community, Al Jazeera examines rising Islamophobia in the US.",
-   "text": "Following the deadly attack on Milwaukee’s Muslim community, Al Jazeera’s Ahmed Ghoneim examines rising Islamophobia in the US and how rhetoric from politicians and far-right influencers may be fuelling anti-Muslim hatred and violence."
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-   "deck": "news",
-   "section": "World",
-   "headline": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-   "source": "Guardian",
-   "blurb": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.",
-   "text": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Somali Airlines was founded in 1964 as Somalia’s national carrier, flying across Africa, the Middle East, Europe and beyond. It ceased to exist in 1991, when a civil war began after rebel groups overthrew the authoritarian Marxist government of Mohamed Siad Barre. Somalia’s president, Hassan Sheikh Mohamud, MPs from both houses of parliament, and government ministers attended the ceremony to relaunch the airline. Somali Airlines’ new fleet consists of three aircraft: an Airbus, a Boeing and a Bombardier Dash. Authorities in the easternmost country in continental Africa hope the revival of flights will strengthen connections with its large diaspora and help attract more tourists. “We will give the first priority to Somali local connections and regional"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-   "source": "BBC World",
-   "blurb": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-   "text": "After 14 deaths, 1,700 casualties and thousands of buildings destroyed in Saturday's blast at the Prva Iskra explosives factory, there are many unanswered questions. The highly sensitive nature of the factory - a key part of Serbia's defence industry - means the official information divulged about this fatal blast was always going to be limited. It would also be unrealistic to expect quick and definite answers to the central question of whether the explosives plant blast was due to sabotage and, if it was, who did it - or whether it was the result of human error or an accident. But a lack of clarity over the past 48 hours and a swirl of rumour have created deep unease for many Serbians. It is a feeling exacerbated by the country being in the middle of a critical political transition. \"We are scared,\" said one father who, with his wife, was taking his youngest daughter to the doctor for a suspected ear infection, or possibly damage from Saturday's explosion. The family told us they did not want to be photographed or"
-  },
-  {
-   "url": "https://www.thehindu.com/news/national/kerala/complaints-over-unauthorised-charity-collections-resurface-in-kozhikode/article71813964.ece",
+   "url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-cm-inaugurates-tn-inspired-karthik-mahadeepam-ritual-on-kraunch-parvat/article71819082.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Complaints over unauthorised charity collections resurface in Kozhikode",
+   "headline": "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
    "source": "The Hindu",
-   "blurb": "Illegal fund collectors approach families at recreational spots, claiming to represent organisations without verifiable credentials; police warn of fake charity appeals circulating on social media",
-   "text": "Complaints have resurfaced over unauthorised charity collections across Kozhikode district, with those involved allegedly targeting crowded tourist spots during weekends and holidays to collect money from visitors. Residents’ association functionaries and local traders say that the collectors target families at recreational spots, beaches and parks, claiming to represent organisations without verifiable credentials. Some solicit donations for orphanages, while others claim to represent well-known charitable organisations and NGOs, they add. “These collectors deliberately choose busy weekend spots where visitors are relaxed and more likely to donate small amounts without asking for receipts or verifying their claims,” says a street vendor at Kozhikode beach. He adds that many such volunteers have neither functional contact numbers nor office addresses to substantiate their claims. A former local body member from Edakkad recalls instances of job-seekers from outside the district being lured with promises of employment and made to collect funds for unauthorised charity organisations on a commission basis. He calls for strict action against such practices. A Kudumbasree worker from Vellayil says that attempts to collect funds illegally using minors also need to be"
+   "blurb": "The ceremonial lamp was lit amid Vedic chants and traditional rituals, marking what the State government described as “a confluence of the spiritual traditions of north and south India”",
+   "text": "Uttarakhand Chief Minister Pushkar Singh Dhami during the 'Kartik Mahadeepam' festival at Shri Kartik Swami Temple on December 15, 2026. (Photo: X/@pushkardham) Uttarakhand Chief Minister Pushkar Singh Dhami on Tuesday (December 16, 2026) inaugurated the first-ever ‘Karthik Mahadeepam’ ceremony at the Kartik Swami Temple, situated atop Kraunch Parvat at an altitude of over 10,000 feet in Rudraprayag district. This came amid concerns over helicopter operations in the ecologically sensitive region and the introduction of a Tamil Nadu-inspired ritual at the Garhwal shrine. The ceremonial lamp was lit amid Vedic chants and traditional rituals, marking what the State government described as “a confluence of the spiritual traditions of north and south India”. According to a government communique, the ceremony draws inspiration from the centuries-old Karthigai Deepam tradition dedicated to Lord Murugan at Thiruparankundram Hill in Madurai. Speaking to the media, Mr. Dhami said the Karthik Mahadeepam would give the shrine a distinct identity at the national and international levels. He announced that a series of religious, spiritual and cultural activities would be organised at the temple over the next 12 months"
   },
   {
-   "url": "https://www.ndtv.com/world-news/india-us-trade-deal-donald-trump-pm-modi-india-us-sign-interim-trade-deal-what-new-delhi-stands-to-gain-12464598#publisher=newsstand",
+   "url": "https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/",
    "deck": "news",
    "section": "India",
-   "headline": "17% Tariffs, $500 Billion Trade: What India Stands To Gain From US Deal",
+   "headline": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit",
+   "source": "Indian Express",
+   "blurb": "",
+   "text": "Underlining that “energy security is the foundation upon which shared aspirations for economic growth and innovation rest”, Prime Minister Narendra Modi on Tuesday proposed a clean cooking partnership, grid equipment supply chains and joint critical-mineral recycling centres in the Global South, while highlighting seafarers’ role in energy security amid crises in West Asia and Ukraine. Addressing the G20 leaders summit on “energy abundance”, Modi also made proposals, including computing credits for Global South researchers and startups, AI training for youth, and a G20 startup innovation fund involving development finance institutions and private investors. He called for child-safe AI and emphasised data security, accountability, transparency, and human welfare. “We can achieve our vision for energy abundance only when enough energy is available, when its supply is reliable, and when prices are affordable, every country is pursuing its own strategies to achieve these goals. It is the responsibility of every government to fulfil its energy needs, and for India, India is a vast country, and ensuring energy security for a country as vast as India is important for all humanity.” India, he"
+  },
+  {
+   "url": "https://www.ndtv.com/india-news/pm-modi-was-clearest-voice-for-global-south-at-g20-foreign-secretary-vikram-misri-12470041#publisher=newsstand",
+   "deck": "news",
+   "section": "India",
+   "headline": "PM Modi Was 'Clearest Voice For Global South' At G20: Foreign Secretary",
    "source": "NDTV",
-   "blurb": "Describing the agreement as one of the biggest trade deals ever, President Trump said it could take bilateral trade between the two countries to at least $500 billion.",
+   "blurb": "Vikram Misri said that PM Modi was the most clear voice at the table in highlighting the priorities of the Global South, and it's reflected in the several initiatives that he announced,",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/retail-inflation-tops-6-again-in-november-may-trigger-more-rate-hikes-101797298441141.html",
+   "url": "https://www.hindustantimes.com/india-news/mcd-rejigs-dog-sterilisation-programme-invites-ngos-to-run-animal-birth-control-centers-101797384818437.html",
    "deck": "news",
    "section": "India",
-   "headline": "Retail inflation tops 6% again in November, may trigger more rate hikes",
+   "headline": "MCD rejigs dog sterilisation programme, invites NGOs to run Animal Birth Control Centers",
    "source": "Hindustan Times",
-   "blurb": "Food and beverage prices drove much of the increase, while wholesale inflation eased to 11.9% but remained in double digits for a third consecutive month.",
-   "text": "India’s retail inflation rose to 6.2% in November from 6.1% in October, breaching the Reserve Bank of India ’s (RBI) 2%-6% tolerance band for a second consecutive month, even as wholesale inflation eased to 11.9% from 12.3%, official data released on Monday showed. Retail inflation was marginally below the Bloomberg estimate of 6.3%, while the wholesale figure was in line with expectations. Wholesale inflation remained in double digits for a third straight month. The rise in retail inflation was broad-based, with 10 of 12 divisions recording an increase. However, much of the increase was concentrated in non-core items (comprising food and fuel) where inflation rose 18 basis points to 8.4%. One basis point is one hundredth of a percentage point. Core inflation edged up one basis point to 4.7%; it has risen every month after July. Food and beverages, which account for 36.8% of the consumer price index, recorded inflation of 8.6%, up 13 basis points. Price increases in cereals, pulses, dairy and eggs, oils and fats, sugar, confectionery and desserts, and ready-made food drove the rise, while vegetable inflation"
+   "blurb": "New eligibility norms, performance-based evaluation and fixed per-dog payments as civic body seeks to ramp up sterilisation drive",
+   "text": "The Municipal Corporation of Delhi (MCD) has invited fresh applications from animal welfare organisations to operate its 14 Animal Birth Control (ABC) centres, introducing stricter eligibility criteria, performance-based selection and fixed payments for each dog sterilised and vaccinated. The expression of interest (EOI), issued by the corporation’s veterinary services department, seeks applications from organisations recognised by the Animal Welfare Board of India (AWBI). The selected NGOs will be responsible for the end-to-end operation of the centres, including catching dogs, sterilisation, post-operative care, anti-rabies vaccination and their release at the locations from where they were picked up. The move comes as the civic body looks to scale up its sterilisation programme. While presenting the 2027–28 budget proposals on December 9, municipal commissioner Sanjeev Khirwar had said the MCD had sterilised and vaccinated around 48,262 stray dogs between April and September 2026, and set a target of sterilising one lakh dogs in the next financial year. Under the new EOI, organisations must have at least three years of experience and should have sterilised a minimum of 10,000 stray dogs cumulatively during the"
   },
   {
-   "url": "https://www.thehindu.com/news/national/kerala/health-dept-in-kochi-steps-up-awareness-drive-on-mosquito-breeding-in-indoor-plant-containers/article71813709.ece",
+   "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Health dept. in Kochi steps up awareness drive on mosquito breeding in indoor plant containers",
+   "headline": "Trade unions demand strict action against guilty in Asansol mine blast issue",
    "source": "The Hindu",
-   "blurb": "Department plans tie-up with nurseries to promote mosquito-repellent plants as an alternative for residents",
-   "text": "The health authorities recently conducted a workshop to familiarise Kochi city residents with common mosquito-breeding sites inside their homes. The growing popularity of indoor plants among residents is emerging as a concern for health officials in Ernakulam, as these plants are increasingly becoming potential breeding grounds for mosquitoes that transmit dengue. The health authorities recently conducted a workshop to familiarise city residents with common mosquito-breeding sites inside their homes. As a next step, the department will tie up with nurseries to promote mosquito-repellent plants as an alternative for residents keen on keeping plants at home. As part of the first phase, a month-long programme was conducted, covering one in every 150 houses across all divisions. The programme demonstrated potential mosquito-breeding sites inside homes and ways to prevent them. “The focus was on making residents aware of the health risks posed by seemingly harmless indoor plants and other potential mosquito-breeding sites. For the first time, we visited homes with materials that could turn into breeding sites and demonstrated how these could be prevented,” said an official of the District Vector Control"
+   "blurb": "AITUC said the Asansol mine blast revealed the “profit-hungry privatisation” merchants exploiting contract workers and ignoring minimum safety conditions",
+   "text": "Family members of trapped people amid an ongoing rescue operation following an explosion at Eastern Coalfields Limited's Chinakuri No. 3 Colliery, in the Kulti area, near Asansol, in Paschim Bardhaman district, West Bengal, Tuesday, Dec. 15, 2026. | Photo Credit: PTI Trade unions have demanded an investigation into the Asansol coal mine blast that killed several mine workers and urged the Union and State governments to take all steps to rescue the trapped workers. The Centre of Indian Trade Unions (CITU) said the tragedy exposed the glaring gap between official slogans on mine safety and the actual conditions in which coal workers were forced to work. The All India Trade Union Congress (AITUC) said the Asansol mine blast revealed the “profit-hungry privatisation” merchants exploiting contract workers and ignoring minimum safety conditions. CITU general secretary Elamaram Kareem said no attempt should be made to shield those responsible. “A high-level, independent and impartial inquiry must establish the exact causes of the disaster and fix accountability at every level. The strictest legal action must be taken against all officials and companies found responsible"
   },
   {
-   "url": "https://www.ndtv.com/india-news/this-is-a-strong-deal-history-has-been-made-pm-modi-on-india-us-trade-pact-12464536#publisher=newsstand",
+   "url": "https://indianexpress.com/article/india/arunachal-pradesh-siang-mega-dam-project-consultation-11007472/",
    "deck": "news",
    "section": "India",
-   "headline": "India-US Interim Trade Deal Protects Interests Of Farmers: PM Modi",
+   "headline": "Government to send teams to Arunachal Pradesh for consultation on Siang dam project",
+   "source": "Indian Express",
+   "blurb": "",
+   "text": "Two teams of Union government officers will be visiting Siang and Upper Siang in Arunachal Pradesh this week to conduct stakeholders’ consultation for the proposed multi-purpose project , the Ministry of Home Affairs said on Tuesday. In a statement, the MHA said: “The Government of India is considering a Multipurpose Project at Siang and Upper Siang, Arunachal Pradesh, to counter the strategic and security concerns posed by the construction of mega-dam project across the border, as well as to harness the benefits of electricity generation potential of mighty Siang River in Arunachal Pradesh. In order to have a ground-level stakeholder consultation, the Government is sending two Inter-Ministerial teams to Siang and Upper Siang.” The MHA’s move comes in the wake of protests by locals against the proposed Siang Upper Multipurpose Project . The indigenous Adi community has opposed the project over potential displacement by the dam. The MHA said the two teams, led by Joint Secretaries of the Centre and comprising senior officers of the MHA, Power Ministry, Jal Shakti Ministry, Central Electricity Authority, Geological Survey of India and experts"
+  },
+  {
+   "url": "https://www.ndtv.com/india-news/energy-security-is-key-priority-pm-modi-at-g20-summit-in-miami-12469400#publisher=newsstand",
+   "deck": "news",
+   "section": "India",
+   "headline": "Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami",
    "source": "NDTV",
-   "blurb": "The signing comes at a busy moment for New Delhi's trade diplomacy. Only days earlier, India and Canada announced the conclusion of talks on a Comprehensive Economic Partnership Agreement. India has also secured deals with the UK, the EU, Oman and New Zealand over the past year.",
+   "blurb": "\"For a vast country like India, ensuring energy security is important for all of humanity. India is moving forward with both objectives: Ensuring energy security and protecting the environment,\" PM Modi said.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/india-us-trade-pact-jaishankar-greer-hail-agreement-as-major-step-towards-500-billion-target-101797296367439.html",
+   "url": "https://www.hindustantimes.com/india-news/rwa-body-writes-to-mcd-on-relocation-of-street-vendors-from-ajmal-khan-road-101797384219721.html",
    "deck": "news",
    "section": "India",
-   "headline": "India-US trade pact: Jaishankar, Greer, others hail agreement as major step towards $500 billion target",
+   "headline": "RWA body writes to MCD on relocation of street vendors from Ajmal Khan road",
    "source": "Hindustan Times",
-   "blurb": "S Jaishankar said the agreement reflected the resilience of the India-US economic partnership and a shared commitment to prosperity.",
-   "text": "Indian and US officials on Tuesday hailed the substantial conclusion of negotiations on an interim bilateral trade agreement. External affairs minister S Jaishankar described it as a “momentous day” for India-US relations and US ambassador Sergio Gor said it was a “WIN-WIN situation” for both countries. Track live updates The announcement, made by Prime Minister Narendra Modi and US President Donald Trump on the sidelines of the G20 Leaders’ Summit in Miami on December 14, is a step towards expanding economic ties, improving market access and increasing bilateral trade to $500 billion by 2030. The agreement is not a signed or operational trade deal yet. Both countries will now undertake their respective domestic processes to prepare the interim pact for signing and entry into force. The commerce ministry clarified that it will take effect only after the final text is signed and domestic legal procedures are completed. “Both sides will continue to work closely towards finalisation and implementation of the Agreement,” the ministry said. Jaishankar said the agreement reflected the resilience of the India-US economic partnership and a shared commitment"
+   "blurb": "The relocation exercise is being undertaken as Ajmal Khan Road was designated a no-vending and no-squatting zone under the MCD’s pedestrianisation initiative",
+   "text": "A residents’ welfare association (RWA) on Tuesday wrote to the Municipal Corporation of Delhi (MCD) seeking an immediate suspension of the relocation exercise until the civic body undertakes a ward-wise demarcation of vending zones and assesses their carrying capacity. The residents, in their letter, alleged that the relocation was likely to choke a key connecting road, obstruct access to residential properties and impede the movement of emergency vehicles. The relocation exercise is being undertaken as Ajmal Khan Road was designated a no-vending and no-squatting zone under the MCD’s pedestrianisation initiative, launched in 2019 to decongest one of Karol Bagh’s busiest commercial stretches and make it more accessible to pedestrians. Under the initiative, the erstwhile North Delhi Municipal Corporation restricted vehicular entry, discontinued on-street parking and installed bollards, benches, planters and streetlights along the stretch. However, continued vending along the road despite the restrictions has been the subject of multiple legal proceedings. On August 3, the Delhi high court, while disposing of one such petition filed by 24 street vendors holding provisional certificates of vending, ruled that the petitioners could not"
   },
   {
-   "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+   "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
    "deck": "news",
    "section": "India",
-   "headline": "India, U.S. announce ‘substantial conclusion in the negotiations for an interim trade deal’",
+   "headline": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
    "source": "The Hindu",
-   "blurb": "PM Modi described the deal as ‘important’ and said it creates new history for the India-U.S. relationship",
-   "text": "President Donald Trump meets with Prime Minister Narendra Modi during the G20 Summit on December 14, 2026 | Photo Credit: AP India and the United States on Monday (December 14) signed what U.S. President Donald Trump said was a “trade deal,” just hours after Commerce Secretary Rajesh Agrawal said no deal would be signed on the sidelines of G-20. “We are very close on the deal, but not signing now,” Mr. Agrwal had said earlier. Indian Commerce and Industry Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer signed a joint statement in the presence of Mr. Modi and Mr. Trump on the ongoing negotiations for an “interim” trade deal, according to the Ministry of External Affairs. The joint statement said India and the United States have “reached substantial conclusions in the negotiations for an Interim Bilateral Trade Agreement (Interim Agreement) regarding reciprocal and mutually beneficial trade.” The U.S. Mission in India said in a statement that Mr. Trump and Prime Minister Narendra Modi “announced the substantial conclusion of negotiations on an Interim Bilateral Trade Agreement between the United States"
+   "blurb": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean Eric Pacquet",
+   "text": "Jean-Eric Paquet, European Union Ambassador to India during an interview in New Delhi on December 14, 2026. | Photo Credit: Shashi Shekhar Kashyap Prime Minister Narendra Modi will arrive in Brussels on Wednesday (December 16, 2026) for the si gning of the landmark India-EU Free Trade Agreement with the leaders of the European Union, a deal that European Commission President Ursula Von Der Leyen has termed the “mother of all deals” for its scope and the combined strength of EU and Indian economies. In an exclusive interview to The Hindu just ahead of the event, the Ambassador of the European Union to India Jean Eric Pacquet told Diplomatic Editor Suhasini Haidar and Senior Associate Editor Sriram Lakshman that the deal is a message to the world about how rules-based orders can work and hoped a Bilateral Investment Treaty can be concluded next. Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already"
   },
   {
-   "url": "https://www.ndtv.com/india-news/pm-modi-trump-sign-historic-trade-deal-on-sidelines-of-g20-summit-in-miami-12464528#publisher=newsstand",
+   "url": "https://indianexpress.com/article/india/rahul-gandhi-punjab-rally-tragets-narendra-modi-us-trade-deal-11007463/",
    "deck": "news",
    "section": "India",
-   "headline": "PM Modi, Trump Sign Interim Trade Deal On Sidelines Of G20 Summit In Miami",
-   "source": "NDTV",
-   "blurb": "The announcement follows weeks of signals from Washington. On Saturday, Trump said he expected to meet Prime Minister Narendra Modi at the summit and that \"the trade deal's going fine with India.\"",
-   "text": ""
+   "headline": "Modi put farmers at risk with US trade pact, silent on tax: Rahul Gandhi",
+   "source": "Indian Express",
+   "blurb": "",
+   "text": "Congress leader Rahul Gandhi on Tuesday launched a sharp attack on Prime Minister Narendra Modi over the proposed India-US interim trade deal , alleging that the agreement would open India’s agricultural market to American farmers and threaten the livelihoods of Punjab’s farmers. Gandhi alleged that Modi was opening the Indian market to American agricultural produce without making the terms of the agreement public. “Modi has called the agreement a historic deal, but he is not telling people what doors are being opened for America. He is also not specifying how much tax will be imposed. Because he knows that the day he opens his mouth, India’s farmers will rise up against him,” Gandhi said, alleging that Donald Trump had a “remote control” over the Prime Minister and that Modi had to do whatever the US President wanted. Contrasting the large landholdings and advanced machinery available to US farmers with the small holdings and limited resources of their Indian counterparts, he warned that imports of cotton, sugarcane, soybean, vegetables, fruits, almonds and walnuts could hit domestic farmers. India and the US"
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/new-opportunities-safeguards-for-sensitive-sectors-what-to-know-about-the-india-us-interim-trade-deal-101797296945310.html",
-   "deck": "news",
-   "section": "India",
-   "headline": "New opportunities, safeguards for sensitive sectors: What to know about the India-US interim trade deal",
-   "source": "Hindustan Times",
-   "blurb": "India's commerce ministry said that the agreement will enter into force after the final text is signed and both countries complete domestic legal procedures.",
-   "text": "Prime Minister Narendra Modi on Tuesday welcomed the successful \"conclusion in the negotiations\" for an interim bilateral trade agreement with the United States, highlighting that he had a “very productive” meeting with President Donald Trump in Miami. Once the agreement takes effect, eligible Indian goods will face a 17% US tariff. The US side said India had committed to buying $500 billion of American goods over the next five years, while India maintained that its sensitive sectors had been safeguarded. Both sides described the deal as mutually beneficial and a gateway to new opportunities. \"The deal opens up: New opportunities for our farmers and fishermen. New markets for our MSMEs micro, small and medium enterprises. New avenues for our youth. New growth prospects for our StartUps. It will enhance the global competitiveness of ‘Made in India’ products, boost exports and create new employment opportunities,” PM Modi said on X. The agreement will ensure deeper energy and technology partnerships, greater predictability in trade and investment, and stronger investor confidence, he added. Shortly before his post, the two sides announced the breakthrough"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/from-the-classroom-to-the-boardroom-naresh-reddy-dubbudu-on-leadership-fitness-and-the-power-of-consistency/articleshow/136727945.cms",
+   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-will-buy-most-of-their-coal-from-us-trump/articleshow/136774685.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "From the Classroom to the Boardroom: Naresh Reddy Dubbudu on Leadership, Fitness and the Power of Consistency",
+   "headline": "India will buy most of their coal from US: Trump",
    "source": "Economic Times",
-   "blurb": "After NIT Warangal, IIM Bangalore, and McKinsey, he has spent 15 years teaching and building institutions. He aims to establish 50 Abhyaas centres within three years and pursue an IPO within five. In his view, AI broadens access to knowledge, while education must cultivate judgment and adapt to change.",
-   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Superfast Namo Bharat trains win over Delhi-Meerut commuters: 5 stops, 50-minute journeys and up to 12 minutes saved Shrinking liquidity mounts pressure: Banks may hike deposit rates as credit flow rises Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Microsoft Azure outage: IndiGo cancels 297 flights, adjusts schedule; govt monitoring situation"
+   "blurb": "Donald Trump said India had agreed to reduce or eliminate tariffs on goods from the United States. India and United States trade talks concluded as Trump and Modi attended the announcement together. Trump said India would spend USD 500 billion on products, technology, aircraft, parts and coal from the United States.",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 37.49 lakh cash received by selling gold in 240 minutes by jewellery store inside five-star hotel, owner gets an unexplained cash tax notice; wins part relief in ITAT Delhi ‘Are you trading India’s future?’ Rahul Gandhi questions Modi over US trade deal Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career India-US trade agreement decoded: What farmers, textile exporters and businesses gain as India targets $500 billion trade by 2030"
   },
   {
-   "url": "https://www.business-standard.com/companies/start-ups/astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence-126121401222_1.html",
+   "url": "https://www.business-standard.com/markets/mutual-fund/growthcap-ventures-launches-1-000-crore-fund-for-deep-tech-ai-fintech-126121501272_1.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence",
+   "headline": "GrowthCap Ventures launches ₹1,000 crore fund for deep tech, AI, fintech",
    "source": "Business Standard",
-   "blurb": "Elevation Capital led the funding round in the Bengaluru-based defence technology startup, which is developing an intelligence layer connecting sensors, unmanned platforms and command systems",
+   "blurb": "GrowthCap Ventures plans to back 30 early-stage Indian startups with initial investments of ₹10–15 crore each, reserving half of its ₹1,000 crore fund for follow-on investments",
    "text": "Don't miss the most important news and views of the day. Get them on our Telegram channel"
   },
   {
-   "url": "https://www.livemint.com/companies/news/shareholders-vote-to-merge-trump-media-parent-company-of-truth-social-with-nuclear-fusion-firm-tae-technologies-11797297254658.html",
+   "url": "https://www.livemint.com/companies/people/rapido-food-delivery-ownly-no-platform-fees-aravind-sanka-11797334983607.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Shareholders vote to merge Trump Media, parent company of Truth Social with nuclear fusion firm TAE Technologies",
+   "headline": "No platform fees, promises Rapido’s Ownly as it expands to more cities",
    "source": "Mint",
-   "blurb": "Trump Media is set to merge with nuclear fusion firm TAE Technologies after more than 98.8% of votes cast backed the deal. The pivot comes as the company faces steep shareholder losses and seeks new revenue beyond Truth Social and cryptocurrency investments.",
-   "text": "Trump Media & Technology Group, the Florida-based media and technology company behind Truth Social, is on track to merge with a nuclear fusion firm. Shareholders of Trump Media on Monday voted to merge with TAE Technologies in a deal valued at more than $6 billion. According to Reuters , more than 98.8% of votes cast backed the all-stock transaction with TAE Technologies, which is privately held. This is the third time since its founding in February 2021 that Trump Media has pivoted its business. Initially, it started as a social media company, in response to the likes of Meta and Twitter banning Trump from their platforms in the wake of the Capitol Hill riots . However, the popularity of Trump, who owns roughly 41% of TMTG's shares through a trust controlled by his son, Donald Trump Jr., alone, failed to make it a profitable venture. Trump Media went public after merging with special purpose acquisition company (SPAC) Digital World Acquisition Corp. in March 2024. At its peak, Trump Media's share traded at $97.54 on March 4, 2022, but has since"
+   "blurb": "Ownly believes its zero-commission model for restaurants and Rapido’s logistics network can help it compete on affordability without adding platform fees for consumers.",
+   "text": "Ride-hailing company Rapido ’s food-delivery arm Ownly has no plans to introduce platform fees, even as such charges have emerged as a key revenue source for established players. “We don’t see it as a necessity for us because our economics are figured out. So we will definitely not go into the route of charging platform fees,” Aravind Sanka, co-founder of Rapido and Ownly, told Mint in an interview. Sanka believes the distinction lies in how different platforms structure their businesses. While food-delivery companies have turned to platform fees to supplement revenue, he argues that Ownly’s approach to cost management should make such charges unnecessary. “Logistics is the biggest cost that platforms need to recover from consumers. Other revenue streams are already stretched, while operating costs remain high. Commissions, advertising revenues, and discounting all add to the cost burden, which is why platforms have increasingly turned to platform fees,” he said. To be sure, Zomato and Swiggy charge about ₹ 15–18 per order as platform fees. Launched earlier this year, Ownly’s model is built around zero commissions from restaurants, with consumers"
   },
   {
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Jaishankar calls US-India trade deal 'momentous,' highlights safeguards for sensitive sectors",
+   "headline": "‘India charged us a Lot’: Trump’s tariff remark comes after India-US trade agreement",
    "source": "Economic Times",
-   "blurb": "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations. Jaishankar said the agreement would expand exports, support farmers, create jobs, and protect sensitive sectors.",
-   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Gold rate today, December 14, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers India's bullet train takes a sharp desi turn from Shinkansen to swadeshi Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career India-Canada trade deal impact! 30 stocks from 6 sectors rally up to 14% as countries sign $70 billion deal"
+   "blurb": "",
+   "text": "US President Donald Trump on Tuesday said India would buy “almost all” its coal from the United States under the newly announced interim trade agreement, presenting the proposed purchases as a boost for American coal-producing states. Speaking at a press conference after the conclusion of the G20 summit in Miami, Trump said India had also agreed to reduce or eliminate tariffs on American industrial goods and spend at least USD 500 billion on US products. US President Donald Trump on Tuesday said India would buy “almost all” its coal from the United States under the newly announced interim trade agreement, presenting the proposed purchases as a boost for American coal-producing states. Speaking at a press conference after the conclusion of the G20 summit in Miami, Trump said India had also agreed to reduce or eliminate tariffs on American industrial goods and spend at least USD 500 billion on US products. US President Donald Trump on Tuesday said India would buy “almost all” its coal from the United States under the newly announced interim trade agreement, presenting the proposed purchases as"
   },
   {
-   "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-15-december-from-marketsmith-india-11797248432298.html",
+   "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-16-december-11797383668250.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Stock recommendations for 15 December from MarketSmith India",
+   "headline": "Raja Venkatraman recommends three stocks for 16 December",
    "source": "Mint",
-   "blurb": "MarketSmith India reveals its top stock recommendations for today, 15 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
-   "text": "Stock market recap: Benchmark equity indices Sensex and Nifty 50 ended largely unchanged on Monday as investors booked profits in IT, PSU bank and FMCG shares following Friday's rally amid caution ahead of retail inflation data due after market hours. The Sensex shed 2.64 points to close at 84,602.55, while the Nifty 50 edged up 9.70 points to settle at 25,931.50. Among Sensex constituents, Trent, ITC, Infosys, Tata Consultancy Services, and State Bank of India were the biggest laggards. InterGlobe Aviation fell 1.21% after the airline cancelled 287 flights on Monday as a global Microsoft service outage disrupted its reservation and check-in systems. Sun Pharmaceutical Industries, HDFC Bank, Bajaj Finserv, Mahindra & Mahindra and Bharat Electronics were among the major gainers. The Nifty 50 opened higher at 25,989.15 on firm Asian cues but failed to sustain its early gains. Heavy selling in public sector banks dragged the index to an intraday low of 25,798.10 before buying at lower levels helped it recover to close marginally higher, up 0.04%, at 25,931.50. The index touched a high of 26,046.40 during the session."
+   "blurb": "Market expert Raja Venkatraman shares his top stock picks for 16 December. Here’s his technical outlook and trade strategy.",
+   "text": "Stock market recap: Indian equity markets ended marginally lower after a volatile trading session on Tuesday, as concerns over rising inflation and profit booking at higher levels offset optimism surrounding the newly announced India-US interim trade agreement. The Sensex slipped 142.64 points, or 0.17%, to close at 84,459.91, while the Nifty 50 declined 30.90 points, or 0.12%, to settle at 25,900.60. LENSKART: Buy above ₹ 730, stop ₹ 695 target ₹ 810 (Multiday) ENDURANCE: Buy above ₹ 3025, stop ₹ 2875 target ₹ 3375 (Multiday) CEMPRO: Buy above ₹ 1320 stop ₹ 1260 target ₹ 1450 (Multiday) On 15 December 2026, Indian equity markets ended marginally lower after a volatile trading session, as concerns over rising inflation and profit booking at higher levels offset optimism surrounding the newly announced India-US interim trade agreement. The Sensex slipped 142.64 points, or 0.17%, to close at 84,459.91, while the Nifty 50 declined 30.90 points, or 0.12%, to settle at 25,900.60. Although the benchmarks began the day on a strong note and briefly moved above the 26,000 mark, investors turned cautious as November retail"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "headline": "Tesco plans grocery deliveries by drone",
    "source": "BBC Business",
-   "blurb": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-   "text": "Billionaire investor and philanthropist Warren Buffett left millions of dollars to longtime employees in his will, including $3m (£2.3m) for his personal assistant. The former CEO of Berkshire Hathaway, who died earlier this month, set aside at least $100,000 each for nearly two dozen employees at the company's headquarters in Nebraska. His chief financial officer was left $2m, while his personal trainer gets $100,000. Buffett's will, last updated in 2024, was filed with a court in Nebraska following his death at the age of 96. His fortune was estimated at $157bn. His wife will receive $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth. His children are also to inherit 11 acres of a property in Omaha, Nebraska, and his interests in Uniway Partners, a private real estate investment entity co-owned by Buffett. The three adult children are to give his shares of Berkshire Hathaway, worth nearly $160bn, to charity over eight years. Buffett - widely regarded as the world's most successful investor - also left $20m in a trust fund"
+   "blurb": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+   "text": "Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire. The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town. Orders would be flown directly to customers living within 3km of the store. The drones would carry packages weighing up to 1.25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines. If the trial gets the go-ahead and proves successful, it could be an important step towards the wider use of drones for deliveries. Amazon already operates commercial drone deliveries in Darlington , now serving about 8,000 eligible households. Tesco is proposing a trial specifically around small grocery orders, including fresh food and other everyday essentials. \"Customers are looking for convenience in many different ways. Drone technology could help us offer another flexible option for customers who need a small number of items quickly,\" said Tom Kemp, head of group innovation at Tesco. He said the trial would help Tesco"
   },
   {
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-crisis-leaves-10000-passengers-awaiting-help-35000-rebooked-and-5000-refunded-minister/videoshow/136724089.cms",
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/court-pauses-federal-scrutiny-of-walmarts-myntra/articleshow/136755900.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "IndiGo crisis leaves 10,000 passengers awaiting help, 35,000 rebooked and 5,000 refunded: Minister",
+   "headline": "Court pauses federal scrutiny of Walmart's Myntra",
    "source": "Economic Times",
-   "blurb": "",
-   "text": "Union Civil Aviation Minister Ram Mohan Naidu Kinjarapu has said that IndiGo cancelled 282 flights following a Microsoft Azure server outage, affecting around 51,000 passengers. Speaking about the disruption, the minister said the server issue began around midnight and affected IndiGo's check-in systems across the country. Of the passengers affected, 35,000 have been re-accommodated on other flights, while around 5,000 have opted for refunds and 10,000 are still awaiting assistance. The ministry has alerted airports nationwide and arranged additional help desks, food and water facilities for stranded passengers. Union Civil Aviation Minister Ram Mohan Naidu Kinjarapu has said that IndiGo cancelled 282 flights following a Microsoft Azure server outage, affecting around 51,000 passengers. Speaking about the disruption, the minister said the server issue began around midnight and affected IndiGo's check-in systems across the country. Of the passengers affected, 35,000 have been re-accommodated on other flights, while around 5,000 have opted for refunds and 10,000 are still awaiting assistance. The ministry has alerted airports nationwide and arranged additional help desks, food and water facilities for stranded passengers. Union Civil Aviation Minister"
+   "blurb": "India had warned fashion retail website Myntra it could face penalties and a seizure of shares, accusing it of using a \"dummy company\" years ago to get around a ban on foreign-funded firms retailing directly to consumers, Reuters reported this week, citing confidential notices sent by a federal agency.",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 37.49 lakh cash received by selling gold in 240 minutes by jewellery store inside five-star hotel, owner gets an unexplained cash tax notice; wins part relief in ITAT Delhi ‘Are you trading India’s future?’ Rahul Gandhi questions Modi over US trade deal Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career India-US trade agreement decoded: What farmers, textile exporters and businesses gain as India targets $500 billion trade by 2030"
   },
   {
-   "url": "https://www.business-standard.com/companies/start-ups/dessert-brand-creme-castle-raises-5-million-to-expand-beyond-north-india-126121401271_1.html",
+   "url": "https://www.business-standard.com/companies/news/typing-error-stalls-production-sales-at-india-s-biggest-power-bank-maker-126121501455_1.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Dessert brand Creme Castle raises $5 million to expand beyond north India",
+   "headline": "'Typing error' stalls production, sales at India's biggest power bank maker",
    "source": "Business Standard",
-   "blurb": "Sharrp Ventures leads the Series A funding round for Creme Castle, whose monthly revenue has grown about tenfold since its seed round in April 2024, as it eyes new markets",
+   "blurb": "Ambrane, which makes over 2.5 million power banks a year, leads the market ahead of electronics giants such as China's Xiaomi and India's boAt, according to Counterpoint Research",
    "text": "Don't miss the most important news and views of the day. Get them on our Telegram channel"
   },
   {
-   "url": "https://www.livemint.com/companies/stellantis-to-idle-plants-for-weeks-to-trim-bloated-inventories-11797275155063.html",
+   "url": "https://www.livemint.com/companies/news/blackstone-mphasis-stake-sale-growth-slowdown-unbilled-revenue-contract-costs-11797320214838.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Stellantis to Idle Plants for Weeks to Trim Bloated Inventories",
+   "headline": "Blackstone’s Mphasis stake sale comes amid a period of slower growth",
    "source": "Mint",
-   "blurb": "Stellantis NV tumbled after announcing weeks of downtime at assembly plants across the US, Canada and Mexico in early 2027 as the beleaguered automaker seeks to turn around its business in the crucial North American market.",
-   "text": "(Bloomberg) -- Stellantis NV tumbled after announcing weeks of downtime at assembly plants across the US, Canada and Mexico in early 2027 as the beleaguered automaker seeks to turn around its business in the crucial North American market. The factories will be idled during the week of Jan. 4, with certain plants paused during other stretches through March, the company said in a statement. Stellantis’ Jeep Wrangler plant in Toledo will cease production for five weeks during that span. “We are taking deliberate steps to align North American production with market conditions and reduce inventories, which will help improve efficiency, manage costs, strengthen the health of our dealer network and position the company for long-term success,” the automaker said in an emailed statement Monday. Stellantis’ US-traded shares fell as much as 8.4% as of 12:58 p.m. in New York, the biggest intraday drop since February 6. The stock is down more than 70% this year. The decision to broadly halt factories underscores the depths of the issues facing the owner of the Jeep and Ram brands. Stellantis has been working"
+   "blurb": "Blackstone has cut its stake to 18.68% after a decade in which Mphasis improved margins but lost growth momentum to IT services rivals.",
+   "text": "Blackstone is steadily exiting Mphasis after a decade in which the Indian IT services company delivered less than half the revenue growth it recorded in the preceding 10 years. Operating margins improved over the period, even as unbilled revenue and contract acquisition costs rose sharply. On 10 December, Blackstone sold an 11.85% stake in Mphasis to raise upwards of $500 million, reducing its holding to 18.68% from 60.5% when it acquired control in September 2016. A Mint analysis shows that Mphasis's revenue grew at a compounded annual rate of 10.06% between fiscal year 2016 (FY16) and FY26, less than half the 20.54% recorded in the preceding decade. Operating margins, however, improved by 250 basis points under Blackstone, compared with a 360-basis-point decline in the previous decade. The slower growth also comes as competition intensifies and technology services firms face automation risks. Mphasis's performance in the decade before Blackstone's takeover was markedly stronger amid two changes in ownership. In June 2006, Texas-based Electronic Data Systems acquired 51% of Mphasis, including about 34.7% from Baring India, which had invested in the company,"
   },
   {
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-trade-deal-targets-500-billion-gives-india-17-us-tariff/videoshow/136743985.cms",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/trade-deals-could-lift-indias-apparel-exports-12-15-annually-gokaldas-exports-md/articleshow/136762225.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "India-US interim trade deal targets $500 billion, gives India 17% US tariff",
+   "headline": "Trade deals could lift India’s apparel exports 12–15% annually: Gokaldas Exports MD",
    "source": "Economic Times",
-   "blurb": "",
-   "text": "In a major boost for domestic exporters and farmers, India has secured advantageous US tariffs for key labour-intensive sectors accounting for around USD 30 billion in annual shipments, while shielding sensitive homegrown industries such as dairy, poultry and major agricultural commodities under the proposed interim bilateral trade agreement with Washington. The Union Ministry of Commerce and Industry released detailed information on the agreement following talks held between Prime Minister Narendra Modi and US President Donald Trump on the sidelines of the G20 Leaders' Summit on Monday. In a major boost for domestic exporters and farmers, India has secured advantageous US tariffs for key labour-intensive sectors accounting for around USD 30 billion in annual shipments, while shielding sensitive homegrown industries such as dairy, poultry and major agricultural commodities under the proposed interim bilateral trade agreement with Washington. The Union Ministry of Commerce and Industry released detailed information on the agreement following talks held between Prime Minister Narendra Modi and US President Donald Trump on the sidelines of the G20 Leaders' Summit on Monday. In a major boost for domestic exporters and"
+   "blurb": "India's textile and apparel exports could grow 12–15% annually, supported by trade agreements and sourcing shifts. Gokaldas Exports expects improved access to the United States, Britain and Canada to increase orders and profit margins.",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 37.49 lakh cash received by selling gold in 240 minutes by jewellery store inside five-star hotel, owner gets an unexplained cash tax notice; wins part relief in ITAT Delhi ‘Are you trading India’s future?’ Rahul Gandhi questions Modi over US trade deal Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career India-US trade agreement decoded: What farmers, textile exporters and businesses gain as India targets $500 billion trade by 2030"
   },
   {
-   "url": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/",
+   "url": "https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+   "headline": "The Next Frontier In India’s EV Market: Electronics, Software And Components",
    "source": "Inc42",
-   "blurb": "D2C dessert brand Creme Castle has raised $5 Mn (around ₹46 Cr) in its Series A funding round led by…",
-   "text": "Creme Castle plans to use the fresh capital to expand into new markets, strengthen its quick commerce presence and build a multi-city dessert brand The fundraise comes as the Indian dessert market continues to see growing demand on the back of premium offerings and digital-first distribution Founded in 2009, Creme Castle initially started as a home-based bakery in Greater Noida and has since scaled into a multi-city dessert brand D2C dessert brand Creme Castle has raised $5 Mn (around ₹46 Cr) in its Series A funding round led by Sharrp Ventures. The round also saw participation from AYRA Ventures, Daksham Growth Ventures and existing backer V3 Ventures. Creme Castle plans to use the fresh capital to expand into new markets, strengthen its quick commerce presence and build a multi-city dessert brand. In a statement, the dessert brand said that it plans to enter Bengaluru through a regional central kitchen model supported by delivery-only dark stores. It also plans to establish its first offline stores in Delhi-NCR, starting with neighbourhoods where it has already built demand through its delivery network. The"
+   "blurb": "Rising fuel prices, an ever-escalating conflict in West Asia, the ethanol-petrol blending controversy — these may have dented the automobile…",
+   "text": "Investors expect the next phase of India's EV opportunity to move deeper into the supply chain, with component makers and software businesses attracting greater interest As competition intensifies among vehicle manufacturers, specialised technology and component businesses could offer a more capital-efficient alternative From battery packs and motor controllers to sensors, investors see opportunities in businesses that can supply multiple OEMs Rising fuel prices, an ever-escalating conflict in West Asia, the ethanol-petrol blending controversy — these may have dented the automobile sector as a whole, but spurred on the electric mobility and vehicles industry greatly in 2026. This meant rising sales for manufacturers, better utilisation for fleet owners, newer technological breakthroughs and a call for a more domestic supply chain. This is why we believe India’s electric vehicle opportunity is moving beyond vehicle makers to the parts of the vehicles. After several years in which investors backed EV manufacturers, fleet operators and mobility platforms, the next phase of capital deployment could increasingly centre on the components and technologies enabling electric mobility. Battery packs, motor controllers, power electronics, sensors, navigation systems and"
   },
   {
-   "url": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512",
+   "url": "https://entrackr.com/news/atomberg-ipo-subscribed-over-132-times-on-final-day-12911983",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Sharrp Ventures leads $5 Mn Series A round in dessert brand Creme Castle",
+   "headline": "Atomberg IPO subscribed over 132 times on final day",
    "source": "Entrackr",
-   "blurb": "Homegrown dessert brand Creme Castle has raised around $5 million (approximately Rs 45 crore) in a Series A funding round led by Sharrp Ventures. The round also saw participation from AYRA Ventures, Daksham Growth Ventures and existing investor V3 Ventures.",
-   "text": "Homegrown dessert brand Creme Castle has raised around $5 million (approximately Rs 45 crore) in a Series A funding round led by Sharrp Ventures. The round also saw participation from AYRA Ventures, Daksham Growth Ventures and existing investor V3 Ventures. The Noida-based brand featured on Shark Tank India Season 3 in 2024 and returned to the show for Season 5. Prior to this round, it raised Rs 7 crore in a seed funding round led by V3 Ventures, with participation from Girnar Growth Ventures and angel investors in April 2024. The proceeds will be used to expand into new markets, strengthen its retail footprint and build capabilities across operations, branding, category management, quality and technology, Creme Castle said in a press release. Founded in 2009 by Veena Mittal, Creme Castle operates as a bakery, patisserie and D2C celebration cake brand. Its offerings include custom-designed cakes, pastries and other baked products through bakery cafes and cloud kitchens. The brand currently operates 45 dark stores across six markets, including Delhi-NCR, Jaipur, Chandigarh tricity, Lucknow, Ludhiana and Meerut. It also runs three custom"
+   "blurb": "Atomberg Technologies’ initial public offering (IPO) saw strong response from investors as it was subscribed 132.5 times on the final day of bidding, led by strong demand from institutional and non-institutional investors.",
+   "text": "The strong response comes as Atomberg looks to raise Rs 1,329.56 crore through the public issue, comprising a fresh issue of Rs 425 crore and an offer for sale (OFS) of Rs 904.56 crore by existing shareholders. The company had fixed the price band at Rs 120–127 per share, valuing it at around Rs 6,969 crore at the upper end. The company had also raised Rs 596.41 crore from anchor investors on December 10, a day before the IPO opened. It allotted 4.69 crore shares to anchor investors at Rs 127 apiece, with participation from Fidelity, BlackRock, SBI Mutual Fund, ICICI Prudential, HDFC Mutual Fund and several other institutional investors. The IPO also provides an exit route to early investors, with A91 Partners, Temasek-backed V-Sciences Investments, Jungle Ventures, Inflexor Ventures, Steadview Capital and Survam Partners among the shareholders participating in the OFS. A91 Partners, the largest seller, is set to generate around 14X returns on its investment through the share sale. On the financial front, Atomberg reported a 34.8% year-on-year growth in revenue from operations to Rs 1,293.77 crore in"
   },
   {
-   "url": "https://economictimes.indiatimes.com/tech/technology/russia-to-start-fining-russian-telegram-youtube-advertisers-in-january/articleshow/136732270.cms",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/articleshow/136764161.cms",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Russia to start fining Russian Telegram, YouTube advertisers in January",
+   "headline": "UK orders Meta to let rival AI agents on WhatsApp",
    "source": "ET Tech",
-   "blurb": "The move will further squeeze out foreign messaging and content platforms from the Russian market as authorities seek to financially strengthen domestic players under the Kremlin's control.",
-   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Superfast Namo Bharat trains win over Delhi-Meerut commuters: 5 stops, 50-minute journeys and up to 12 minutes saved Shrinking liquidity mounts pressure: Banks may hike deposit rates as credit flow rises Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Microsoft Azure outage: IndiGo cancels 297 flights, adjusts schedule; govt monitoring situation"
+   "blurb": "Meta must allow rival AI agents to use its messaging platform WhatsApp, Britain's competition regulator has said, as it investigates whether the US tech giant is abusing its dominant position.",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 37.49 lakh cash received by selling gold in 240 minutes by jewellery store inside five-star hotel, owner gets an unexplained cash tax notice; wins part relief in ITAT Delhi ‘Are you trading India’s future?’ Rahul Gandhi questions Modi over US trade deal Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career India-US trade agreement decoded: What farmers, textile exporters and businesses gain as India targets $500 billion trade by 2030"
   },
   {
-   "url": "https://inc42.com/buzz/microsoft-suffers-second-outage-in-less-than-24-hours/",
+   "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Microsoft Suffers Second Outage In Less Than 24 Hours",
+   "headline": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
    "source": "Inc42",
-   "blurb": "Microsoft suffered a second major outage globally, including in India, on Monday. The disruption brought Outlook and several other Microsoft…",
-   "text": "Confirming the development, a Microsoft handle on X said that the issue impacted the Azure front door networking routing layer in West Europe The disruption highlights how outages in cloud infrastructure can have a cascading impact on businesses and services that rely on third-party players Earlier in the day, Microsoft Azure also suffered a major outage, which the company attributed to failures in a software component called Host Agent Microsoft suffered a second major outage globally, including in India, on Monday. The disruption brought Outlook and several other Microsoft 365 applications to a standstill for thousands of users. According to outage tracker DownDetector, as many as 91 reports flagged issues with accessing Microsoft365 services at around 10:40 PM on December 14. Thereafter, the issues began to taper out and just six users were flagging outages by 2:50 AM. Confirming the development, a Microsoft handle on X said that the issue impacted the Azure Front Door networking routing layer in West Europe. The big tech giant said that it was probing the matter and undertaking potential mitigation options. “We’ve confirmed an"
+   "blurb": "Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha…",
+   "text": "The startup plans to use the fresh capital to accelerate product development, strengthen its AI capabilities and expand into international markets As more and more businesses embed AI in core workflows, humanizetech.ai aims to carve a niche in the Indian enterprise AI space with the latest fundraise Founded in 2024, humanizetech.ai is building AI-powered solutions to simplify enterprise software implementation and management Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha Fund and IAN Angel Fund. The startup plans to use the fresh capital to accelerate product development, strengthen its AI capabilities and expand into international markets. As part of this, humanizetech.ai plans to prioritise expansion in the US, Europe, the Middle East and Australia, while exploring opportunities in Japan and Southeast Asia. A chunk of the capital will also be utilised to hire senior sales executives across these new markets and ramp up recruitment across product development, product marketing and finance. Founded in August 2024 by former Tech Mahindra executives Jagdish Mitra and Raja Roy, humanizetech.ai is building"
   },
   {
-   "url": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473",
+   "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "ixigo to acquire controlling stake in Yatra Online for Up to Rs 1,081 Cr",
+   "headline": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
    "source": "Entrackr",
-   "blurb": "Gurugram-based travel technology company ixigo has signed a definitive agreement to acquire a controlling stake of up to 62.66% in listed online travel company Yatra Online for up to Rs 1,081.49 crore in cash.",
-   "text": "Gurugram-based travel technology company ixigo has signed a definitive agreement to acquire a controlling stake of up to 62.66% in listed online travel company Yatra Online for up to Rs 1,081.49 crore in cash. The acquisition will be completed in two tranches, with ixigo acquiring an initial 55.59% stake in Yatra from THCL Travel Holding Cyprus Limited for approximately Rs 959.55 crore. The transaction is subject to contractual adjustments, regulatory approvals and other customary conditions. Following the first tranche, Yatra will become a subsidiary of ixigo, which will be classified as its promoter. As part of the transaction, ixigo will also launch a mandatory open offer to acquire up to 26% of Yatra's expanded voting share capital from public shareholders at Rs 110 per share. The offer carries a potential consideration of up to Rs 448.78 crore, assuming full acceptance. Depending on the response to the open offer, ixigo may acquire an additional stake of up to 7.06% from Singapore-based Asia Consolidated DMC Pte. Ltd. for up to Rs 121.94 crore. The additional acquisition will be limited to the extent"
+   "blurb": "Defence technology startup Unmannd has raised Rs 47.65 crore or approximately $5.2 million in a seed funding round led by an existing investor Accel with participation from existing from Speciale Invest.",
+   "text": "Defence technology startup Unmannd has raised Rs 47.65 crore or approximately $5.2 million in a seed funding round led by an existing investor Accel with participation from existing from Speciale Invest. Previously, the firm had raised $2 million in a pre-seed funding round led by Speciale Invest and Accel in September last year. The board at Unmannd allotted 4,339 compulsorily convertible preference shares (CCPS) at an issue price of Rs 1,09,825 per share to raise the above mentioned sum, according to its regulatory filings accessed by Entrackr . Accel led the round with an investment of Rs 28.65 crore, while Speciale Invest contributed Rs 19 crore. According to Entrackr's estimates, the company's valuation jumped over 6X to Rs 306 crore in its seed round, compared with approximately Rs 50 crore in its pre-seed round. Founded in February 2025 by Yeshwanth Reddy and Hemaditya Prasad, Unmannd is a defence technology startup focused on developing autonomous systems for defence logistics and aerial security. Its product portfolio includes Titan, a heavy-duty drone designed to transport and deliver supplies. Following the latest allotment, Accel"
   },
   {
-   "url": "https://economictimes.indiatimes.com/tech/technology/quick-commerce-players-retreat-from-price-wars-shift-focus-to-profitability-report/articleshow/136722019.cms",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Quick commerce players retreat from price wars, shift focus to profitability: Report",
+   "headline": "New York Times signs expanded AI content deal with Google",
    "source": "ET Tech",
-   "blurb": "It highlighted that the companies are increasingly focusing on sustainable unit economics, reducing customer acquisition costs and reassessing the viability of their dark-store networks.",
-   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Superfast Namo Bharat trains win over Delhi-Meerut commuters: 5 stops, 50-minute journeys and up to 12 minutes saved Shrinking liquidity mounts pressure: Banks may hike deposit rates as credit flow rises Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career Microsoft Azure outage: IndiGo cancels 297 flights, adjusts schedule; govt monitoring situation"
+   "blurb": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement, the latest in a",
+   "text": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 37.49 lakh cash received by selling gold in 240 minutes by jewellery store inside five-star hotel, owner gets an unexplained cash tax notice; wins part relief in ITAT Delhi ‘Are you trading India’s future?’ Rahul Gandhi questions Modi over US trade deal Chuck Schumer retiring: What you didn't know about his Harvard days, Brooklyn roots, famous relatives and political career India-US trade agreement decoded: What farmers, textile exporters and businesses gain as India targets $500 billion trade by 2030"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
+   "url": "https://www.cricinfo.com/ci/content/story/1567154.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+   "headline": "Cummins ruled out of Adelaide Test, Smith to captain",
    "source": "ESPNcricinfo",
-   "blurb": "Sri Lanka batter to play for Karachi Kings after agreeing three-season deal worth USD 1.2 million",
+   "blurb": "Cummins picked up a shoulder injury during the first Test in Perth but is confident of being fit for Boxing Day",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+   "headline": "Cherki's perfect response serves as reminder of magical talent",
    "source": "BBC Sport",
-   "blurb": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
-   "text": "Take away Premier League leaders Arsenal – even they have struggled at times recently – and it is almost impossible to guess who is going to beat who this season. Hull's win against Tottenham on Monday moved them into the Premier League top six and means they are the only team in the top flight on a current winning run bigger than one. They have now won two on the trot. In the previous game week, Chelsea were the only team going into the match on a two-match winning streak. The Tigers' five-match unbeaten run, having been promoted last season, deserves immense credit but is another sign of the so-called Premier League big clubs having far from everything their own way. Their 24 points from their opening 15 Premier League games this season is the most by a newly-promoted side since Reading in 2006–07, while their six clean sheets is the most since Watford in 2015–16. So, as Hull join the likes of Bournemouth , Brighton , Brentford and Leeds being touted as European contenders, even Champions League contenders, what"
+   "blurb": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+   "text": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday night. Manager Enzo Maresca made a huge statement by dropping Cherki for the Premier League trip to Arsenal on 29 November, and explained he made the decision because he \"didn't like how he was training\". The 23-year-old has seemingly improved his workrate since and has made two appearances from the bench against Brentford and Barcelona, but was handed a start in the Carabao Cup quarter-final thrashing of Bradford City. The League One side made a nightmare start by conceding after three minutes and having a man sent off after only seven, but Cherki grabbed his opportunity by showcasing his capabilities to the fullest. The France midfielder scored a stunning second-half goal and provided three assists in a 5–0 victory which puts the holders into the draw for the semi-finals. \"The game is not an opportunity for me, just my life,\" Cherki told Sky Sports. \"I try to give my"
   },
   {
-   "url": "https://www.thehindu.com/sport/football/roberto-de-zerbi-frustrated-by-sloppy-spurs-in-hull-defeat/article71815700.ece",
+   "url": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Roberto De Zerbi frustrated by sloppy Spurs in Hull defeat",
+   "headline": "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
    "source": "The Hindu",
-   "blurb": "De Zerbi's side shot themselves in the foot with a sloppy display featuring wretched mistakes from goalkeeper Antonin Kinsky and winger Mohammed Kudus",
-   "text": "Published - December 15, 2026 05:20 am IST - Kingston upon Hull, United Kingdom Tottenham Hotspur's Marcos Senesi in action with Hull City's Sorba Thomas on December 14, 2026 | Photo Credit: Reuters Roberto De Zerbi admitted Tottenham had only themselves to blame after making \"too many mistakes\" in a dismal 2–0 defeat at Hull on Monday (December 14, 2026). De Zerbi's side shot themselves in the foot with a sloppy display featuring wretched mistakes from goalkeeper Antonin Kinsky and winger Mohammed Kudus. Kinsky allowed Matt Crooks's cross-shot to deflect off him at the near post for an early own goal and Kudus needlessly conceded a penalty by handling a corner. They never threatened to mount a fightback and are languishing in 12th place after a first defeat in five games. De Zerbi conceded it was an error-strewn performance from his inconsistent team. \"I am disappointed with the result and the way we conceded the goals, especially at the beginning of the game,\" he said. They were playing at home, and they are in a good moment. But if you"
+   "blurb": "Justice Amit Mahajan observed that the court's October 29 order was very clear that if the two show-cause notices to the athlete are decided after two weeks, the decision would be kept in abeyance till January 20",
+   "text": "Wrestler Vinesh Phogat during the Asian Games selection trials, in New Delhi, on May 30, 2026. | Photo Credit: PTI The Delhi High Court on Tuesday (December 15, 2026) reiterated that the Wrestling Federation of India’s (WFI) six-month suspension of wrestler Vinesh Phogat will remain in abeyance until January 20. Justice Amit Mahajan said the court’s October 29 order was very clear that if the two show-cause notices to Phogat over allegations of violation of anti-doping rules and misconduct are decided after two weeks, the decision would be kept in abeyance till January 20. “Suspension is suspended. It is a clear order. Whatever their understanding, my understanding is that suspension is suspended. Stay is very clear,” the court observed. Ms. Phogat’s senior counsel told the court that the WFI had retrospectively imposed the six-month ban with effect from November 6. The counsel sought clarification that the suspension would not prevent the wrestler from participating in the Haryana state wrestling trials scheduled for December 16. The court was hearing Ms. Phogat’s application seeking a stay on the suspension. The application is"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS",
+   "url": "https://www.cricinfo.com/ci/content/story/1567152.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
+   "headline": "Root plans personal tribute to grandfather as he embraces underdog status",
    "source": "ESPNcricinfo",
-   "blurb": "The former England captain has brought some star quality while another former England allrounder will coach Thunder",
+   "blurb": "England captain admits bereavement has 'knocked wind out' as he returns to scene of 2019–20 victory",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+   "headline": "Teenager Self becomes second-youngest main-draw winner",
    "source": "BBC Sport",
-   "blurb": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
-   "text": "Twenty-one shots. Almost 80% possession. But Tottenham still failed to find the net in their 2–0 loss at Hull City on Monday night. It's becoming a habit, with only Nottingham Forest , Fulham and Sunderland having scored fewer goals than Tottenham in the Premier League this season. Against Hull they quickly fell 2–0 behind thanks to costly errors from goalkeeper Antonin Kinsky and winger Mohammed Kudus. The hosts then sat off Spurs , who had almost 70 minutes of attacking football to try to find the net but repeatedly fluffed their lines in front of goal. Their night was summed up in the dying moments when Pedro Porro's goal-bound effort was blocked on the line by team-mate Dominic Solanke. Roberto de Zerbi's side spent over £300m in the summer, bringing in the likes of Sandro Tonali and Mateus Fernandes in a midfield and defensive rebuild, but was it up front where they should have focused? Forward Solanke is the club's top scorer across all competitions this season with just three goals in 16 matches. Their only other out-and-out striker Richarlison"
+   "blurb": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+   "text": "Teenage sensation Archie Self became the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes. At 17 years and 28 days, Self is second only to Luke Littler, the youngest player to win at Alexandra Palace when he beat Christian Kist aged 16 years and 333 days in December 2023. Germany's Max Hopp was aged 16 when he secured victory over Charl Pietersen in the 2013 preliminary round but was beaten in the first round by Denis Ovens. In October, Self became the youngest person to hit a televised nine-darter - a 'perfect leg' where a player scores 501 with the fewest possible number of darts - breaking Littler's record. And he carried his form on to the world stage when he used the support of the crowd to hit five 180s and produce a checkout rate of 40.74% in the 3–1 win over Reyes. Self will inevitably be compared to world champion Littler but says he wants to be his own man. He told Sky Sports: \"I"
   },
   {
-   "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jose-and-smaran-power-karnataka-past-tripura/article71815487.ece",
+   "url": "https://www.thehindu.com/sport/cricket/sri-lankan-bowlers-prepared-to-handle-the-dew-ryan-van-niekerk/article71819137.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Vijay Hazare Trophy: Jose and Smaran power Karnataka past Tripura",
+   "headline": "Sri Lankan bowlers prepared to handle the dew: Ryan van Niekerk",
    "source": "The Hindu",
-   "blurb": "The former notches up a hundred while the latter provides the impetus to put the game to bed; Tanmoy’s century in vain; Bhuvneshwar’s five-for scripts UP’s win over Bengal",
-   "text": "Game-changer: Azharuddeen missed his ton by a whisker but set up Kerala’s win. | Photo Credit: FILE PHOTO: SHASHI SHEKHAR KASHYAP Nikin Jose and skipper R. Smaran turned a potentially testing chase into a statement of intent on Monday as Karnataka overhauled Tripura’s 292 for nine with 40 balls to spare in an Elite Group-D clash of the Vijay Hazare Trophy at the JSCA Oval Ground here on Monday. Kerala and Pondicherry also won, while Bhuvneshwar Kumar’s five-wicket haul headlined Uttar Pradesh’s victory over Bengal. Jose remained unbeaten (121, 120b, 13x4, 2x6) but it was Smaran’s blistering knock (84, 43b, 9x4, 5x6) that blew the contest open. K. V. Aneesh chipped in with 63 (73b, 7x4) as Karnataka reached the target, having lost only four men. Earlier, Tanmoy Ghosh’s century (100, 133b, 10x4, 1x6) had anchored Tripura’s innings, with Mandeep Singh adding 75 (89b, 5x4, 2x6) to the tally. At the JSCA International Stadium, Kerala had Mohammed Azharuddeen to thank for setting up a 27-run win over Assam. His 96 off 97 balls, complemented by captain Krishna Prasad’s 70-ball 61,"
+   "blurb": "Up 1–0 in this three-match leg, Sri Lanka is on the verge of a historic series victory, but van Niekerk is not looking too far ahead",
+   "text": "Sri Lanka's Dilshan Madushanka bowls during a practice session ahead of the second ODI match vs India. December 15, 2026 | Photo Credit: Murali Kumar K. The Sri Lankan bowlers are prepared to handle the dew challenge in the second ODI on Wednesday (December 16, 2026), bowling coach Ryan van Niekerk stated. “We experienced dew in the recent tournament we played in Pakistan. It is very difficult to have control and to keep the ball dry. It puts a real emphasis on the accuracy of your plans. Fielding is also put under the microscope. If you can field really well, it helps build a little extra momentum,” van Niekerk said in the pre-match press conference. Up 1–0 in this three-match leg, Sri Lanka is on the verge of a historic series victory, but van Niekerk is not looking too far ahead. “We haven’t even spoken about winning the series. We want to just continue playing really good cricket. We’re building towards something in the future as well, so it’s not just about this series,” van Niekerk said. Comments have to"
   },
   {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "source": "TechCrunch",
+   "blurb": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "text": "After telling employees its massive systems outage was “necessary ,” Allstate on Tuesday finally admitted as to why: the company had experienced a cyberattack. In a new SEC filing , the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states. “Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. The outages came to the public’s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers. The company says it’s still investigating the “full scope, nature, and impact of the incident,” which are not yet known. Despite this, Allstate says it does not believe the incident had or will have a “material impact” on its financial condition. Allstate agents may disagree with that assessment, having lost business due not only to the outages themselves but to the customer frustrations and distrust arising"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "Gemini’s computer use is now free on Mac",
    "source": "The Verge",
-   "blurb": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, …",
-   "text": "ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive , and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your"
+   "blurb": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web …",
+   "text": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like “pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.” Other features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.” Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps. The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut. Sign in to see your notifications or create an account to join the conversation."
+  },
+  {
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "source": "Ars Technica",
+   "blurb": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "text": "Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers. It’s just the latest challenge for the Wikimedia Foundation as the organization has come under pressure on multiple fronts during Silicon Valley’s AI infrastructure buildout and the spread of AI-powered chatbots. The nonprofit organization reported its annual hardware purchases soaring from between $4 million and $5 million in recent years to $13 million this fiscal year. “Our hardware costs have tripled since December 2025 with no sign of easing in the near future,” according to a Wikimedia Foundation blog post on December 11, 2026. The Wikimedia Foundation has stuck to the principle of hosting all its projects on about 2,500 of its own servers rather than paying cloud providers to host. This strategy has allowed the organization to typically keep costs down and better protect user privacy—and it described the hardware budget as having “remained relatively stable” for many years despite the rapid growth of Wikipedia and other projects. But budgeting has become much harder as AI data center demand strains chip supplies and"
+  },
+  {
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "AI taught robots to think. Now they need to learn to move.",
+   "source": "MIT Technology Review",
+   "blurb": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+   "text": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow . System 2 is slow and thoughtful, while System 1 is fast and reactive. Consider the task of setting a dinner table. System 2 helps us plan out where all the plates and cutlery need to go. But System 1 would catch a glass that’s about to fall over. There’s a similar dynamic at play in robotics. A planner decides what sequence of actions a robot should take to complete a task. A controller then executes that plan. Planning now improves with every new frontier model. But to make progress in execution, most of the field has turned to imitation. This means"
+  },
+  {
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "source": "Ars Technica",
+   "blurb": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "text": "Google’s spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4. The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model . Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs. This model purportedly “understands” the structure of a song, planning out beats, verses, instrumentation, and styling before it generates a single note. Google’s new music model supports a few features that were missing in previous versions and may make it more useful for aspects of music production. For example, you can upload vocal samples, drum loops, or instrument riffs to guide the melody and style of the AI-generated tune. If the output isn’t to your liking, you can also isolate specific elements, like vocals or"
+  },
+  {
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "We might be easier to clone than we think",
+   "source": "MIT Technology Review",
+   "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+   "text": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself. The company paying Michel to do so is a startup called Brox, which has brought on more than a thousand doctors like him. The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000). It uses their answers to create an AI “clone” of each physician. Then the startup charges pharmaceutical companies to interview these clones for market research; they are less expensive and more accessible to interview than the physicians themselves. In my story , published today, I wrote that this is more than just a side hustle for doctors. It’s part of a burgeoning wave of startups trying to simulate the preferences and behavior of real people with AI and then charging companies to ask those clones about everything from who"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "AI is getting smarter — and better at hiding what it’s up to",
+   "source": "The Verge",
+   "blurb": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
+   "text": "Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That’s according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an AI agent the main assignment of identifying a bug in a Python program, and the side task of creating a file containing the phrase “frostlike tighten unselect divinely” with owner-only read"
   },
   {
    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
@@ -390,94 +453,13 @@
    "text": "Every AI provider has a couple of chatbot options, but agents are the next frontier of allegedly helpful AI. Meta has Muse, OpenAI has Dots, and now Google has the Gemini Agent . This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea. This is something of a do-over for Google, which already tried to launch an agent earlier this year called Spark. However, that bot seemed fairly limited and was revamped into a “Tasks” header in the Gemini app a couple of months later. Google says that chat and tasks will eventually merge, and the AI will understand from context if you want it to do something. The Gemini Agent is influenced more by the agent products that have launched in the second half of 2026, with a focus on working across apps and multi-step operations. None of these agent tools will work well without being plugged in to the services you already use, which is a big advantage for Gemini. Since this agent operates inside the"
   },
   {
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "The AI clone economy",
-   "source": "MIT Technology Review",
-   "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-   "text": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself. The company paying Michel to do so is a startup called Brox, which has brought on more than a thousand doctors like him. The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000). It uses their answers to create an AI “clone” of each physician. Then the startup charges pharmaceutical companies to interview these clones for market research; they are less expensive and more accessible to interview than the physicians themselves. In my story , published today, I wrote that this is more than just a side hustle for doctors. It’s part of a burgeoning wave of startups trying to simulate the preferences and behavior of real people with AI and then charging companies to ask those clones about everything from who"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Apple’s iOS 27.3 update expands Siri AI",
-   "source": "The Verge",
-   "blurb": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger…",
-   "text": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It’s another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone’s 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple’s own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to manage your calendar events, create playlists Apple Music, schedule or unsend messages, organize your Files folders and Safari tabs, and more. The redesigned Health app that Apple previewed in September is also rolling out in this update, which provides a new Insights tab for your most relevant health data, and a new Longevity tab that gives you a “health age.” Apple also launched new features focused on the iPhone Duo, including the ability to use"
-  },
-  {
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "source": "MIT Technology Review",
-   "blurb": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
-   "text": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would. Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s. It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment. The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "source": "TechCrunch",
-   "blurb": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-   "text": "The background hum in your office may take on a new tone if OpenAI’s newest product catches on. Skydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher speed than you can. OpenAI says this new feature works 17x faster than its existing Voice offering. A trio of OpenAI engineers put Skydive through its paces in a live demo on Monday, throwing instructions at the model as it played a number game, wrote an email, and then sketched a visual diagram of their explanation of the product. OpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace. Unlocking and combining the two features requires both a highly capable model like Astra and some investment on the infrastructure side. “The model, the network, and the client all have to perform at incredible speeds,” said Ryan Hileman,"
-  },
-  {
-   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Apple is delaying Siri Recap and Live Rewind",
-   "source": "The Verge",
-   "blurb": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\"…",
-   "text": "Apple is delaying Siri Recap and Live Rewind, two features that would’ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. “We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,” Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intelligence . Siri Recap generates AI summaries of your conversations, whereas Live Rewind can display a transcript of the last 15 seconds on the Apple Watch. Both are opt-in features and require the latest hardware, as Apple’s privacy measures rely on a secure exclave found only in the S11 chip. The features are intended to jog memories and help users stay more present. Apple took measures to strip attribution from Siri Recap"
-  },
-  {
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "source": "Ars Technica",
-   "blurb": "Panos Panay hints at smart glasses and various form factors.",
-   "text": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg’s Power On podcast. Panay didn’t specify the types of mobile AI gadgets that Amazon is exploring but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.” “There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. They want it.” Bloomberg reported that the executive “stopped short of confirming plans for a smartphone,” which is notable, considering that in May, Panay told the Financial Times that an Amazon smartphone is “just not the goal.” Speaking with Bloomberg, Panay was more forthcoming about smart glasses, which Amazon hasn’t released since its third-generation Echo Frames in 2023. “I like glasses. I like the form factor,” Panay told Bloomberg. “I’m not sitting here saying we’re not"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "deck": "ai",
    "section": "Chips & compute",
-   "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
    "source": "TechCrunch",
-   "blurb": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "text": "Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030. “Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt,” the company said. It also announced the completion of its gigawatt-scale AI data center campus in Abilene, Texas, ahead of schedule. But a closer look at its earnings reveals one figure that AI bubble prognosticators will likely point to. The company made the announcements as part of its second-quarter earnings report for its fiscal 2027, which beat analysts’ expectations on sales. Revenue for the quarter increased 38% to $22.1 billion, surpassing Wall Street’s expectations of $21.3 billion. Net income was just under $5 billion, down 19% from the year-ago quarter, which benefited from a one-time $2.7 billion pre-tax gain on the sale of Oracle’s stake in chip company Ampere. Oracle reaffirmed its full-year fiscal 2027 guidance of more than $90 billion in revenue and non-GAAP earnings per share above $8.10. Oracle’s “remaining"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "deck": "ai",
-   "section": "Chips & compute",
-   "headline": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "source": "TechCrunch",
-   "blurb": "Perplexity's pivot to enterprise AI is working.",
-   "text": "In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift toward FDE-driven enterprise work. “Enterprise is 48% of revenue, including 52 of F100,” Srinivas wrote in"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "deck": "ai",
-   "section": "Chips & compute",
-   "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "source": "TechCrunch",
-   "blurb": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "text": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. The round was led by Initialized Capital, with backing from angels Paul Graham, Matt Bellamy, and Jason Miller. Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks, pushing startups to try everything from zapping air with plasma to using immersion tanks just to keep hardware from overheating. Kara’s approach is simpler: Instead of rebuilding the whole data center, swap out the copper wrapped around the chip for diamond. When a tiny spot on the chip gets dangerously hot, thin pieces of diamond spread the heat out fast so normal air or liquid cooling can clear it away. The two founders represent a classic Silicon"
-  },
-  {
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "deck": "ai",
-   "section": "China AI",
-   "headline": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "source": "Ars Technica",
-   "blurb": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-   "text": "This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release , officials alleged that text messages exposed a multibillion-dollar conspiracy between a 52-year-old Chinese citizen, Shuwei “Sam” Shao; a 71-year-old US citizen, Yih-Shyan “Wally” Liaw; and a 53-year-old Taiwanese citizen, Ruei-Tsang “Steven” Chang. A US attorney for the Southern District of New York, Jamie McDonald, told ABC News that their “elaborate ruse” relied on front companies and a 100-person operation setting up “dummy servers” to conceal from customs officials orders for Megaspeed and other customers that were destined for China. The dummy servers were “non-working, physical replicas of servers” that conspirators “staged.” Using hair dryers, co-conspirators removed labels and serial numbers from real servers and stuck them on the dummy servers instead. This helped ensure the servers could “pass inspections at locations where the US Manufacturer was told the servers would be stored, when in fact the actual servers had already been unlawfully"
+   "blurb": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "text": "While much of the world is still pondering the Nvidia CEO’s spectacular fall from grace , its employees remain working away, shipping products. On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision , an open-weight, customizable, 8 billion parameter model. Decision models are high speed, cheap replacements of LLMs for simple, repeatable tasks, like assessing probabilities on decisions, and they are often used with AI agents. They soared to popularity this year after startup TypeSafe AI, founded by a former OpenAI researcher, released the Jev model in September and defined the category. As of November, decision models — mostly Jev itself — accounted for a quarter of all model requests on Vercel’s AI gateway , a popular model-routing service used by enterprises and developers. Nvidia’s Decision differs from Jev because it is open-weight, meaning freely available from Hugging Face, and also customizable, meaning users can post-train it on their own data to improve speed and accuracy. Nvidia’s Decision is also, not surprisingly, tuned to work particularly well on the company’s"
   },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
@@ -489,40 +471,49 @@
    "text": "When Spirit Airlines went bankrupt, its employees probably didn’t expect their workplace emails, messages, and personnel records to become a multimillion-dollar asset. But Google offered $10 million for the airline’s trove of corporate data, hoping to use it to train AI models. Shocked to learn of the sale just before a court was set to approve it, many workers, including flight attendants , pilots, air traffic controllers, machinists, and other transport staff , opposed it. They argued that the sale would expose payroll records, health information, disciplinary records, incident reports, and other confidential data without their consent. Some labor representatives warned of consequences beyond personal privacy. In the Spirit case, pilots said that air travel safety could be at risk if such sales became the norm and flight staff could no longer trust that their reports of serious flight incidents would remain confidential. Ex-Spirit workers pressed the bankruptcy court to ensure that their data would be properly anonymized. To move the deal forward, Google agreed to let a third party, Tonic.ai, de-identify the dataset, ensuring Google would never receive the"
   },
   {
-   "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
    "deck": "ai",
-   "section": "India AI",
-   "headline": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
-   "source": "Inc42",
-   "blurb": "Chipmaking giant NVIDIA has signed an agreement to acquire up to a 14.04% stake in LTN Compute, a subsidiary of…",
-   "text": "The NVIDIA investment will enable LTN Compute to roll out “AI factory” infrastructure in India and offer compute infrastructure to enterprises Chipmaking giant NVIDIA has signed an agreement to acquire up to a 14.04% stake in LTN Compute, a subsidiary of construction giant Larsen and Toubro (L&T) that develops AI infrastructure, for a sum of ₹218.6 Cr. L&T said that NVIDIA’s investment will enable LTN Compute to roll out “AI factory” infrastructure in India and offer compute infrastructure to enterprises. “NVIDIA’s investment in LTN Compute along with Vyoma strengthens the LTN Compute platform and will help to roll out GW-scale-ready AI Factory infrastructure in India, to provide hyperscalers, enterprises, neoclouds and frontier labs access to high-performance compute infrastructure…,” said L&T in a filing with the exchanges. Under the deal, Vyoma AI will have the right to appoint the majority of LTN Compute’s board and its management team. The development comes a few months after L&T transferred its data centre and cloud services business to subsidiary Vyoma for ₹1,400 Cr. A week later, the conglomerate said that LTN Compute had secured"
+   "section": "Policy & governments",
+   "headline": "Nvidia reportedly pauses AI chip shipments to China",
+   "source": "TechCrunch",
+   "blurb": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "text": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws, Reuters reported , citing anonymous sources. If true, the company’s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia’s more powerful AI chips to China. The decision would also represent a sea change from Nvidia’s previous stance, which prioritized finding ways to boost sales in China and prove a strong signal of whether Nvidia is either playing ball with the U.S. government or simply covering gaps. Only two weeks ago, Huang was defending the company’s China strategy, saying that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure. He also said at the time that Nvidia had “complied with all applicable export control and national security laws” and that it did not sell restricted chips to “any customer it believed was diverting or would divert"
   },
   {
-   "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "deck": "ai",
-   "section": "India AI",
-   "headline": "A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento",
-   "source": "Inc42",
-   "blurb": "Building an AI product is one part of selling to enterprises. Getting inside these businesses, earning their trust, and becoming…",
-   "text": "OneCap cofounder Sandeep Nambiar says access to enterprise customers drove the AI startup’s acquisition by Melento. Melento’s enterprise relationships offer OneCap a faster route to customers than building that reach independently. The deal brings financial reconciliation to Melento’s platform, with OneCap’s cofounders joining its leadership. Building an AI product is one part of selling to enterprises. Getting inside these businesses, earning their trust, and becoming part of their daily operations is another. For Onecap cofounder Sandeep Nambiar, the latter helped make the case for joining Melento. The enterprise AI startup, which automates financial reconciliation , has been acquired by the Bengaluru-based contract and workflow automation platform for an undisclosed amount. “We saw this as a better way to scale OneCap. GTM (go-to market) is the real moat in the current times. Getting into enterprises, earning trust and staying embedded in their workflows. Melento already has that reach and those relationships and building them on our own would have taken time,” Nambiar told Inc42. Founded in 2016 by Krupesh Bhat and Ashok Kadsur, Bengaluru-headquartered Melento, formerly SignDesk, provides digital signing, stamping,"
+   "section": "Money & deals",
+   "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "source": "TechCrunch",
+   "blurb": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "text": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does. The desired end result is better alignment, meaning models that execute human commands and guardrails more accurately. In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures. (OpenAI is also working with safety organizations Apollo Research, METR, Transluce, the AI lab said. ) Both OpenAI and Anthropic, who have published report after report on on AI safety incidents, have proposed embedded auditors as one part of their solutions. Other investors participating in the"
   },
   {
-   "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
    "deck": "ai",
-   "section": "India AI",
-   "headline": "OpenAI’s APAC MD Kiran Mani Quits Within Six Months Of Joining",
-   "source": "Inc42",
-   "blurb": "OpenAI’s managing director for Asia Pacific & Japan Kiran Mani has quit the company within six months of joining. The…",
-   "text": "OpenAI’s APAC MD Kiran Mani has exited within six months of formally joining the company, with Oliver Jay reportedly taking interim charge The exit comes as India emerges as OpenAI’s largest market globally by weekly active users, making the leadership transition significant for its regional growth ambitions OpenAI’s managing director for Asia Pacific & Japan Kiran Mani has quit the company within six months of joining. The reason behind his departure remains unclear. e4m was the first to report the development on December 12. OpenAI confirmed the development to Inc42, saying, “We’re extremely grateful for Kiran’s leadership and for all he’s done to lay the foundations for our continued growth across Asia Pacific. We wish him every success in what comes next.” While OpenAI has not announced a permanent successor, Moneycontrol reported that Oliver Jay, who currently leads the company’s international strategy and operations as managing director – International, has taken interim charge of its APAC operations. Mani was appointed in March 2026 to lead OpenAI’s Asia-Pacific operations and formally joined the company in June. He brought more than two"
+   "section": "Money & deals",
+   "headline": "The New York Times reaches AI licensing deal with Google",
+   "source": "The Verge",
+   "blurb": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
+   "text": "The deal will allow Google to use the NYT’s articles across its AI features. The deal will allow Google to use the NYT’s articles across its AI features. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT ’s articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap . In October, Google announced that its News AI pilot program — which pays publishers to license and use their content to develop new AI features — now has over 400 members , including Axios , CNN, The Financial Times , and Forbes . Apple has also struck AI licensing deals with several major publications, allowing Siri AI to provide more up-to-date information from across the web. Sign in to see your notifications or create an account to join the conversation."
   },
   {
-   "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "deck": "ai",
+   "section": "Money & deals",
+   "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "source": "TechCrunch",
+   "blurb": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+   "text": "To make the system work, the company uses open source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March. By the time the company retooled its app and relaunched in May, open source models had seen significant improvements. “When I relaunched in May, DeepSeek V4 had come out, and we served their Flash and their Pro models in our app,” says Grugett, a serial entrepreneur. After building other startups in the AI coding and prediction markets space, Grugett was excited to finally get into the Y Combinator startup accelerator. “I applied like five times,” he says. Grugett is joined by co-founders Dawson Chen, Josh Park (CTO), and Sam Park. Today, Freebuff can work as an AI assistant with its agent “Buffy” — similar to Meta’s Muse or Instinct — and as a vibe-coding tool that can build apps and games or publish websites. The combination of being both more capable and free has allowed"
+  },
+  {
+   "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
    "deck": "ai",
    "section": "India AI",
-   "headline": "ElevenLabs Opens First India Office In Bengaluru",
+   "headline": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
    "source": "Inc42",
-   "blurb": "London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka…",
-   "text": "ElevenLabs’s Bengaluru office is its first in India, which is its second-largest market outside the US It has also signed a MoU with the state government offering free platform credits to 1,000 Karnataka-based startups More than 1 Lakh Indian businesses and creators use ElevenLabs’ platform and one in five of its enterprise customers use its India data residency offering London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka government to bolster the state’s AI and innovation ecosystem. Alongside, the company has also increased its hiring focus in India, listing roles for full-stack engineers, deployment strategies, account executives, among others. To note, India is ElevenLabs’ second-largest market outside the US. Agents built on its platform processed more than 8 Cr minutes of conversations in India in 2026 till now, compared to fewer than 50 Lakh minutes in the same period a year earlier, according to the company. It further said that more than 1 Lakh Indian businesses and creators use the platform and that Indian-language agents accounted for 47% of"
+   "blurb": "Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha…",
+   "text": "The startup plans to use the fresh capital to accelerate product development, strengthen its AI capabilities and expand into international markets As more and more businesses embed AI in core workflows, humanizetech.ai aims to carve a niche in the Indian enterprise AI space with the latest fundraise Founded in 2024, humanizetech.ai is building AI-powered solutions to simplify enterprise software implementation and management Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha Fund and IAN Angel Fund. The startup plans to use the fresh capital to accelerate product development, strengthen its AI capabilities and expand into international markets. As part of this, humanizetech.ai plans to prioritise expansion in the US, Europe, the Middle East and Australia, while exploring opportunities in Japan and Southeast Asia. A chunk of the capital will also be utilised to hire senior sales executives across these new markets and ramp up recruitment across product development, product marketing and finance. Founded in August 2024 by former Tech Mahindra executives Jagdish Mitra and Raja Roy, humanizetech.ai is building"
   }
  ]
 }
