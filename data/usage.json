@@ -1,24 +1,5 @@
 [
  {
-  "date": "2026-10-05",
-  "deck": "ai",
-  "model": "claude-sonnet-5",
-  "startedAt": "2026-10-05T02:02:18Z",
-  "finishedAt": "2026-10-05T02:13:13Z",
-  "durationSec": 655,
-  "searches": 30,
-  "stories": 19,
-  "tokens": {
-   "input": 26,
-   "output": 59762,
-   "cacheRead": 1265346,
-   "cacheWrite": 111767,
-   "total": 1436901,
-   "turns": 13
-  },
-  "tokenSource": "transcript"
- },
- {
   "date": "2026-10-06",
   "deck": "ai",
   "model": "claude-sonnet-5",
@@ -1136,6 +1117,25 @@
    "cacheWrite": 79809,
    "total": 299069,
    "turns": 3
+  },
+  "tokenSource": "transcript"
+ },
+ {
+  "date": "2026-12-20",
+  "deck": "summaries",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-12-20T01:46:55Z",
+  "finishedAt": "2026-12-20T01:51:47Z",
+  "durationSec": 292,
+  "searches": 0,
+  "stories": 60,
+  "tokens": {
+   "input": 74,
+   "output": 30696,
+   "cacheRead": 4177679,
+   "cacheWrite": 89320,
+   "total": 4297769,
+   "turns": 37
   },
   "tokenSource": "transcript"
  }
