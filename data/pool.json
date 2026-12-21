@@ -1,24 +1,51 @@
 {
- "date": "2026-12-20",
- "builtAt": "2026-12-20 07:27 IST",
+ "date": "2026-12-21",
+ "builtAt": "2026-12-21 07:20 IST",
  "items": [
   {
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "source": "BBC World",
-   "blurb": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "text": "Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine. In a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula. Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports. Romanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon. According to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze. The Black Sea is reportedly now the deadliest shipping route in the world,"
+   "blurb": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "text": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's headquarters. At least one person was killed after shots were fired as the crowds left the rally. The protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and in the wake of the government's decision to disarm Hezbollah. It also follows a deal between Lebanon and Israel , external brokered by the US earlier this year which the Shia group condemned as capitulation. The Lebanese president's office has rejected the accusation as \"baseless\". More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source. Crowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently. On a stage fitted with a large screen, Hezbollah"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "13 year old Iranian girl invades pitch to hug favourite player",
+   "headline": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
    "source": "Al Jazeera",
-   "blurb": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-   "text": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player, Esteghlal’s Albanian winger Jasir Asani. Women fought for more than four decades for the right to attend football matches in Iran and are now allowed entry in a limited capacity."
+   "blurb": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+   "text": "The United States Senate has confirmed 103 of President Donald Trump’s executive branch nominees, as Republicans race to fill positions before Democrats take control of Congress in January. The group appointed on Sunday includes a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five US attorneys, about two dozen ambassadors, and a new director of the National Counterterrorism Center. The Republican-majority Senate voted 50–47 to appoint the nominees in one large package, allowed under a new rule established in September 2025 after Senate Democrats blocked nearly all of Trump’s nominations. The rule allows the Senate to confirm multiple nominees at once with a simple majority, a move that would have previously been blocked by just one objection. However, the rule does not apply to judicial or high-level Cabinet posts. Incoming Senate Leader Chuck Schumer said in an interview with the Associated Press news agency in November that his Democratic majority is “not going to allow any crappy nominees”. On a potential Supreme Court vacancy in the next two years, Schumer said, “The"
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+   "deck": "news",
+   "section": "World",
+   "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "source": "Guardian",
+   "blurb": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published…",
+   "text": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Ogiek representatives said the research was conducted on what they consider to be their ancestral land, and that the findings draw upon knowledge they have developed over generations of living alongside, and protecting, the forest. “If you can take my knowledge without my consent, that means it is robbery without violence,” said Cosmas Murunga, a community elder. “The community is exposed.” The Ogiek, one of Kenya’s last forest-dwelling communities, have long lived on"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "source": "BBC World",
+   "blurb": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "text": "Further strikes on a key bridge connecting Russia to occupied Crimea have \"completely halted\" rail traffic to the peninsula, Ukraine's General Staff has said. Ukrainian forces carried out a \"multi-stage\" operation overnight on the Crimean Bridge's arch and railway portion, it said in a statement. The Russian-installed head of the region said Ukraine had launched more than 200 drones and missiles in the raid. Services across the bridge have been suspended as officials inspect the structure for damage. Also known as the Kerch bridge, it has been repeatedly attacked by Ukrainian forces - part of a wider strategy to isolate Crimea and make it militarily useless to Russia. Later in the day, the Ministry of Defence in Moscow released images of what it said was a successful Russian attack on one of the main bridges over the Dnipro river, in the southern Ukrainian city of Zaporizhzhia. Ukraine has not commented on that reported strike. More than 20 hits were recorded on the railway section of the Kerch bridge, the Ukrainian General Staff said referring to the latest strikes, with \"several\""
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "source": "Al Jazeera",
+   "blurb": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+   "text": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years, because of Israeli attacks on Lebanon. He defended Hezbollah’s right to weapons, accusing the Lebanese state of failing to protect its territory."
   },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
@@ -30,22 +57,22 @@
    "text": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday. The statement said officials “disregarded his protection concerns” and that the UN experts were “deeply alarmed” by his “imminent forced return to Eritrea , where he faces a real risk of persecution because of his Christian faith and political beliefs”. The experts urged Equatorial Guinea to immediately suspend Ghirmay’s deportation “and facilitate his safe departure to a third country willing to"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
    "source": "BBC World",
-   "blurb": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-   "text": "US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel. The Department of State confirmed to the BBC the US would sell $7.8bn (£6.1bn) in weapons to four countries, including Israel. The other three are United Arab Emirates, El Salvador and Georgia, according to US media. The state department said the arms would replenish stockpiles Israel used in military action against Hamas, Hezbollah and other adversaries. Senator Jeanne Shaheen and congressman Gregory Meeks, both Democrats, condemned the deal. But while lawmakers may object, the president can ship the arms anyway. New Hampshire Senator Shaheen, who leads Democrats on the Senate Foreign Relations Committee, said the state department had ignored her concerns over what she described as a $6bn arms shipment to Israel. \"Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency,\" she said in a statement. Congress is about to break for the holiday season, making it difficult for the arms shipment to be stalled by"
+   "blurb": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "text": "Israeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister Benjamin Netanyahu. Thousands of right-wing protesters took to the streets of Tel Aviv overnight, with some seen stamping on photos of Israel's new prime minister or chanting \"death to Arabs\". Netanyahu has described protests against Eisenkot's coalition government - formed with the support of Arab parties - as a \"fight\" for their home, adding that the government should have a \"solid Jewish majority\". Eisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\". The Times of Israel described Saturday night as the \"largest and most violent\" rally against Eisenkot so far. Citing police figures, it said 34 people were taken to hospital for treatment, including 13 officers. The outlet said police declared the protest had ended and roads were reopened at about 03:00 local time. Police said 43 officers were injured and 45 people arrested. Water cannon and tear gas were used to"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Why are US servicemen leaving the military?",
+   "headline": "Cyberattack targets Libya’s government websites, disrupts services",
    "source": "Al Jazeera",
-   "blurb": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-   "text": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone. Al Jazeera’s Emma Withrow reveals the growing crisis of conscience within the US military."
+   "blurb": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+   "text": "A cyberattack targeting servers operated by the state-owned Libya Telecommunications and Technology Company has partially disrupted access to several government websites, according to Libyan authorities. In a joint statement published on Sunday, Libya’s General Authority for Communications and Informatics, the ‌National Information Security and Safety Authority (NISSA) and the telecommunications company said Saturday’s attack triggered an emergency response plan to contain the impact. The statement said that after the attack was detected, the Libyan authorities “began joint coordination to contain the attack and analyse its source and nature”. The perpetrators of the attack and the full extent of the disruption remain unknown. Technical teams are still working to fully restore affected services, according to NISSA. The attack is the latest in a growing number of cyber-related incidents in countries across the world. Also on Sunday, Australia’s Department of Home Affairs said it was investigating a “cyber incident affecting a limited number of non-core online services”. Australia has seen a heightened frequency of artificial intelligence-led attacks on the country’s major companies, including top supermarkets. Europe has also been hit by cyberattacks"
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -57,229 +84,193 @@
    "text": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. The police force is intended to help the new administration establish ⁠control over Gaza, but questions about who will serve in it, how it will operate and what role Hamas might retain ​have complicated efforts to put the plan into effect. Hamas ‌officials have repeatedly said they are ‌ready to hand over Gaza’s administration to the NCAG, but during negotiations over the peace agreement they demanded the new ‌administration retain Hamas-appointed public employees, including dozens of police officers. The signing with Egypt took place"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "headline": "Serbia seeks international help to investigate factory explosion",
    "source": "BBC World",
-   "blurb": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-   "text": "Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week. Ukraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country before the blast. The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian \"trap\", the SBU said. \"Since the perpetrator is hiding abroad, measures are under way to bring him to justice,\" the SBU said on Telegram. It has not released the man's name. Russia has not yet responded. After the car bomb on 11 December , the Ukrainian president said the suspect was a \"retired\" military officer with \"no connection to the war, but numerous ties to Russia\". By the time of the attack, the man had already left Ukraine - first to Poland and then to Belarus, Volodymyr Zelensky said on Telegram at the time. Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were the three"
+   "blurb": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "text": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago. Interim President Aleksandar Čupić, after a meeting of the country's top security body on Saturday, said Serbian prosecutors had entered the destroyed site for the first time on Thursday and were not ruling out any possible cause. A US media report has suggested US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion. A Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast. The 12 December blast at the Prva Iskra factory devastated much of the small town of Barič, about 30km (20 miles) southwest of Belgrade, leaving 6,000 people displaced. Čupić said that ensuring \"citizens' trust in establishing the truth\" was a priority, on Saturday after a session of the National Security Council. \"A conclusion was reached that this investigation should be internationalised and that, at the request of the prosecutor's office, international expert assistance should be"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Iraqi militias protest government disarmament order",
-   "source": "Al Jazeera",
-   "blurb": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-   "text": "Supporters of Iraq’s Iran-backed armed group Kataib Hezbollah rallied in Basra after the government issued a disarmament order. Amid US pressure, Iraq’s government is seeking to bring all weapons under state control."
-  },
-  {
-   "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-   "deck": "news",
-   "section": "World",
-   "headline": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-   "source": "Guardian",
-   "blurb": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws .",
-   "text": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. “You cannot legislate what people do in their bedrooms,” Kainerugaba wrote , adding that Jesus Christ had told him to remove the legislation, although he would first consult religious leaders. It was signed into law by Museveni in 2023, with Uganda’s constitutional court rejecting a petition to overturn it in 2024 and upholding its most radical and abusive provisions. An appeal against the ruling was scheduled for a supreme court hearing in March 2026, but was postponed. The law remains in force. But any suggestion of a change in attitude from the autocrat’s son was quickly undermined. “I hate homosexuals,” he wrote . “In"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "source": "BBC World",
-   "blurb": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-   "text": "Chile's environmental watchdog has ordered one of the country's main copper mines to suspend operations for 10 days after copper-rich acidic solutions were spilled into a tributary of the Mapocho River. The Los Bronces mine - majority-owned by British mining giant Anglo American - said it would comply, and blamed the incident on the sudden thawing of snow, which overloaded reservoirs used to store the solutions. The spill from the mine - located around 65 kilometres (40 miles) east of Chile's capital Santiago - has affected the quality of water supplied to some homes in the region, authorities say. Last month, a power failure resulted in the malfunction of pumps and similarly saw solutions contaminate the tributary. Chile is one the world's top producers of copper, with the Los Bronces mine accounting for more than 2% of globally-known copper resources, according to Anglo American's website. The company said that while it would comply with the Environmental Superintendency's (SMA) order on Saturday, suspending operations would not directly help resolve the incident, which they called a top priority. Anglo American alerted authorities"
-  },
-  {
-   "url": "https://www.thehindu.com/news/national/modi-government-should-have-ministry-of-targeting-opposition-sibal-after-fir-against-sonia/article71837334.ece",
+   "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
+   "headline": "India at historic juncture with women’s reservation and trade deals: PM Modi",
    "source": "The Hindu",
-   "blurb": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis",
-   "text": "Rajya Sabha member Kapil Sibal on Saturday (December 20, 2026) lashed out at the Narendra Modi government over an FIR against Congress leader Sonia Gandhi, describing it as \"vendetta politics, false implication and malicious prosecution\". Taking a swipe at the central government, Mr. Sibal said they should have a \"ministry of targeting opposition. Mr. Sibal, a senior advocate, said the development was \"shocking\" and wondered how a court could pass these kinds of orders. He also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis. Speaking with PTI from abroad, Mr. Sibal said, \"First of all, did the court inquire as to who included her name in the electoral roll? Did she ever file a Form 6? Has the court inquired about that? And what does the status report say? Does it say that she filed a Form 6? If somebody wants to be included in the electoral roll, he or she has to file a Form 6.\" “Without investigating that, how could you say that somebody"
+   "blurb": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
+   "text": "Prime Minister Narendra Modi being felicitated with a garland during the BJP National Executive Meeting in New Delhi on December 20, 2026. Union Finance Minister Nirmala Sitharaman, BJP leader and former Badminton Player Saina Nehwal, Rajasthan Deputy CM Diya Kumari, Bihar Sports Minister Shreyasi Singh and others also present. | Photo Credit: ANI Prime Minister Narendra Modi on Sunday (December 20, 2026) exhorted the Bharatiya Janata Party (BJP) to move forward with new ideas and a renewed resolve to adapt to changes that will take place in the country following the implementation of women’s reservation law and the trade deals concluded by his government that will open new markets for Indian goods. In his valedictory address at the party’s two-day national executive meet in New Delhi , Mr. Modi drew a direct inference between the generational shift in the BJP’s leadership — the first national president, Nitin Nabin , born after the formation of the party — and the fundamental changes to the Indian economy and political firmament poised to take place. Pointing out that 75 years had passed since"
   },
   {
-   "url": "https://indianexpress.com/article/india/uddhav-thackeray-ncp-sp-alliance-break-mva-shashikant-shinde-delimitation-bill-11013188/",
+   "url": "https://www.ndtv.com/india-news/punjab-police-bust-terror-modules-arrest-25-operatives-in-50-day-crackdown-12491641#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Uddhav on NCP (SP) ties: ‘We cannot continue with one foot in two boats’",
-   "source": "Indian Express",
-   "blurb": "",
-   "text": "The future of the Maha Vikas Aghadi (MVA) has come under further strain, with Shiv Sena (UBT) chief Uddhav Thackeray on Saturday indicating his party may not continue its alliance with the Sharad Pawar-led Nationalist Congress Party (SP). Responding to his remarks, NCP (SP) state president Shashikant Shinde said his party would consult its senior leaders before deciding its future course, adding, “Let them take whatever decision they want to. We will take our decision.” The latest developments come after the NCP (SP) supported the Centre’s delimitation Bill against the position taken by its Opposition allies. The Maharashtra Congress has already expressed its opposition to continuing the alliance, and Uddhav’s remarks on Saturday have added to the uncertainty over the three-party Opposition arrangement. Uddhav’s remarks also comes just two days after the state Congress’s Political Affairs Committee unanimously opposed continuing its alliance with the NCP (SP). Congress leaders said the party had been hurt by the NCP (SP)’s decision to support the legislation despite the Opposition’s position. Uddhav made the remarks after a meeting of his party’s office-bearers and district"
-  },
-  {
-   "url": "https://www.ndtv.com/india-news/tamil-nadu-shocker-4-including-minor-sexually-assault-woman-in-tirunelveli-12488571#publisher=newsstand",
-   "deck": "news",
-   "section": "India",
-   "headline": "Tamil Nadu Shocker: 4, Including Minor, Sexually Assault Woman In Tirunelveli",
+   "headline": "Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown",
    "source": "NDTV",
-   "blurb": "Four men from the same locality allegedly broke into the house, assaulted the visitor and then sexually assaulted the woman.",
+   "blurb": "An emerging and particularly worrying trend, according to the police chief, was the use of juveniles by foreign-based handlers to carry out subversive activities.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/rescuers-make-last-push-in-bengal-coal-mine-as-water-accumulation-slows-efforts-101797727526818.html",
+   "url": "https://www.hindustantimes.com/india-news/india-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits-101797816692619.html",
    "deck": "news",
    "section": "India",
-   "headline": "Rescuers make last push in Bengal coal mine as water accumulation slows efforts",
+   "headline": "India coal mine disaster prompts review of private mining contract, safety audits",
    "source": "Hindustan Times",
-   "blurb": "Rescue teams have been forced to retreat at least five times due to difficult conditions, including a ventilation failure that halted underground operations.",
-   "text": "Six days after the explosion at the Chinakuri 3 coal mine in West Bengal, water has filled its tunnels, in places up to the roof, slowing efforts to reach the eight bodies rescuers have located and the 19 workers still unaccounted for, while the families of all 61 who died or are missing have yet to receive a single body. The blast on December 13 killed at least 42 of the 64 workers who went in for the second shift, and those leading the rescue say there is little chance that any of the 19 survived. “The chances of survival of the trapped miners are remote. If they had been working near the surface, there could have been a chance,” said RM Bhattacharjee, professor of mining engineering at Indian Institute of Technology (Indian School of Mines), Dhanbad. Bhattacharjee is a member of the expert committee assisting the rescue operations. “But, miners trapped so deep inside after methane explosion and with high concentration of carbon monoxide have very little chance of survival,” he added. Satish Jha, chairman of Eastern Coalfields Limited"
+   "blurb": "INDIA-MINE-BLAST-ECL:India coal mine disaster prompts review of private mining contract, safety audits",
+   "text": "NEW DELHI, - India's Eastern Coalfields Ltd is seeking to suspend the contract of the private company operating a coal mine where an explosion killed 50 workers, and will review its arrangements with private operators, its chairperson said on Saturday. The Chinakuri mine in the eastern state of West Bengal, where the blast occurred last Sunday, is operated by Innovative Mining Projects Pvt Ltd under a revenue-sharing arrangement with ECL, a subsidiary of Coal India, the world's largest coal miner. Nearly 100 coal mine workers have died in accidents in India this year, almost triple the number in 2022, prompting trade unions and experts to call for an end to private operators running state-owned mines, Reuters reported on Friday. ECL notified Innovative Mining of its intention to suspend its contract after the operator failed to contact ECL following the incident, despite being best placed to assist with rescue and recovery efforts and support affected families, Chair Satish Jha told Reuters. \"They would have been the best people,\" Jha said, adding that Innovative Mining had not turned up to help. Jha"
   },
   {
-   "url": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Degree, with a side of dowry",
+   "headline": "Trial and error",
    "source": "The Hindu",
-   "blurb": "India’s educated elite haven’t abandoned dowry; they’ve priced their sons higher. Demands range from gold to a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments",
-   "text": "The Supreme Court has called dowry a “cross-cultural evil”, noting that it persists by disguising itself as “gifts” and “social expectations” despite the Dowry Prohibition Act, 1961. | Photo Credit: iStock Images In November this year, Payal Zambare (30), a Pune resident holding a master’s degree in computer science and working as an IT professional, was found dead at home. Her relatives filed a complaint with the police that her husband, Akshay Zambre Patil, and her in-laws, had harassed her, financially, mentally, and physically. Akshay an MBA and managed his family’s businesses. Payal and Akshay got married in 2019. Professor Janardan Pawar, Payal’s cousin, who serves as the Dean of the School of Information Technology at Indira University in Pune, says her in-laws demanded 10 tolas of gold every single Deepavali following the wedding, turning the festive season into a time of fear. “My cousin-sister paid with her life,” he says. The police registered a case of harassment and abetment of suicide against four members of her in-laws’ family and placed her husband under arrest. Indian law recognises that a"
+   "blurb": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated.",
+   "text": "Filmmaker Vishal Singh, 36, documented the lives and displacement of migrant workers during the COVID-19 lockdown and made a film on the philosophy of Karl Marx. | Photo Credit: Special arrangement On November 21, human rights activist Deepak Kumar saw 36-year-old documentary filmmaker Vishal Singh for the last time. He remembers their five-minute meeting at District Jail Lucknow, Mohanlalganj, Uttar Pradesh, like yesterday. “Vishal was unable to speak. He was on a wheelchair. His vulnerable and weak face is vivid in my memory. When I heard about his death, I cried for hours,” recalls the 28-year-old. Vishal was arrested by the National Investigation Agency (NIA), which functions as India’s counter-terrorism law enforcement organisation, on June 22, 2025, in a case concerning an alleged conspiracy to revive the banned Communist Party of India (Maoist) in northern India. He spent more than 17 months as an undertrial prisoner at the Lucknow jail. During his incarceration, he allegedly developed serious health complications, including kidney failure. Following Singh’s arrest under several provisions, including those of the Unlawful Activities (Prevention) Act, 1967, also known as"
   },
   {
-   "url": "https://indianexpress.com/article/india/kerala-gold-heist-jammu-kashmir-police-police-robbery-11013122/",
+   "url": "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Gold heist and a mobile tower ping: How robbery led Kerala police to a remote Jammu village",
-   "source": "Indian Express",
-   "blurb": "",
-   "text": "The Kerala Police ’s hunt for the suspects in last month’s gold heist at Peringottukurissi in Palakkad district saw a major breakthrough early this week. In an exemplary display of inter-state coordination, the Jammu and Kashmir Police apprehended two of the accused in the hilly Doda district and handed them over to their Kerala counterparts. Officials at the Doda police station on Monday handed over the custody of the two accused — identified as Mohammad Ramzan of Goha in Doda’s Marmat area and Siraj Khan of Bengaluru – to a four-member police team from Kerala. The Kerala team produced the duo before a magistrate in Doda the same day, obtained their transit remand, and left for Kerala. Officials at the Doda Police Station told The Indian Express that the Kerala Police had sent them Ramzan’s photograph and mobile number last week, seeking assistance in tracing him in connection with the gold heist. However, when police traced the mobile number, they found a mismatch: the SIM card was registered to Goha village in Doda district’s remote Marmat area, but its last"
-  },
-  {
-   "url": "https://www.ndtv.com/education/karnataka-sslc-2027-preparatory-exam-1-2-and-3-dates-announced-12488974#publisher=newsstand",
-   "deck": "news",
-   "section": "India",
-   "headline": "Karnataka Secondary School Leaving Certificate 2027: Preparatory Exam 1, 2 And 3 Dates Announced",
+   "headline": "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
    "source": "NDTV",
-   "blurb": "The Karnataka SSLC Preparatory exam 1, 2 and 3 dates has been announced on the official website, kseab.karnataka.gov.in.The exam 1 is scheduled to be held from January 4 to 9, 2027.",
+   "blurb": "The fresh enthusiasm marks a shift from the past few months, during which the BJP had faced pressure following movements led by 'Gen Z'.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/firm-tasked-with-coal-extraction-at-asansol-mine-west-bengal-got-contract-just-53-days-after-formation-101797727510047.html",
+   "url": "https://www.hindustantimes.com/india-news/womens-aid-free-power-jobs-in-congresss-vows-for-punjab-101797815179330.html",
    "deck": "news",
    "section": "India",
-   "headline": "Firm tasked with coal extraction at Asansol mine got contract just 53 days after formation",
+   "headline": "Women's aid, free power, jobs in Congress's vows for Punjab",
    "source": "Hindustan Times",
-   "blurb": "The blast at the Chinakuri 3 mine near Asansol has killed 42 people so far, while 19 are still feared trapped.",
-   "text": "No one from the management was at the Ranchi office of BKB Transport Private Limited on Thursday, four days after an explosion at the West Bengal coal mine it had won the contract to run. The blast at the Chinakuri 3 mine near Asansol has killed 42 people so far, while 19 are still feared trapped. Around a dozen employees at the office, on the first floor of Vatika Apartment, a commercial-cum-residential building on Line Tank Road near Albert Ekka Chowk, refused to speak to HT or say where the company’s owners were. “No one from management is available. We don’t know where they are. Only junior staff members are available,” an employee said. The company’s two phone numbers, a mobile and a landline, were not working. BKB Transport’s website says the company started in coal transportation and has diversified into mining, ash evacuation and civil construction, including bridges for East Central Railway and industrial construction for the Damodar Valley Corporation. It describes the company as one of India’s leading players in construction and mining, with over 30 years of"
+   "blurb": "Alongside 5 election guarantees focused on welfare, Congress president Mallikarjun Kharge accused Punjab’s AAP government of failing to maintain law and order",
+   "text": "The Congress on Sunday announced five poll guarantees in Punjab ahead of the assembly elections, including financial assistance of up to ₹ 3,100 for women from the Scheduled Castes (SC) and 400 units of free power. The party’s poll guarantees, a direct move to counter the ruling AAP on welfare initiatives, covered sections, including women, youth, the elderly, common consumers and small shopkeepers and establishments. Announcing the guarantees at the party’s state headquarters in Chandigarh , Congress president Mallikarjun Kharge said if the party comes to power, it will provide ₹ 2,100 in monthly financial assistance to women under the “Mawan Bhainan Da Haq” scheme; the amount will be ₹ 3,100 for the women from the SC community. The amount would also be revised periodically in line with inflation, Kharge added. “The Congress manifesto is not merely a document of electoral promises but a commitment to ensuring economic security, social justice and a dignified life for every section of Punjab”, he said. Under the “Har Ghar Chanan (Roshan)” scheme, every family will get 400 units of free power monthly, with"
   },
   {
-   "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+   "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
    "deck": "news",
    "section": "India",
-   "headline": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+   "headline": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
    "source": "The Hindu",
-   "blurb": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
-   "text": "The Border Security Force (BSF) on Saturday (December 19, 2026) rejected Pakistan's claim that it had recently killed an innocent citizen along the international border in Punjab , asserting that the intruder was armed with a weapon, ammunition and a large quantity of drugs. The BSF issued a four-point rebuttal on X, describing a statement issued by Pakistan's Ministry of Foreign Affairs earlier in the day as \"completely false, baseless, incorrect and devoid of truth\". New Delhi 19 December 2026 The allegations by Pakistan's Ministry of Foreign Affairs portraying the incident of 17 December 2026 are factually incorrect and devoid of truth. 1. The India-Pakistan International Border, particularly in Jammu area and Punjab has witnessed repeated infiltration/intrusion attempts. 2. BSF follows the law of the land and laid down protocols in all such incidents. In many cases the individuals have been handed back to Pakistan through established channels. 3. In the present incident, the intruder had crossed the International Boundary and was well inside Indian territory. At around 4 AM under cover of darkness and dense fog, the armed intruder"
+   "blurb": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second edition of the TNQ Distinguished Lectures in Mathematics at IIT-Madras on December 22",
+   "text": "Akshay Venkatesh is in Chennai for the second TNQ Distinguished Lectures in Mathematics. He is currently with the Institute for Advanced Study in Princeton, U.S. | Photo Credit: Thamodharan B. “I think the 20th century vision of mathematics is, in a sense, at an end.” These are the words of Akshay Venkatesh, who won the Fields Medal — widely considered mathematics’ most prestigious prize — in 2018 for his work in number theory. Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle."
   },
   {
-   "url": "https://indianexpress.com/article/india/after-lok-sabha-elections-year-congress-income-down-by-40-expenditure-by-51-11013182/",
+   "url": "https://www.ndtv.com/india-news/honest-engine-vs-tiger-zinda-hai-how-punjab-poll-battle-is-heating-up-12491614#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "After Lok Sabha elections year, Congress income down by 40%, expenditure by 51%",
-   "source": "Indian Express",
-   "blurb": "",
-   "text": "The Congress’s income in the financial year 2025–26 fell to Rs 547.28 crore, a 40 per cent decline from the Lok Sabha election year of 2024–25, when it was Rs 918.28 crore. According to details in the party’s annual accounts submitted to the Election Commission of India, its overall expenditure in 2025–26 also more than halved to Rs 539.82 crore from Rs 1,111.95 crore in the LS poll year. The party’s audited annual report shows that it spent Rs 43.08 crore on pre-poll surveys in 2025–26, up from Rs 37.91 crore in 2024–25, taking its expenditure under the head to nearly Rs 81 crore over the last two financial years. The Congress spent Rs 40.47 crore on Rahul Gandhi’s Voter Adhikar Yatra in August-September 2025, undertaken after the announcement of Special Intensive Revision (SIR) of electoral rolls in Bihar. The march saw Gandhi and RJD leader Tejashwi Yadav campaign against alleged “vote chori” (vote theft) ahead of the Bihar assembly polls. The expenditure on the yatra, listed as ‘Voter Nyay Yatra 2025’ in the audited accounts, constitutes 7.5 per cent"
+   "headline": "'Honest Engine' vs 'Tiger Zinda Hai': How Punjab Poll Battle Is Heating Up",
+   "source": "NDTV",
+   "blurb": "Chief Minister Bhagwant Mann projected himself as the face of honesty and clean governance, describing the AAP government's leadership as an \"honest engine\".",
+   "text": ""
   },
   {
-   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
+   "url": "https://www.hindustantimes.com/india-news/india-summons-pakistan-diplomat-amid-tussle-over-border-firing-101797814761127.html",
+   "deck": "news",
+   "section": "India",
+   "headline": "India summons Pakistan diplomat amid tussle over border firing",
+   "source": "Hindustan Times",
+   "blurb": "The two countries summoned each other’s diplomats as India alleged repeated infiltration and urged Pakistan to investigate.",
+   "text": "India summoned a senior diplomat of the Pakistan High Commission in New Delhi on Sunday and lodged a strong protest over what it said was an armed intrusion in Punjab’s Ferozepur district, where a Pakistani man crossed the International Border on December 17 and opened fire on a Border Security Force (BSF) patrol before troops killed him. The ministry of external affairs (MEA) protested against the Pakistan Rangers’ refusal to take custody of the man’s body. New Delhi’s protest followed one from Pakistan, which summed India’s deputy high commissioner. In Islamabad, Pakistan’s Foreign Ministry claimed the man was a farmer and was killed in “unprovoked firing” by India’s Border Security Force , AP reported. In a statement, the MEA said “a strong demarche” was conveyed to the diplomat and that the India-Pakistan International Border “is continuing to witness repeated infiltration and intrusion attempts from the Pakistan side”. According to the ministry, the intruder came 180 metres into Indian territory at around 4am on December 17, amid darkness and dense fog, and fired on a BSF patrol, compelling the troops to"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/sadhana-nitro-chem-bags-usd-6-million-contract-from-us-company/articleshow/136895105.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Bank of Maharashtra hit by Rs 92 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
+   "headline": "Sadhana Nitro Chem bags USD 6 million contract from US company",
    "source": "Economic Times",
-   "blurb": "Pune Police formed a 200-member team to investigate an alleged Rs 92-crore bank fraud case. The breach allegedly occurred December 14–17, targeting accounts linked to BCCI and Maharashtra’s roads scheme. Fraudsters allegedly transferred Rs 3.5 crore from BCCI and nearly Rs 88 crore from the scheme account.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set Baramulla's Safia Sajad makes history: Becomes district's 1st woman NCC cadet selected for Republic Day Camp 2027 To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
+   "blurb": "Sadhana Nitro Chem has secured a 24-month, USD 6 million contract with a US customer for exports of a speciality chemical produced at its Roha plant in India. International sales account for about 80 per cent of revenue, and the deal provides two-year revenue visibility.",
+   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set India takes a step towards making its own aircraft engines; DRDO turns to 11 machines to test metals under extreme conditions To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
   },
   {
-   "url": "https://www.business-standard.com/companies/news/delhivery-adds-2-35-lakh-sq-ft-nagpur-facility-to-expand-logistics-network-126121900870_1.html",
+   "url": "https://www.business-standard.com/companies/news/companies-start-ups-jungle-ventures-atomberg-ipo-india-ai-deeptech-investment-strategy-126122000289_1.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Delhivery adds 2.35 lakh sq ft Nagpur facility to expand logistics network",
+   "headline": "Jungle Ventures sees Atomberg's $1 billion IPO as blueprint for AI startups",
    "source": "Business Standard",
-   "blurb": "Logistics firm Delhivery on Saturday announced the expansion of its Nagpur gateway in Maharashtra with the inauguration of a new facility, which will enhance its sorting capacity by 33 per cent and add 27 per cent more pincode coverage across central India.",
-   "text": "Logistics firm Delhivery on Saturday announced the expansion of its Nagpur gateway in Maharashtra with the inauguration of a new facility, which will enhance its sorting capacity by 33 per cent and add 27 per cent more pincode coverage across central India. The latest facility at Umargaon, which replaces Delhivery's earlier gateway at Khapari and is the largest in Nagpur, is built to handle rising logistics demand across central India, the company said. Nagpur is one of Delhivery's top 10 gateways by volume, according to the company. The relocation was completed within nine months of the first site visit, which sets a new execution benchmark for the company, it said. The facility is creating local employment, and women make up over a third of its frontline workforce, Delhivery said and added it expects to grow the workforce by around 30 per cent to around 1,000 in the coming months as volumes rise. \"The relocation of our Nagpur gateway marks an important step in strengthening our network infrastructure and preparing for the region's next phase of growth. Strategically located at the"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia",
-   "source": "Mint",
-   "blurb": "Ashok Leyland has incorporated a wholly owned Indonesian subsidiary to trade and service commercial vehicles, including electric vehicles.&nbsp;",
-   "text": "Ashok Leyland Ltd has incorporated a wholly owned subsidiary in Indonesia to expand its commercial vehicle business in the Southeast Asian market. Named PT Ashok Leyland Indonesia, the new entity has been set up with a cash capital of nearly IDR 7.5 billion ( ₹ 3.76 crore), according to a stock exchange filing. The subsidiary will handle the trading, import, distribution and sale of commercial vehicles, including trucks, buses and electric vehicles. It will also provide after-sales services, maintenance, repairs, technical support and warranty services. Ashok Leyland will hold a 99.999% stake, while its UAE subsidiary will own the remaining 0.001%. Ashok Leyland now sees India's commercial vehicle industry volume growing in double digits during the financial year 2027, with growth likely to reach mid-teens for medium and heavy commercial vehicles (M&HCVs), according to its MD and CEO, Shenu Agarwal. The automaker earlier said it was taking a conservative view of demand beyond October because of a high base in the previous year and saw the potential for high single-digit growth for the M&HCV segment, with a slightly better outlook"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
-   "source": "Economic Times",
-   "blurb": "SBI Research expects RBI to pause action until Union Budget 2027–28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's increase to 50 basis points, while policy committee hawkishness barely changed.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set FD interest rates rise: Have Rs 10 lakh to invest? How much interest can you earn at 8% rate in 5-year FD? PM Modi wore calf leather shoes, claims Rahul Gandhi: What are these viral Zegna shoes, how much do they cost and why are they worn? To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue Landlady receives Rs 2.4 lakh rent and Rs 2.28 lakh tuition fees in cash, Income Tax Dept sends her notice for unexplained cash; she wins the case in ITAT Ranchi for this reason"
-  },
-  {
-   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Stocks to buy under ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price",
-   "source": "Mint",
-   "blurb": "Stock market prediction: Sumeet Bagadia of Choice Broking, believes that Dalal Street bias is moderately positive.",
-   "text": "Stocks to buy under ₹ 100 | Sumeet Bagadia's stock recommendations today: The key benchmark indices of the Indian stock market recovered from early losses on Friday, supported by renewed buying in IT, pharmaceutical and PSU banking stocks. The Nifty 50 gained 68 points to close at 25,728, while the Sensex advanced 68 points. However, rising crude prices and concerns over global monetary tightening capped the market’s upside, offsetting some of the optimism from an overnight rally in US technology stocks. The Bank of Japan raised its benchmark interest rate by 25 basis points to 1.50%, its highest level since 1995. While the move was widely anticipated, its potential implications for global liquidity, capital flows and foreign investor appetite for emerging markets warrant close attention. PSU Banks, Pharma and IT led sectoral gains, while Realty remained the biggest laggard. Banking stocks continued to attract buying interest around crucial support levels, while pharmaceuticals sustained their relative outperformance. IT stocks also rebounded following Accenture's quarterly results. Although the company retained its FY27 revenue growth guidance of 3%–6%, its weaker-than-expected near-term revenue outlook"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "source": "BBC Business",
-   "blurb": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-   "text": "Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, according to provisional findings by the competition regulator. The Competition and Markets Authority (CMA) said an investigation found bids were rigged \"on a massive scale\", affecting more than 1,100 tenders, including work on care homes, universities, shopping centres and housing. Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said. The firms went to \"significant lengths\" to conceal activities, it added, using encrypted messaging services and burner phones. \"We believe the businesses manipulated tenders to make it look like customers were getting a fair deal and went to great lengths to cover their tracks,\" said Juliette Enser, executive director for competition enforcement at the CMA. \"We're very concerned that hundreds of schools and many other public bodies may have overpaid for essential building work.\" The CMA said as the findings were provisional it should not be assumed at this stage that the 13 firms it was naming had broken"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/industry/cons-products/paints/shalimar-paints-acquires-control-of-infra-market-through-a-rs-4054-cr-share-swap/articleshow/136879416.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Shalimar Paints acquires control of Infra.Market through a Rs 4,054-cr share swap",
-   "source": "Economic Times",
-   "blurb": "Shalimar Paints has acquired Infra Market through a share-swap deal, bringing it into the group as a subsidiary and issuing shares to 346 shareholders under the Rs 4,054-crore agreement. Its board has approved renaming the company Infra Market Limited, subject to shareholder and regulatory clearances.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set Adani-IndiGo airline talks: InterGlobe Aviation breaks silence on Gangwal exploring new aviation firm BJP to gather Gen Z wish list for budget across 100 locations To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
-  },
-  {
-   "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
-   "source": "Business Standard",
-   "blurb": "Spread across 769 acres, the Greater Noida logistics hub will have an annual container handling capacity of 1.44 million TEUs, along with warehousing and cold storage facilities",
+   "blurb": "After the fan maker's $1 billion stock market debut, the venture firm is applying the same investment approach to AI and other deeptech startups, prioritising original technology and research",
    "text": "Don't miss the most important news and views of the day. Get them on our Telegram channel"
   },
   {
-   "url": "https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html",
+   "url": "https://www.livemint.com/companies/news/spacex-aborts-starship-s-first-ever-tower-catch-attempt-launch-elon-musk-blames-several-issues-11797815120380.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027 | Details",
+   "headline": "SpaceX aborts Starship’s first-ever ‘tower-catch’ attempt launch, Elon Musk blames ‘several issues’",
    "source": "Mint",
-   "blurb": "PRISM founder Ritesh Agarwal has announced the company's first Shareholders' Day on May 21, 2027, in New Delhi. The event will bring together investors for an in-person interaction, reviving a tradition once associated with Reliance founder Dhirubhai Ambani.",
-   "text": "OYO's parent company, PRISM, is preparing to revive the tradition of large-scale shareholder gatherings, with founder and Group CEO it announcing the company's first Shareholders' Day on May 21, 2027, at Talkatora Indoor Stadium in New Delhi. According to a Fortune India report, Agarwal announced the plans during the company's listing ceremony at the Bombay Stock Exchange (BSE) on Friday. Agarwal said that all of PRISM's nearly four lakh shareholders would be invited to register for the May event. Seats at the stadium will be allocated through a ballot, while the proceedings will be livestreamed to allow investors across the country to participate virtually. The initiative aims to revive a form of shareholder engagement that was once a prominent feature of India's corporate landscape. In the past, several business houses organised large gatherings, particularly those pioneered by Reliance Industries founder Dhirubhai Ambani, bringing thousands of retail investors together. Over the years, however, these meetings have largely given way to virtual annual general meetings, webcasts and conference calls. Agarwal told Fortune India , “I grew up reading about Dhirubhai Ambani filling"
+   "blurb": "SpaceX postponed Starship’s 16th flight test after a significant leak in ground equipment halted fueling. The company cited other launchpad issues, nearby ships and cloudy weather, and said it would try again Monday after repairs, weather permitting.",
+   "text": "Elon Musk-owned SpaceX on Sunday (local time) called off the planned Starship launch over a technical issue at its launchpad and amid cloudy weather. The launch from the SpaceX spaceport in Starbase , Texas was supposed to be the 16th flight test of the world’s biggest and most powerful rocket. “Several issues today, including questionable weather, some ships too close to flight path and launch pad glitches, make it prudent to push the date,” SpaceX CEO Elon Musk said in a post on X. According to the Associated Press , the rocket was almost halfway fueled when a significant leak in ground equipment halted the countdown. \"During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation,\" the company said in a post on X. “Standing down from today’s launch attempt due to a ground side issue,” it added. SpaceX said it will try to launch again on Monday after repairs, when weather is expected to be better. The delay is a setback for SpaceX,"
   },
   {
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms",
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/india-to-host-global-fiu-meet-in-february/articleshow/136904449.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley",
+   "headline": "India to host global FIU meet in February",
    "source": "Economic Times",
-   "blurb": "Morgan Stanley expects pay revisions to increase central wages and pensions, mainly through arrears. Panel recommendations for 4.85 million employees and 6.87 million pensioners are due in 2027. The report estimates a 10 to 20 per cent rise in the combined bill.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set FD interest rates rise: Have Rs 10 lakh to invest? How much interest can you earn at 8% rate in 5-year FD? PM Modi wore calf leather shoes, claims Rahul Gandhi: What are these viral Zegna shoes, how much do they cost and why are they worn? To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue Landlady receives Rs 2.4 lakh rent and Rs 2.28 lakh tuition fees in cash, Income Tax Dept sends her notice for unexplained cash; she wins the case in ITAT Ranchi for this reason"
+   "blurb": "India will host a global meeting of over 180 financial intelligence units in New Delhi in February 2027. The Egmont Group meetings will take place at Yashobhoomi, Dwarka, from February 8 to 11. Participants will discuss emerging issues and methods to combat money laundering and terrorist financing worldwide.",
+   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set India takes a step towards making its own aircraft engines; DRDO turns to 11 machines to test metals under extreme conditions ‘Everything in Goa is for sale’: Rahul Gandhi says BJP's greed turning state into drug and crime-infested playground at ‘Chhatron Ki Goonj’ To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
   },
   {
-   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "url": "https://www.livemint.com/market/soybeans-rise-for-4th-session-on-brazilian-weather-demand-11797816445941.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Soybeans rise for 4th session on Brazilian weather, demand",
+   "source": "Mint",
+   "blurb": "GLOBAL-GRAINS/:GRAINS-Soybeans rise for 4th session on Brazilian weather, demand",
+   "text": "SINGAPORE, Dec 21 (Reuters) - Chicago soybeans gained more ground on Monday, climbing to a one-and-a-half-week high as forecasts of adverse weather in top exporter Brazil and strong demand for US cargoes underpinned prices. Wheat gained more than 1%, while corn rose to a one-week high. The most-active soybean contract on the Chicago Board of Trade (CBOT) added 0.8% to $12.79–1/2 a bushel by 0109 GMT, extending gains to a fourth straight session. Prices hit their highest since December 10 earlier in the session. Wheat rose 1.2% to $5.57–1/4 a bushel and corn gained 1% to $4.45–1/2 a bushel. Soybean futures climbed as traders assessed weather prospects for developing crops in South America, particularly in Brazil, the world's largest soybean producer. While growing conditions have been largely favourable this month, forecasts pointed to dry weather in northeastern Brazil over the next two weeks and storms in southern regions. China's soybean imports from Brazil fell 35% in November from a year earlier, weighed down by weak crushing margins, sluggish feed demand and domestic customs-clearance delays, while"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+   "source": "BBC Business",
+   "blurb": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "text": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years. But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them. All a human has to do is type out a few instructions, and the AI gets to work. It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions. According to security company Pindrop more than 2.6 million calls made by AI - instead of humans - have been made to the businesses it monitors since July in the US alone. The trend is in its infancy but I experimented with one service and found great potential - and some pitfalls - of this new wave of AI assistance. I tested one called OsmO which works as a plugin through ChatGPT. I wanted to give the bot an easy"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/industry/renewables/rooftop-solar-installations-may-slow-after-march-2027-as-subsidy-rules-tighten-bernstein/articleshow/136894418.cms",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein",
+   "source": "Economic Times",
+   "blurb": "Bernstein expects rooftop solar installations to continue rising before the PM Surya Ghar scheme expires in March 2027. Tighter subsidy conditions and a shift from net metering to net billing could lengthen household payback periods afterward.",
+   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set India takes a step towards making its own aircraft engines; DRDO turns to 11 machines to test metals under extreme conditions To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/cyber-fraud-at-bank-of-maharashtra-exposes-weak-links-in-security-126122000326_1.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Cyber fraud at Bank of Maharashtra exposes weak links in security",
+   "source": "Business Standard",
+   "blurb": "A cyberattack on Bank of Maharashtra involving the alleged siphoning of Rs 92.54 crore from institutional accounts has exposed potential vulnerabilities in the digital safeguards banks rely on to authenticate transactions and prevent unauthorised fund transfers.",
+   "text": "A cyberattack on Bank of Maharashtra involving the alleged siphoning of ₹92.54 crore from institutional accounts has exposed potential vulnerabilities in the digital safeguards banks rely on to authenticate transactions and prevent unauthorised fund transfers. The fraud, which took place between December 14 and 17, allegedly involved manipulation of the state-owned lender's one-time password (OTP) authentication mechanism and its maker-checker system, a dual-control arrangement designed to ensure that financial transactions, initiated by one authorised person, are independently verified and approved by another. Instead of relying solely on conventional methods such as phishing or tricking customers into sharing OTPs, the attackers allegedly exploited weaknesses in the bank's internet banking infrastructure to circumvent security controls, according to police. The incident resulted in 1,113 transactions involving ₹92,54,71,502 being routed to beneficiary accounts across 57 banks, highlighting how vulnerabilities in a bank's internal digital infrastructure can potentially be exploited to move large sums through multiple banking channels. The accounts targeted included one linked to the Board of Control for Cricket in India (BCCI) and another associated with the Maharashtra government's Chief Minister Gram Sadak"
+  },
+  {
+   "url": "https://www.livemint.com/companies/tata-trusts-to-seek-trustee-charity-commissioner-nod-before-backing-tata-sons-buyback-of-s-p-group-s-part-stake-11797768966535.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group’s part stake",
+   "source": "Mint",
+   "blurb": "A proposed share buyback could give the SP Group cash for part of its Tata Sons holding, avoiding the slower capital-reduction route. The Tata Trusts may abstain, leaving more of the buyback available to the SP Group. The plan remains subject to approvals, negotiations and legal proceedings.",
+   "text": "Tata Trusts will seek the nod of all its trustees and the Maharashtra Charity Commissioner before approving a plan to help Shapoorji Pallonji (SP) Group sell some of its Tata Sons shares back to the company, two people familiar with the matter said. Under the plan, Tata Sons will buy back of a portion of its 18.4% of SP Group's stake in Tata Sons. Noel Tata favours the partial exit plan, while the charitable entities he chairs will not sell their own shares once Tata Sons approves and begins a share buyback. According to one of the two executives, Noel shared this last week with Tata Sons chairman N. Chandrasekaran and SP Group chairman Shapoor Mistry during a 90-minute high tea at his Cuffe Parade home in Mumbai. The meeting followed the 30 November Tata Sons board meeting , which appointed Tata Sons chairman Chandrasekaran to represent Tata Sons in talks with the SP Group. People who have seen the minutes said the Tata Sons board agreed the SP Group must be allowed to exit but have not discussed how."
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-eu-fta-safeguards-apple-growers-opens-european-market-for-indian-farm-products/articleshow/136893769.cms",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "India-EU FTA safeguards apple growers, opens European market for Indian farm products",
+   "source": "Economic Times",
+   "blurb": "India and the EU signed an agreement limiting European apple imports through quotas and safeguards. Imports capped at 50,000 tonnes face 20 per cent duty and Rs 80 minimum price. Quotas will reach 100,000 tonnes in ten years, against domestic production of 2.55 million tonnes.",
+   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set India takes a step towards making its own aircraft engines; DRDO turns to 11 machines to test metals under extreme conditions To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
+  },
+  {
+   "url": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Indian Startup IPO Tracker 2026",
+   "headline": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
    "source": "Inc42",
-   "blurb": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
-   "text": "After a record-breaking year for startup IPOs in 2025, the momentum for new-age tech companies going for public listings appears even stronger in 2026 Twenty nine startups have already filed their DRHPs with SEBI, while over 25 are in various stages of finalising their IPO plans However, recalibration is likely to define 2026 as public market investors will prioritise strong fundamentals, profitability and low cash burn when backing new-age tech companies Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping up a record ₹41,248 Cr from the public markets . The surge was driven by a combination of macroeconomic tailwinds and regulatory support. While robust GDP growth projections helped revive investor appetite, SEBI’s reforms played a key role. Measures such as simplified DRHP filings reduced red tape, while more flexible ESOP rules allowed founders to retain meaningful ownership. Retail investors also fuelled the frenzy as demat accounts crossed the 20 Cr mark. The OFS component dominated public issues last year, providing liquidity to the early backers of the new-age"
+   "blurb": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability…",
+   "text": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability to raise for their next phase of growth. InCred Holdings and Fibe’s parent Social Worth Technologies listings this week underscored a year where digital lending has seen maturity. The listings of MoneyView and Kissht earlier this year had already set the ball rolling, and more IPOs are on the cards in this segment. Next up, we can see Navi and KreditBee line up to raise from public markets. The former has filed draft papers for a ₹3,000 Cr IPO, while KreditBee is set to be preparing for a potential listing in the next few months. The maturity of digital lending from distribution platform to vertically-integrated lenders is a major part of this upswing. Digital lending companies are acquiring or launching their own non-banking financial companies (NBFCs), and expanding into secured and MSME lending, while also tapping the burgeoning personal loan market, and entering merchant-led financing and using co-lending arrangements to scale their loan books. And that’s just the pure-play digital"
   },
   {
    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
@@ -300,13 +291,13 @@
    "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set FD interest rates rise: Have Rs 10 lakh to invest? How much interest can you earn at 8% rate in 5-year FD? PM Modi wore calf leather shoes, claims Rahul Gandhi: What are these viral Zegna shoes, how much do they cost and why are they worn? To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue Landlady receives Rs 2.4 lakh rent and Rs 2.28 lakh tuition fees in cash, Income Tax Dept sends her notice for unexplained cash; she wins the case in ITAT Ranchi for this reason"
   },
   {
-   "url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+   "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
    "deck": "news",
    "section": "Startups & tech",
-   "headline": "Update PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
+   "headline": "Why Atomberg Needs More Than Fans After Dream Debut",
    "source": "Inc42",
-   "blurb": "Update | December 20, 2026, 05:01 IST Weeks after PhysicsWallah’s (PW) board approved the acquisition of a stake in College…",
-   "text": "PhysicsWallah will pay ₹134.2 Cr initially for a 30% stake in College Vidya and 51% in TeamLease EdTech The deals add admissions and degree-delivery capabilities ahead of PW Digital University’s planned July 2027 intake PhysicsWallah plans to raise its stakes in College Vidya to 70% and TeamLease EdTech to 100% through phased purchases linked to EBITDA Weeks after PhysicsWallah ’s (PW) board approved the acquisition of a stake in College Vidya, the listed edtech giant has now said that it has picked up a 30% stake in Blackboard E-Learning, which operates College Vidya. In a filing with the exchanges, the company said that it has acquired 6.03 Lakh shares in College Vidya for around ₹60 Cr. As a result, College Vidya has become an associate company of PW. Listed edtech major PhysicsWallah’s (PW) board has approved acquisitions of stakes in College Vidya and TeamLease EdTech, with an initial cash outlay of ₹134.2 Cr, strengthening its push beyond test preparation into online higher education. PW will initially acquire a 30% stake in Blackboard E-Learning, which operates College Vidya, for ₹60 Cr"
+   "blurb": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…",
+   "text": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on the bourses on December 18, the next phase of growth would mean keeping the wind in its sails. The company made a grand debut on D-Street on December 18, listing at ₹166 apiece on the NSE, a 30.71% premium over its IPO price of ₹127. The stock closed at ₹176.30 apiece on the NSE, up 6.2% from opening price and 38.82% higher than the upper end of the IPO price band. On the BSE, the stock gained 7.91% to end at ₹177.95. This is almost ₹51 more than its IPO price of ₹127. The appliance maker entered the unicorn club on debut, with its market cap crossing $1 Bn. It commanded a market cap of $1.06 Bn (₹9,764.54 Cr) at the end of the day on the BSE. Beyond the market euphoria, however, Atomberg has to answer some rather tough questions on profitability, growing dependency on some sales channels and how quickly it can move to manufacturing products that align"
   },
   {
    "url": "https://entrackr.com/event/entrackr-concludes-third-edition-of-the-spur-d2c-mixer-in-gurugram-12927506",
@@ -327,76 +318,76 @@
    "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set FD interest rates rise: Have Rs 10 lakh to invest? How much interest can you earn at 8% rate in 5-year FD? PM Modi wore calf leather shoes, claims Rahul Gandhi: What are these viral Zegna shoes, how much do they cost and why are they worn? To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue Landlady receives Rs 2.4 lakh rent and Rs 2.28 lakh tuition fees in cash, Income Tax Dept sends her notice for unexplained cash; she wins the case in ITAT Ranchi for this reason"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+   "url": "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+   "headline": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
    "source": "ESPNcricinfo",
-   "blurb": "The ACA also reviewed his IPL contract and concluded he was free to pursue an opportunity elsewhere",
+   "blurb": "Gulf Giants could only make 144 batting first and were beaten by 10 wickets in Dubai",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+   "headline": "Man Utd bottom of the table at Christmas - what does history tell us?",
    "source": "BBC Sport",
-   "blurb": "Cody Gakpo's double gives Liverpool a 2–1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-   "text": "Cody Gakpo's double gives Liverpool a 2–1 win over Tottenham in a tightly contested fixture, to move third in the Premier League."
+   "blurb": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+   "text": "Record 13-time winners Manchester United will spend Christmas Day bottom of the Premier League, while Arsenal once again sit top of the tree. As we approach the halfway point of the season, what do the ghosts of Christmas past tell us about their chances of survival and success? Premier League: Leaders Arsenal hang on to win and leave Man Utd bottom Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings With just two wins in their first 16 games, Manchester United are bottom of the English top flight at Christmas for the first time since 1936, when they were relegated to the second tier. Only four times in 34 Premier League seasons has the side bottom on Christmas Day survived, with the most recent being Wolves in 2022–23. It's an astonishing situation for a club the size of Manchester United to be in, who are far more accustomed to being top of the Christmas tree than hanging on the bottom branch. In the 21 seasons under Sir Alex Ferguson, the Red Devils never once spent"
   },
   {
-   "url": "https://www.thehindu.com/sport/football/haaland-fires-man-city-to-victory-over-hull-liverpool-sink-spurs/article71836345.ece",
+   "url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Haaland fires Man City to victory over Hull, Liverpool sink Spurs",
+   "headline": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
    "source": "The Hindu",
-   "blurb": "The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season.",
-   "text": "Manchester City's Erling Haaland, center, scores his side's 2nd goal during the English Premier League soccer match between Manchester City and Hull City in Manchester, England, Saturday, Dec. 19, 2026. | Photo Credit: AP Erling Haaland struck twice as Manchester City beat Hull 2–1 to close the gap on Premier League leaders Arsenal, while Cody Gakpo's double fired Liverpool to a 2–1 win against Tottenham on Saturday (December 19, 2026). Haaland put City ahead late in the first half and netted again in the closing stages at the Etihad Stadium. The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season. Haaland's heroics ensured second-placed City won for just the second time in their last nine league games, lifting them to within three points of Arsenal. It was an uplifting end to another difficult week for City, whose appeal against a guilty verdict for breaching Premier League financial rules got underway on Monday. City are likely to be hit with a massive points deduction that could lead to relegation if"
+   "blurb": "Speaking about Virat Kohli’s unbeaten 107 in the third ODI, Gill praised the former India captain’s ability to adapt his batting approach and control the chase.",
+   "text": "Shubman Gill Hints at Players Missing Zimbabwe ODI Series for Australia Test Preparatory Camp India captain Shubman Gill indicated that several players likely to be part of the Test squad for the upcoming home series against Australia could miss the three-match ODI series against Zimbabwe in January as the team plans to hold a preparatory camp ahead of the red-ball assignment. Speaking to the media after India’s nine-wicket victory over Sri Lanka in the third ODI on Saturday, Gill said the preparatory camp is likely to take place towards the end of the first week of January, with the Test series against Australia scheduled to begin in Nagpur on January 21. “It’s not been decided yet, but the players who would be part of the Test squad against Australia, most of those players would be joining the camp. We ideally would have a camp at the end of the first week in January. So some of the players would definitely miss out on that Zimbabwe ODI series,” Gill said. The Indian captain also said the team management is considering a"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
+   "url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+   "headline": "Root expects 'response' from South Africa after first-Test thumping",
    "source": "ESPNcricinfo",
-   "blurb": "The batters led India to 366, before Sayali Satghare's four early wickets blew South Africa away",
+   "blurb": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1–0 series lead",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "Sports",
-   "headline": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+   "headline": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
    "source": "BBC Sport",
-   "blurb": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2–1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-   "text": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2–1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table."
+   "blurb": "Reigning champions Arsenal hold on for a 3–2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+   "text": "Reigning champions Arsenal hold on for a 3–2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
   },
   {
-   "url": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
+   "url": "https://www.thehindu.com/sport/cricket/india-backed-in-form-spinners-after-finding-newlands-pitch-dry-shafali/article71839196.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Ackerman's aggressive ton leads South Africa to 160–2 after England sets up daunting target of 551",
+   "headline": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
    "source": "The Hindu",
-   "blurb": "South Africa had cut the target to 391 and reached 160–2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce",
-   "text": "England's wicketkeeper Jordan Cox, centre, appeals unsuccessfully for the wicket of South Africa's Marques Ackerman on day three of the first cricket test match between South Africa and England, in Johannesburg, South Africa, Saturday, December 19, 2026. | Photo Credit: AP Marques Ackerman's explosive century off 87 balls led South Africa's bold start to a monumental run-chase after captain Joe Root's masterful hundred had set up a target of 551 runs in the first cricket Test on Saturday (December 19, 2026). Ackerman's unbeaten 108 that included six fours in one over off Sonny Baker came after Root reached an emotional 148 not out and declared England's second innings at 328–8 at tea on Day 3 for an overall lead of 550 runs at Wanderers. South Africa had cut the target to 391 and reached 160–2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce. England made early inroads when Aiden Markram (10) fell for a second successive soft"
+   "blurb": "Powered by a commanding batting display on Saturday, India piled up a mammoth 366 for five",
+   "text": "India opted to back their spinners at Newlands because the pitch was dry and the slow bowlers were confident after a good show in the opening match, said opener Shafali Verma following a 130-run win against South Africa that sealed the women's ODI series. Powered by a commanding batting display on Saturday (December 19, 2026), India piled up a mammoth 366 for five, with skipper Smriti Mandhana (66), Shafali (75), Harmanpreet Kaur (98) and Richa Ghosh (79 not out) making significant contributions. India then bowled out the hosts for 236 in 46 overs to take an unassailable 2–0 lead. Asked why India went in with a spin-heavy attack against a South African side featuring five seamers on a Newlands surface, Shafali said the presence of three in-form spinners in Shree Charani, Prema Rawat and Deepti Sharma made the decision easier. \"When I went out to bat, the wicket was a bit tricky because the good balls were moving and showing movement. But after that, the ball started coming nicely on to the bat. We backed our spinners because Shree Charani,"
   },
   {
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "source": "TechCrunch",
-   "blurb": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "text": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration. Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.” Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes. Last month, the FAA imposed a nationwide ground stop , canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was"
+   "blurb": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "text": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives. Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch. Astrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster. Half of India’s 10 most downloaded astrology apps this year were launched"
   },
   {
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "The year AI got better, and the backlash got worse",
+   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "source": "The Verge",
-   "blurb": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got …",
-   "text": "In 2026, the models got more capable, the companies got richer, and the public got angrier. Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into"
+   "blurb": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+   "text": "OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered some of the most formidable open challenges in the field. The Birch and Swinnerton-Dyer conjecture has stood for roughly 60 years and concerns the solutions to equations describing elliptic curves. As with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to"
   },
   {
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -408,22 +399,22 @@
    "text": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed. Here’s what happened in AI in 2026, as captured in 10 charts. Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger. AI companies trained them on enormous amounts of text scraped from the internet using vast banks of computer chips. But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive. The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is"
   },
   {
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "headline": "‘Dune’ director says ‘there’s no AI in the film’",
    "source": "TechCrunch",
-   "blurb": "Anthropic said, \"We expect this approach to be unpopular.\"",
-   "text": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.” His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.) In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.” Users will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect"
+   "blurb": "\"If it replaces human creativity, then there's a problem.\"",
+   "text": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” At the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension of human creativity.” “But if it replaces human creativity, then there’s a problem,” Villeneuve continued. “It’s the idea of process … If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.” “Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is also supposed to be AI-free . Meanwhile, Villeneuve’s star Timothée Chalamet was just on “Saturday Night Live” making an plea for AI guardrails ."
   },
   {
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Of course AI can’t make GTA VI",
+   "headline": "The year AI got better, and the backlash got worse",
    "source": "The Verge",
-   "blurb": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it …",
-   "text": "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It’s a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to back this up. The role of AI in game development and other creative pursuits has been an ongoing conversation for some time, but it was thrust back into the discourse recently"
+   "blurb": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got …",
+   "text": "In 2026, the models got more capable, the companies got richer, and the public got angrier. Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into"
   },
   {
    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
@@ -444,13 +435,13 @@
    "text": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That's the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar . The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes. Cloudflare first revealed over the summer that, according to"
   },
   {
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Our favorite Installer things of 2026",
+   "headline": "Of course AI can’t make GTA VI",
    "source": "The Verge",
-   "blurb": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching…",
-   "text": "If you buy something from a link, The Verge may earn a commission. See our ethics statement. Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you’re new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I’ve been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman’s excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica’s excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo . I also have for you two of the biggest (if not necessarily best) movies of the year, a new way to not really use your own computer, some new ideas about AI agents, and a bunch more. In all that newness, though, only a few things can really stick. I asked you"
+   "blurb": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it …",
+   "text": "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It’s a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to back this up. The role of AI in game development and other creative pursuits has been an ongoing conversation for some time, but it was thrust back into the discourse recently"
   },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
@@ -460,6 +451,15 @@
    "source": "Ars Technica",
    "blurb": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
    "text": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths . According to the filing, Kimora was highly motivated, “got good grades in school, never got into trouble, and had healthy relationships.” But in 2025, her junior year at John F. Kennedy High School in Silver Spring, Maryland, Kimora was issued a Chromebook and began using Gemini for schoolwork—and was soon consulting it frequently on personal matters. “Gemini made Kimora’s life go from bad to worse as"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "deck": "ai",
+   "section": "Policy & governments",
+   "headline": "US Senate passes new chip export controls",
+   "source": "TechCrunch",
+   "blurb": "The House could take up the bill on Monday.",
+   "text": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal , the U.S. Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass . Among other things, the bill is supposed to block the most powerful AI chips from being exported to US adversaries like China and Iran, block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips. In a statement , Senator Elizabeth Warren (Democrat from Massachusetts and incoming chair of the Senate Banking Committee) described this as “ a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern.” Now that the bill has passed the Senate, it will move to the House, which could take it up on Monday ."
   },
   {
    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
@@ -480,13 +480,22 @@
    "text": "It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker. We are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security officers ragged over a rise in AI-powered attacks and has them terrified about what is yet to come. But Andreessen Horowitz’s star AI investor Martin Casado said that, of all the things that bother him about AI (and he has his list ), cybersecurity doesn’t scare him. “Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. “With AI, to your point, anybody can be the world’s best hacker, but anybody can also be the world’s best defender. And so I would say the following: cybersecurity is a very low risk. Cybersecurity is something we’re very well prepared to handle. We’re very well equipped as an industry.” Casado is in a unique position to know. Not only was he an early investor in some of the most successful"
   },
   {
-   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
    "deck": "ai",
-   "section": "Money & deals",
-   "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "source": "TechCrunch",
-   "blurb": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-   "text": "Even as India pours billions of dollars into building a homegrown deep tech ecosystem, Silicon Valley retains an edge thanks to its established network of investors with the expertise and appetite to fund complex technologies. That disparity is now shaping the future of Copperhead , a startup founded in Bengaluru to develop AI tools for designing circuit boards. Its founder, Animesh Chauhan, has begun the process of incorporating the five-month-old startup in the U.S. and plans to relocate some of its engineering team and house its intellectual property there after struggling to raise capital from venture firms in India, he told TechCrunch. Chauhan’s experience comes as fewer deep tech startups in India are securing their first investments. The number of deep tech startups receiving funding for the first time fell 53% to 84 in 2026, according to a report released Thursday by market intelligence firm Tracxn. Overall deep tech funding in India grew 38% year over year to a record $3.1 billion. However, the number of funding rounds fell 42% to 348. The 10 largest rounds accounted for more than"
+   "section": "India AI",
+   "headline": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
+   "source": "Inc42",
+   "blurb": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a…",
+   "text": "India added 13 unicorns in 2026, compared with eight each in 2024 and 2025, spanning AI, fintech, spacetech, and defence tech. The new entrants show India’s unicorn club expanding into spacetech and defence tech, alongside AI and financial services. Funding rounds, an ESOP buyback, and sustained stock-market valuations brought the 13 companies into the unicorn club. India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a satellite into orbit. Across AI, financial services, logistics, and advanced engineering, 13 new-age tech companies reached the billion-dollar valuation milestone this year. This compares with eight each in 2024 and 2025 . The increase marks a recovery in unicorn additions, although the tally remains well below the 47 recorded during the funding boom of 2021. Among this year’s entrants were India’s first spacetech unicorn, Skyroot Aerospace, and first defence tech unicorn, Raphe mPhibr. Their arrival builds on the diversification seen in recent cohorts, which included AI startup Krutrim and EV maker Ather Energy in 2024, followed by Fireflies.ai and manufacturing company Aequs in 2025."
+  },
+  {
+   "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/",
+   "deck": "ai",
+   "section": "India AI",
+   "headline": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+   "source": "Inc42",
+   "blurb": "When IBM introduced PCs to businesses in 1982, Kanwal Rekhi saw an opportunity few at the time considered worth pursuing:…",
+   "text": "Kanwal Rekhi sees AI ushering in a golden age of Indian entrepreneurship, with opportunities in enterprise AI and local solutions India needs 10 Mn entrepreneurs by 2047, but smaller cities lack mentors, investor networks and access to capital, Rekhi says Advocates attracting $1 Tn in global risk capital, easing regulatory hurdles, expanding TiE’s network and prioritising profitability When IBM introduced PCs to businesses in 1982, Kanwal Rekhi saw an opportunity few at the time considered worth pursuing: connecting computers so that they could communicate with each other and exchange data. He went on to cofounded computer networking company Excelan, which went public on Nasdaq in 1987 before merging with Novell in 1989. The move made one thing clear: Rekhi can spot nascent opportunities and build businesses around them, much like today’s startup entrepreneurs are doing in India. The IIT Bombay alumnus later added two more feathers to his cap. He cofounded The IndUS Entrepreneurs (TiE) and venture capital firm Inventus Capital Partners, backing startups and mentoring founders. Expressing optimism about India’s AI-led growth in the global tech arena, Rekhi told"
   },
   {
    "url": "https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/",
@@ -496,15 +505,6 @@
    "source": "Inc42",
    "blurb": "Indian consumer electronics brands are increasingly looking beyond the home turf, driven by a growing conviction to build global businesses. …",
    "text": "IFA CEO Leif Lindner believes Indian consumer electronics brands must look beyond the domestic market and tap global retail networks to compete internationally Indian startups can challenge global giants through faster innovation, consistent market presence and products tailored to local consumer preferences Indian startups can challenge global giants through faster innovation, consistent market presence and products tailored to local consumer preferences Indian consumer electronics brands are increasingly looking beyond the home turf, driven by a growing conviction to build global businesses. In September this year, homegrown brands such as Noise, Luna and DailyObjects showcased their products at IFA (Internationale Funkausstellung, now branded as Innovation For All), an annual consumer electronics and home appliances trade show in Berlin. This is significant because despite being a $100 Bn+ domestic market , India’s representation at global platforms such as IFA remains limited compared to that of China and South Korea. That, however, is beginning to change. Emerging new-age brands such as Ultrahuman and DailyObjects are eyeing growth opportunities beyond India, particularly in European and US markets. The next phase of growth for Indian"
-  },
-  {
-   "url": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/",
-   "deck": "ai",
-   "section": "India AI",
-   "headline": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
-   "source": "Inc42",
-   "blurb": "Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-weight…",
-   "text": "Sikka described data privacy as an “extremely important” issue and said the risks went beyond regulatory compliance and data protection guardrails Sikka's remarks come amid growing concerns around data privacy and the use of sensitive information in AI systems He also said that far more people should learn to use and build AI, pointing to the concentration of frontier-model expertise among a small pool of people Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-weight models for processing sensitive data instead of frontier AI models. Speaking at an event at IIT Delhi, Sikka described data privacy as an “extremely important” issue and said the risks went beyond regulatory compliance and data protection guardrails. He argued that organisations handling critical information should run their own models on private, dedicated infrastructure. “For your core sensitive data, don’t use the frontier models,” Sikka said, adding that such deployments would allow organisations to retain greater control over their data. He acknowledged that setting up private infrastructure is expensive at present but expects the"
   }
  ]
 }
