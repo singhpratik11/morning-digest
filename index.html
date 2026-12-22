@@ -4,7 +4,7 @@
 <title>Morning Digest</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400..800&display=swap">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -24,7 +24,7 @@
     --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;
     --tab-h:56px;--bar-h:52px;
     --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
-    --page:#e6e8f0;--ground:#fbfbfd;--fill:#eff1f7;--line:#dfe2ec;
+    --sweep:rgba(255,255,255,.85);--page:#e6e8f0;--ground:#fbfbfd;--fill:#eff1f7;--line:#dfe2ec;
     --ink:#171b2e;--ink-2:#3d4359;--ink-3:#5d6480;
     --night:#2a3360;--indigo:#4a588f;--accent:#46548c;--on-accent:#fff;--amber:#f6b04a;--on-amber:#1a2040;
     --up:#1e6b45;--down:#a83a28;
@@ -33,7 +33,7 @@
     --read:"Newsreader",ui-serif,"New York",Georgia,serif;
   }
   @media (prefers-color-scheme:dark){:root{
-    --page:#05070f;--ground:#0f1222;--fill:#1b2038;--line:#2a3050;
+    --sweep:rgba(255,255,255,.09);--page:#05070f;--ground:#0f1222;--fill:#1b2038;--line:#2a3050;
     --ink:#f1f3fa;--ink-2:#cdd2e4;--ink-3:#9aa3c4;
     --night:#1c2347;--indigo:#46548c;--accent:#aab6e6;--on-accent:#12162b;
     --up:#74cf9f;--down:#f09a86;
@@ -80,12 +80,16 @@
     padding:calc(var(--safe-t) + var(--bar-h)) 0 calc(var(--safe-b) + var(--tab-h))}
 
   /* story: picture (or a colour panel holding the headline) always starts at the same place, edge to edge */
-  .ph{flex:none;width:100%;aspect-ratio:16/10;max-height:34%;background:var(--fill);overflow:hidden}
+  .ph,.story .panel{flex:0 0 36%;width:100%;overflow:hidden;position:relative}
+  .ph{background:var(--fill)}
   .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
-  .panel{flex:none;width:100%;aspect-ratio:16/10;max-height:38%;background:var(--panel,var(--indigo));color:#fff;display:flex;align-items:flex-end;padding:var(--s5)}
-  .panel .hl{color:#fff;font-size:30px;line-height:1.14}
-  .no-img .panel{flex:1 1 38%;min-height:38%;max-height:none;aspect-ratio:auto}
-  .no-img .body{flex:0 1 auto}
+  .panel{background:var(--panel,var(--indigo));color:#fff}
+  /* no photo: the app's own sunrise on the section colour */
+  .story .panel::before{content:"";position:absolute;left:50%;bottom:46%;width:132px;height:66px;margin-left:-66px;border-radius:66px 66px 0 0;background:var(--amber)}
+  .story .panel::after{content:"";position:absolute;left:50%;top:58%;width:184px;height:10px;margin-left:-92px;border-radius:5px;background:#fff;
+    box-shadow:-22px 24px 0 0 rgba(255,255,255,.72)}
+  .story.f1 .sum{font-size:17.5px;line-height:1.45}.story.f1 .hl{font-size:22px}.story.f1 .hl.s{font-size:19px}
+  .story.f2 .sum{font-size:16px;line-height:1.42}.story.f2 .hl,.story.f2 .hl.s{font-size:18px;line-height:1.22}
   .body{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;padding:var(--s4) var(--s5) var(--s5);
     -webkit-mask-image:linear-gradient(#000 calc(100% - 20px),transparent);mask-image:linear-gradient(#000 calc(100% - 20px),transparent)}
   .body::-webkit-scrollbar{display:none}
@@ -222,6 +226,19 @@
   .sheet .btn{width:100%;margin-top:var(--s2)}
 
   .state{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:var(--s4);text-align:center;padding:var(--s8);font-size:16px;line-height:24px;color:var(--ink-3)}
+  /* skeletons: the shape of what is coming, with a slow sweep of light so it never looks frozen */
+  .state.sk,.sk-in{display:flex;flex-direction:column;align-items:stretch;place-content:normal;gap:0;padding:0 0 calc(var(--safe-b) + var(--tab-h));text-align:left;position:absolute;inset:0}
+  .sk-top{flex:0 0 42%;min-height:270px;background:linear-gradient(var(--night),var(--indigo));padding:var(--s5);display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s3)}
+  .sk-row{display:flex;align-items:center;gap:var(--s3);padding:var(--s2) var(--s5)}
+  .sk-row span{flex:1;display:grid;gap:var(--s2)}
+  .bone{display:block;border-radius:8px;background:var(--fill);position:relative;overflow:hidden}
+  .sk-top .bone{background:rgba(255,255,255,.16)}
+  .bone::after,.ph.wait::after{content:"";position:absolute;inset:0;transform:translateX(-100%);animation:sweep 1.4s ease-in-out infinite;
+    background:linear-gradient(90deg,transparent,var(--sweep),transparent)}
+  .sk-top .bone::after{--sweep:rgba(255,255,255,.2)}
+  @keyframes sweep{to{transform:translateX(100%)}}
+  .ph img{transition:opacity .25s}.ph.wait img{opacity:0}
+  .sk-note{padding:var(--s3) var(--s5);min-height:48px;font-size:15px;line-height:22px;color:var(--ink-3);margin-top:auto}
   .state b{color:var(--ink);font-size:20px}
   .toast{position:absolute;left:50%;bottom:calc(var(--safe-b) + var(--tab-h) + 88px);z-index:30;transform:translate(-50%,8px);opacity:0;pointer-events:none;
     background:var(--ink);color:var(--ground);font-size:15px;font-weight:600;padding:10px 16px;border-radius:12px;white-space:nowrap;transition:opacity .18s,transform .18s}
@@ -235,7 +252,7 @@
   [data-tint=sport]{--tint:var(--t-sport);--panel:#b3342a}[data-tint=ai]{--tint:var(--t-ai);--panel:#0f6b70}
 
   @media (max-height:720px){
-    .ph{max-height:30%}.panel .hl{font-size:24px}.t-item:nth-child(n+4){display:none}.t-th::before{left:13px;right:13px;top:13px}.t-th::after{left:10px;right:10px;top:30px}
+    .t-item:nth-child(n+4){display:none}.t-th::before{left:13px;right:13px;top:13px}.t-th::after{left:10px;right:10px;top:30px}
     .hl{font-size:22px}.hl.m{font-size:20px}.hl.s{font-size:18px}.sum{font-size:17px;line-height:1.45}
     .body{padding-top:var(--s3)}.foot{padding:var(--s2) var(--s5) var(--s3)}
     .dawn{min-height:220px;height:38%}.dawn h1{font-size:38px}.sun{width:150px;height:150px;bottom:-150px;transform:translateY(calc(-46px - 160px*var(--p,0)))}
@@ -274,13 +291,14 @@
   .arow b{display:block;font-weight:600;font-size:17px;line-height:22px}
   .arow small{display:block;font-size:14px;line-height:20px;color:var(--ink-3)}
   .arow .meter{margin-top:6px}
+  .tally{padding:20px 20px 0}.tally p{font-size:15px;line-height:20px;color:var(--ink-3);margin:0 0 8px}.tally b{color:var(--ink);font-size:20px}
   .arow > .i{width:20px;height:20px;color:var(--ink-3)}
   .abar{flex:none;position:relative;height:calc(var(--safe-t) + var(--bar-h));padding:var(--safe-t) var(--s2) 0;display:flex;align-items:center;gap:var(--s1);background:var(--ground)}
   .abar b{flex:1;min-width:0;font-size:16px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .play{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
   .play::-webkit-scrollbar{display:none}
   .play .card{padding:0}
-  .story-c .panel{flex:1 1 42%;min-height:42%;max-height:none;aspect-ratio:auto;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:var(--s2)}
+  .story-c .panel{flex:0 0 58%;padding:var(--s5);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:var(--s2)}
   .story-c .panel{position:relative;overflow:hidden}
   .story-c .panel p,.story-c .panel h2{position:relative}
   .scene{position:absolute;inset:0 0 132px;overflow:hidden;border-bottom:3px solid rgba(255,255,255,.55)}
@@ -290,7 +308,8 @@
   .scene .ln{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round}
   .story-c .panel p{font-size:16px;line-height:22px;font-weight:600;color:rgba(255,255,255,.88)}
   .story-c .panel h2{font-weight:800;font-size:34px;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
-  .story-c .body{flex:0 1 auto;padding-top:var(--s5);padding-bottom:var(--s8)}
+  .story-c .body{padding-top:var(--s5)}
+  .story-c .long{font-size:28px!important}
   .play .done{padding:0}
   .play .done .in{padding-top:var(--s6)}
   .find{padding:0 var(--s5) var(--s3)}
@@ -321,7 +340,8 @@
   .res{padding:var(--s6) var(--s5)}
   .res h2{font-weight:800;font-size:34px;line-height:1.08;letter-spacing:-.025em}
   .res > p{font-size:17px;line-height:25px;color:var(--ink-2);margin:var(--s3) 0 var(--s5)}
-  @media (max-height:720px){.story-c .panel h2{font-size:27px}.scene{bottom:112px}.scene svg{width:96px;height:64px}.scene .sol{width:80px;height:80px}.flash .front h2{font-size:25px}.mean{font-size:17px}.ahead{padding-top:calc(var(--safe-t) + var(--s5))}.ahead h1{font-size:34px}.done .in .disc{width:84px}}
+  @media (max-height:720px){.ph,.story .panel{flex-basis:31%}.story.f1 .sum{font-size:16px}.story.f1 .hl,.story.f1 .hl.s{font-size:18px}.story.f2 .sum{font-size:15px;line-height:1.38}.story.f2 .hl,.story.f2 .hl.s{font-size:16.5px}
+    .story-c .panel h2{font-size:27px}.scene{bottom:112px}.scene svg{width:96px;height:64px}.scene .sol{width:80px;height:80px}.flash .front h2{font-size:25px}.mean{font-size:17px}.ahead{padding-top:calc(var(--safe-t) + var(--s5))}.ahead h1{font-size:34px}.done .in .disc{width:84px}}
   @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
 </style>
 
@@ -347,7 +367,7 @@
     <button id="openSaved" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg><span>Saved</span><span class="count" id="savedCount" hidden>0</span></button>
   </nav>
 
-  <div class="state" id="state">Loading today’s stories…</div>
+  <div class="state sk" id="state"><div class="sk-top" aria-hidden="true"><i class="bone" style="width:46%;height:40px"></i><i class="bone" style="width:38%;height:16px"></i></div><div aria-hidden="true" style="padding-top:8px"><div class="sk-row"><i class="bone" style="width:64px;height:64px;border-radius:12px"></i><span><i class="bone" style="height:16px"></i><i class="bone" style="height:16px;width:70%"></i></span></div><div class="sk-row"><i class="bone" style="width:64px;height:64px;border-radius:12px"></i><span><i class="bone" style="height:16px"></i><i class="bone" style="height:16px;width:70%"></i></span></div><div class="sk-row"><i class="bone" style="width:64px;height:64px;border-radius:12px"></i><span><i class="bone" style="height:16px"></i><i class="bone" style="height:16px;width:70%"></i></span></div><div class="sk-row"><i class="bone" style="width:64px;height:64px;border-radius:12px"></i><span><i class="bone" style="height:16px"></i><i class="bone" style="height:16px;width:70%"></i></span></div></div><p class="sk-note" role="status">Loading today’s stories…</p></div>
 
   <div class="scrim" id="scrim"></div>
   <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
@@ -549,9 +569,17 @@
   function storyCard(c){
     var b=blurb(c),len=c.headline.length,size=len>110?" s":len>70?" m":"";
     var hl='<h2 class="hl'+size+'">'+inlineMd(esc(c.headline))+'</h2>',meta='<p class="meta"><b>'+esc(c.chip)+'</b>'+(srcOf(c)?' from '+esc(srcOf(c)):'')+'</p>';
-    return (c.img?'<figure class="ph">'+photo(c.img)+'</figure>':'<div class="panel">'+hl+'</div>')+
-      '<div class="body">'+meta+(c.img?hl:'')+(b?'<p class="sum">'+rich(b)+'</p>':'<p class="sum">The source gave no summary for this one. Open it to read more.</p>')+'</div>'+foot(c);
+    return (c.img?'<figure class="ph wait">'+photo(c.img)+'</figure>':'<div class="panel"></div>')+
+      '<div class="body">'+meta+hl+(b?'<p class="sum">'+rich(b)+'</p>':'<p class="sum">The source gave no summary for this one. Open it to read more.</p>')+'</div>'+foot(c);
   }
+  // Text that would not fit steps down a size (twice at most), so the split between picture and text never moves.
+  function fit(){deck.querySelectorAll(".story").forEach(function(el){var b=el.querySelector(".body");el.classList.remove("f1","f2");
+    if(b.scrollHeight>b.clientHeight+1){el.classList.add("f1");if(b.scrollHeight>b.clientHeight+1){el.classList.remove("f1");el.classList.add("f2");}}});}
+  function dropPhoto(card){var c=CARDS[+card.dataset.idx];if(!c||!c.img)return;c.img="";card.classList.add("no-img");card.innerHTML=storyCard(c);}
+  // Photos for the next cards load ahead of the swipe; one that takes over 12 seconds gives way to the colour panel.
+  function ahead(i){for(var k=i;k<i+4;k++){var el=deck.children[k],ph=el&&el.querySelector(".ph.wait");if(!ph)continue;var im=ph.querySelector("img");
+    if(im.complete&&im.naturalWidth){ph.classList.remove("wait");continue;}im.loading="eager";
+    if(!ph.dataset.t){ph.dataset.t=1;setTimeout(function(el,ph){if(ph.isConnected&&ph.classList.contains("wait"))dropPhoto(el);},12000,el,ph);}}}
   function groupCards(g){return CARDS.filter(function(c){return c.group===g;});}
   function mainGroup(){return groupCards("brief").length?groupCards("brief"):groupCards("rest");}
   function readShare(){var g=mainGroup();return g.length?g.filter(function(c){return READ[c.id];}).length/g.length:0;}
@@ -608,12 +636,12 @@
     FILTERS=[];CARDS.forEach(function(c,i){if(!c.group)return;var l=c.group==="brief"?"Today’s "+c.total:c.chip,p=FILTERS[FILTERS.length-1];
       if(p&&p.label===l)p.n++;else FILTERS.push({label:l,idx:i,n:1});});
     secMenu.innerHTML=FILTERS.map(function(f){return '<button class="sec-item" data-go="'+f.idx+'"><span>'+esc(f.label)+'</span><span>'+f.n+'</span></button>';}).join("");
-    deck.hidden=false;state.hidden=true;deck.scrollTop=0;AT=-1;track();
+    deck.hidden=false;state.hidden=true;deck.scrollTop=0;fit();AT=-1;track();
   }
   function redrawCover(){var el=deck.children[0];if(el&&CARDS[0])el.innerHTML=coverCard();}
   function track(){
     var h=deck.clientHeight||1,i=Math.round(deck.scrollTop/h),c=CARDS[i];if(!c||i===AT)return;
-    AT=i;hideExplain();closeMenu();clearTimeout(readT);
+    AT=i;hideExplain();closeMenu();clearTimeout(readT);ahead(i);
     hud.classList.toggle("off",!c.group);
     if(c.group){
       var f=0;FILTERS.forEach(function(x,k){if(x.idx<=i)f=k;});
@@ -691,11 +719,14 @@
   function arcHome(){
     var going=AD.stories.filter(function(s){var p=ARC.s[s.id];return p&&!p.done&&p.i>0;}).sort(function(a,b){return ARC.s[b.id].at-ARC.s[a.id].at;})[0];
     var h='<div class="av"><div class="ascroll"><header class="ahead"><h1>Arcade</h1><p>Stories to get lost in, and terms to keep sharp.</p></header>';
+    var fin=AD.stories.filter(function(s){return ARC.s[s.id]&&ARC.s[s.id].done;}).length;
+    h+='<div class="tally"><p><b>'+fin+'</b> of '+AD.stories.length+' stories finished</p>'+meter(fin/AD.stories.length)+'</div>';
     if(going){var p=ARC.s[going.id];h+='<section class="asec"><button class="cont" data-tint="'+going.tint+'" data-a="story" data-id="'+going.id+'"><small>Continue at card '+(p.i+1)+' of '+going.cards.length+'</small><b>'+esc(going.title)+'</b>'+meter(p.i/going.cards.length)+'</button></section>';}
     h+='<section class="asec"><h2>Glossary</h2><div class="gtiles">'+AD.sets.map(function(s){var k=known(s),d=due(s).length;
       return '<button class="gtile" data-tint="'+s.tint+'" data-a="set" data-id="'+s.id+'"><b>'+esc(s.id==="mkt"?"Marketing, sales":s.name)+'</b><span><small>'+(d?d+" to review":k?k+" of "+s.terms.length:s.terms.length+" terms")+'</small>'+meter(k/s.terms.length)+'</span></button>';}).join("")+'</div></section>';
-    h+='<section class="asec"><h2>Stories</h2>'+AD.stories.map(function(s){var p=ARC.s[s.id]||{i:0},yr=(s.cards.map(function(c){return c.d;}).join(" ").match(/\b1\d{3}\b/)||[""])[0];
-      return '<button class="arow" data-tint="'+s.tint+'" data-a="story" data-id="'+s.id+'"><span class="tile">'+(s.year||yr)+'</span><span class="tx"><b>'+esc(s.title)+'</b><small>'+(p.done?"Finished. Read it again anytime.":p.i>0?"Card "+(p.i+1)+" of "+s.cards.length:s.cards.length+" cards, about "+storyMins(s)+" minutes")+'</small></span>'+IC.r+'</button>';}).join("")+'</section>';
+    [["Business and operations","biz"],["Ideas and inventions","idea"],["World history","hist"]].forEach(function(gr){
+    h+='<section class="asec"><h2>'+gr[0]+'</h2>'+AD.stories.filter(function(s){return (s.g||"hist")===gr[1];}).map(function(s){var p=ARC.s[s.id]||{i:0},yr=(s.cards.map(function(c){return c.d;}).join(" ").match(/\b1\d{3}\b/)||[""])[0];
+      return '<button class="arow" data-tint="'+s.tint+'" data-a="story" data-id="'+s.id+'"><span class="tile">'+(s.year||yr)+'</span><span class="tx"><b>'+esc(s.title)+'</b><small>'+(p.done?"Finished. Read it again anytime.":p.i>0?"Card "+(p.i+1)+" of "+s.cards.length:(s.n?"New. ":"")+s.cards.length+" cards, about "+storyMins(s)+" minutes")+'</small></span>'+IC.r+'</button>';}).join("")+'</section>';});
     h+='</div></div>';
     arcade.innerHTML=h;
   }
@@ -708,13 +739,24 @@
     ww2:'<path d="M6 40l14 2 26-2 22-30h12L66 40l34 2c14 1 24 5 24 9s-10 8-24 8l-34 1 10 22H66L44 60l-26-2L6 64l6-12z"/>',
     france:'<path d="M44 26h34l6 16H36z"/><path d="M78 30h46v6H80z"/><path d="M12 46h104l8 12-10 26H20L6 60z"/><circle class="cut" cx="30" cy="68" r="8"/><circle class="cut" cx="54" cy="68" r="8"/><circle class="cut" cx="78" cy="68" r="8"/><circle class="cut" cx="100" cy="68" r="8"/>',
     jamestown:SHIP,colonies:'<path d="M24 30h84v57H24z"/><path class="cut" d="M24 44h84v4H24zM24 68h84v4H24z"/><path d="M18 24h96v8H18z"/><path d="M66 24c-12-2-20-10-22-22 14 0 22 8 22 22zM68 24c0-10 6-18 18-20 0 12-6 19-18 20z"/>',eic:SHIP};
-  function scene(s,i){var q=i/(s.cards.length-1),down={ww1:1,hitler:1,ww2:1,france:1}[s.id];       // the sun sets over the war stories
+  ART.airlift=ART.ww2;
+  ART.container='<path d="M4 58h124l-12 28H16z"/><path d="M20 38h22v16H20zM45 38h22v16H45zM70 38h22v16H70zM32 19h22v16H32zM57 19h22v16H57zM98 24h20v30H98z"/>';
+  ART.saladoil='<path d="M20 22c0-9 20-14 46-14s46 5 46 14v65H20z"/><path class="cut" d="M30 34h72v6H30z"/><path class="cut" d="M30 48h72v30H30z" opacity=".55"/><path d="M112 70h16v8h-16z"/>';
+  ART.diamond='<path d="M36 12h60l26 26-56 48-56-48z"/><path class="cut" d="M14 36h104v4H14z"/><path class="cut" d="M44 40l22 42 22-42-4 0-18 34-18-34zM50 14l-8 22h4l8-22zM82 14l8 22h-4l-8-22z"/>';
+  ART.bombay='<path d="M6 58h120l-12 28H18z"/><path d="M44 36h44v20H44zM58 14h14v22H58z"/><circle cx="74" cy="8" r="8"/><circle cx="90" cy="6" r="6"/><path class="cut" d="M52 42h6v6h-6zM64 42h6v6h-6zM76 42h6v6h-6z"/>';
+  ART.haber='<path d="M54 6h24v6h-4v24l30 44c3 5 0 8-5 8H33c-5 0-8-3-5-8l30-44V12h-4z"/><path class="cut" d="M66 78V54M66 66c-9 0-13-5-14-12 9 0 14 5 14 12zM66 66c9 0 13-5 14-12-9 0-14 5-14 12zM66 78c-9 0-13-5-14-12 9 0 14 5 14 12zM66 78c9 0 13-5 14-12-9 0-14 5-14 12z"/>';
+  ART.slater='<path d="M8 40h64v47H8zM2 40L40 14l38 26z"/><path class="cut" d="M18 50h12v12H18zM36 50h12v12H36zM18 68h12v12H18zM36 68h12v12H36z"/><circle class="ln" cx="98" cy="58" r="26"/><path class="ln" d="M98 32v52M72 58h52M80 40l36 36M116 40L80 76"/>';
+  ART.leonardo='<path d="M66 6c26 0 50 10 58 20-16-4-38-6-58-6S24 22 8 26C16 16 40 6 66 6z"/><path d="M66 28c18 0 34 6 40 13-12-3-26-4-40-4s-28 1-40 4c6-7 22-13 40-13z"/><path class="ln" d="M66 6v66M66 44L38 78M66 44l28 34"/><path d="M28 76h76v11H28z"/>';
+  ART.einstein='<circle cx="66" cy="46" r="41"/><circle class="cut" cx="66" cy="46" r="32"/><path class="ln" d="M66 24v22l18 12"/><path d="M63 16h6v8h-6zM63 68h6v8h-6zM36 43h8v6h-8zM88 43h8v6h-8z"/>';
+  ART.nanjing='<path d="M8 50h116v37H8z"/><path class="cut" d="M54 87V70a12 12 0 0 1 24 0v17z"/><path d="M34 32h64v14H34zM22 32L36 18h60l14 14zM44 14L52 4h28l8 10z"/><path d="M8 44h8v6H8zM22 44h8v6h-8zM102 44h8v6h-8zM116 44h8v6h-8z"/>';
+  ART.tiananmen='<path d="M54 42h24v45H54z"/><path d="M66 2c9 11 13 17 13 23a13 13 0 0 1-26 0c0-6 4-12 13-23z"/><path class="ln" d="M66 34v10"/><path d="M22 60h14v27H22zM96 60h14v27H96z"/><path d="M29 36c5 6 7 10 7 13a7 7 0 0 1-14 0c0-3 2-7 7-13zM103 36c5 6 7 10 7 13a7 7 0 0 1-14 0c0-3 2-7 7-13z"/>';
+  function scene(s,i){var q=i/(s.cards.length-1),down={ww1:1,hitler:1,ww2:1,france:1,bombay:1,nanjing:1,tiananmen:1}[s.id];       // the sun sets over the war stories
     return '<div class="scene" aria-hidden="true"><div class="sol" style="transform:translateY('+Math.round((down?-60+q*175:105-q*170))+'%)"></div><svg viewBox="0 0 132 88" style="left:'+Math.round(4+q*58)+'%">'+ART[s.id]+'</svg></div>';}
   function arcStory(id){
     var s=storyOf(id),p=ARC.s[id]||(ARC.s[id]={i:0}),n=s.cards.length;if(p.done&&p.i>=n-1)p.i=0;
     var order=AD.stories,next=order.slice(order.indexOf(s)+1).concat(order).filter(function(x){return x!==s&&!(ARC.s[x.id]&&ARC.s[x.id].done);})[0];
     arcade.innerHTML='<div class="av" data-tint="'+s.tint+'">'+abar(s.title)+'<div class="play" id="play" tabindex="0" aria-label="'+esc(s.title)+'">'+
-      s.cards.map(function(c,i){return '<section class="card story-c"><div class="panel">'+scene(s,i)+'<p>'+esc(c.d)+'</p><h2>'+esc(c.h)+'</h2></div><div class="body"><p class="sum">'+esc(c.t)+'</p></div></section>';}).join("")+
+      s.cards.map(function(c,i){return '<section class="card story-c"><div class="panel">'+scene(s,i)+'<p>'+esc(c.d)+'</p><h2'+(c.h.length>26?' class="long"':'')+'>'+esc(c.h)+'</h2></div><div class="body"><p class="sum">'+esc(c.t)+'</p></div></section>';}).join("")+
       '<section class="card done"><div class="in"><div class="disc"></div><h2>The end.</h2><p>Try telling this story to someone in one minute. That’s how it sticks.</p><p style="font-size:14px;line-height:20px">Dates checked against: '+esc(s.src)+'.</p>'+
       '<div class="stack" style="margin-top:24px">'+(next?'<button class="btn main" data-a="next" data-id="'+next.id+'">Next: '+esc(next.title)+'</button>':'')+'<button class="btn quiet" data-a="back">Back to the Arcade</button></div></div></section></div></div>';
     var bar=arcade.querySelector(".abar"),pl=$("play");bar.insertAdjacentHTML("beforeend",'<div class="progress"><i></i></div>');
@@ -757,7 +799,7 @@
   function arcGo(v){VIEW.push(v);try{history.pushState({arc:VIEW.length},"");}catch(e){}arcDraw();}
   function arcBack(){if(VIEW.length>1){VIEW.pop();arcDraw();}}
   window.addEventListener("popstate",arcBack);     // the phone's back gesture steps back inside the Arcade
-  function arcOpen(){arcade.hidden=false;hideExplain();closeMenu();reflectMode();if(!AD)arcade.innerHTML='<div class="state">Loading the Arcade…</div>';arcLoad(function(){if(!arcade.hidden)arcDraw();});}
+  function arcOpen(){arcade.hidden=false;hideExplain();closeMenu();reflectMode();if(!AD)arcade.innerHTML='<div class="sk-in">'+SKEL.replace("today’s stories","the Arcade")+'</div>';arcLoad(function(){if(!arcade.hidden)arcDraw();});}
   function arcClose(){arcade.hidden=true;reflectMode();}
   $("arcTab").addEventListener("click",function(){if(!arcade.hidden){if(VIEW.length>1)history.go(1-VIEW.length);VIEW=[{v:"home"}];if(AD)arcHome();return;}arcOpen();});
   arcade.addEventListener("click",function(e){var b=e.target.closest("[data-a]");if(!b)return;var a=b.dataset.a,id=b.dataset.id;
@@ -784,7 +826,9 @@
   // ---------- events ----------
   // A photo that fails to load is replaced by the colour panel layout.
   deck.addEventListener("error",function(e){var t=e.target;if(!t||t.tagName!=="IMG")return;
-    var card=t.closest(".story");if(!card){t.remove();return;}var c=CARDS[+card.dataset.idx];c.img="";card.classList.add("no-img");card.innerHTML=storyCard(c);},true);
+    var card=t.closest(".story");if(card)dropPhoto(card);else t.remove();},true);
+  deck.addEventListener("load",function(e){var ph=e.target.closest&&e.target.closest(".ph");if(ph)ph.classList.remove("wait");},true);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(CARDS.length)fit();});
   var raf=false;
   deck.addEventListener("scroll",function(){if(raf)return;raf=true;requestAnimationFrame(function(){raf=false;track();});},{passive:true});
   $("app").addEventListener("click",function(e){
@@ -828,7 +872,7 @@
     var date=EDITIONS[CUR]&&EDITIONS[CUR].date;MODE=b.dataset.mode;lsSet("md_mode",MODE);EDITIONS=BY[MODE];
     CUR=Math.max(0,EDITIONS.findIndex(function(x){return x.date===date;}));reflectMode();render();});
   function reflectMode(){tabbar.querySelectorAll("button[data-mode]").forEach(function(b){b.setAttribute("aria-pressed",String(arcade.hidden&&b.dataset.mode===MODE));});$("arcTab").setAttribute("aria-pressed",String(!arcade.hidden));}
-  window.addEventListener("resize",function(){var i=AT;if(i>0)deck.scrollTop=i*deck.clientHeight;});
+  window.addEventListener("resize",function(){fit();var i=AT;if(i>0)deck.scrollTop=i*deck.clientHeight;});
 
   // ---------- data ----------
   function editionsOf(list,key,pfx){var eds=[];list.forEach(function(d){if(!d[key])return;try{var ed=parseDigest(d[key],d.date||"",pfx);
@@ -852,17 +896,31 @@
   function sigOf(rows){var r=rows&&rows[0];return r?[r.date,r.markdown,r.brief,r.ai,r.ipos].join("|"):"";}
   var SIG=sigOf(cached)||null,LAST_FETCH=0,HIDDEN_AT=0,STALE=false,PENDING=null;
   function applyRows(rows){if(setEditions(rows)){CUR=0;render();reflectSaved();}PENDING=null;freshPill.hidden=true;}
-  function failed(){if(!EDITIONS.length)state.innerHTML='<b>Couldn’t load the stories</b><span>Check your connection, then try again.</span><button class="btn main" id="retry">Try again</button>';}
-  state.addEventListener("click",function(e){if(e.target.id==="retry"){state.textContent="Loading today’s stories…";refresh();}});
+  var SKEL=state.innerHTML,slowT;
+  function skeleton(){state.className="state sk";state.innerHTML=SKEL;clearTimeout(slowT);
+    slowT=setTimeout(function(){var n=state.querySelector(".sk-note");if(n&&!EDITIONS.length)n.textContent="Still loading. Your connection looks slow.";},6000);}
+  if(!EDITIONS.length)skeleton();
+  function failed(){if(!EDITIONS.length)state.className="state",state.innerHTML='<b>Couldn’t load the stories</b><span>Check your connection, then try again.</span><button class="btn main" id="retry">Try again</button>';}
+  state.addEventListener("click",function(e){if(e.target.id==="retry"){skeleton();refresh();}});
+  function getRows(f){return fetch("data/"+f,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(l){
+    if(!l||!l.length)throw 0;return l.map(function(d){return {date:d.date,markdown:d.markdown,brief:d.brief,ai:d.ai,ipos:d.ipos};});});}
+  var ROWS=(cached&&cached.length)?cached:[];
+  function merge(rows){var have={};rows.forEach(function(r){have[r.date]=1;});
+    return rows.concat(ROWS.filter(function(r){return !have[r.date];})).sort(function(a,b){return a.date<b.date?1:-1;}).slice(0,21);}
+  function take(rows){
+    ROWS=merge(rows);lsSet("md_editions",ROWS);
+    var sig=sigOf(ROWS);
+    if(sig===SIG){STALE=false;                       // same newest edition: only the older days may have grown
+      var d=EDITIONS[CUR]&&EDITIONS[CUR].date;if(ROWS.length>1&&setEditions(ROWS)){CUR=Math.max(0,EDITIONS.findIndex(function(x){return x.date===d;}));redrawCover();}return;}
+    var now=!EDITIONS.length||ROWS[0].date!==EDITIONS[0].date||AT<=0||STALE;SIG=sig;
+    if(now){STALE=false;applyRows(ROWS);}else{PENDING=ROWS;freshPill.hidden=false;}
+  }
   function refresh(){
     LAST_FETCH=Date.now();
-    fetch("data/digests.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(list){
-      var rows=(list||[]).map(function(d){return {date:d.date,markdown:d.markdown,brief:d.brief,ai:d.ai,ipos:d.ipos};});
-      if(!rows.length)throw 0;
-      var sig=sigOf(rows);if(sig===SIG){STALE=false;return;}
-      var now=!EDITIONS.length||rows[0].date!==EDITIONS[0].date||AT<=0||STALE;
-      SIG=sig;lsSet("md_editions",rows);if(now){STALE=false;applyRows(rows);}else{PENDING=rows;freshPill.hidden=false;}
-    }).catch(failed);
+    getRows("latest.json").then(function(rows){take(rows);
+      var y=day(rows[0].date);y.setDate(y.getDate()-1);
+      if(!ROWS.some(function(r){return r.date===isoOf(y);}))getRows("digests.json").then(take).catch(function(){});
+    }).catch(function(){getRows("digests.json").then(take).catch(failed);});
   }
   freshPill.addEventListener("click",function(){if(PENDING)applyRows(PENDING);});
   document.addEventListener("visibilitychange",function(){

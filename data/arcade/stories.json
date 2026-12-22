@@ -1,6 +1,294 @@
 {
  "stories": [
   {
+   "id": "container",
+   "title": "The box that shrank the world",
+   "sub": "A truck driver, a steel box and the end of the old docks",
+   "tint": "biz",
+   "src": "US Transportation Research Board; Port Authority of New York and New Jersey; Royal Museums Greenwich",
+   "cards": [
+    {
+     "d": "1937",
+     "h": "A long wait at the pier",
+     "t": "Malcom McLean, a young trucker, waits most of a day at a port while men unload his cotton bale by bale. He wonders why they do not just lift the whole truck body onto the ship. He keeps that thought for almost 20 years."
+    },
+    {
+     "d": "Before 1956",
+     "h": "How ships were loaded",
+     "t": "Every sack, barrel and crate is carried by hand. A ship can spend as long in port as at sea. Things break, and things get stolen. Whole neighbourhoods live off this work, and nobody sees a reason to change it."
+    },
+    {
+     "d": "1955",
+     "h": "He bets the company",
+     "t": "McLean now owns one of the biggest trucking firms in America. US rules make it hard to own trucks and ships together, so he gives up the trucking business to buy a shipping line. Friends think he has lost his mind."
+    },
+    {
+     "d": "26 April 1956",
+     "h": "58 boxes",
+     "t": "An old oil tanker called the Ideal X leaves Newark for Houston with 58 metal boxes on its deck. A crane loads one about every seven minutes. A dockers' union leader watching is asked what he thinks. He says he would like to sink it."
+    },
+    {
+     "d": "The number",
+     "h": "Almost 6 dollars to 16 cents",
+     "t": "Loading loose cargo by hand cost about 5.83 dollars a ton. With the boxes, McLean's team works it out at under 16 cents. That is a cut of roughly 97 percent. The box is not clever. The system around it is."
+    },
+    {
+     "d": "The real idea",
+     "h": "Not a box, a system",
+     "t": "Others had tried containers before. McLean saw that everything had to change together: the ship, the crane, the truck, the port and the paperwork. A better box in an old port saves almost nothing."
+    },
+    {
+     "d": "1960s",
+     "h": "The boring meeting that mattered",
+     "t": "Every company has its own box size, so nothing fits together. Years of committee arguments settle standard sizes and corner fittings. McLean lets others use his patents for the fittings. A standard is worth more to him than a secret."
+    },
+    {
+     "d": "Late 1960s",
+     "h": "War proves it",
+     "t": "The US army in Vietnam is drowning in supplies, with ships waiting weeks to unload. McLean builds a container port at Cam Ranh Bay and the jam clears. On the way home his empty ships stop in Japan and fill up with electronics."
+    },
+    {
+     "d": "1960s-1970s",
+     "h": "The old docks die",
+     "t": "Containers need cranes, space and deep water. Manhattan and London's docks have none to spare and fade within years. Ports nobody had heard of take over. Tens of thousands of dockers lose work that had passed from father to son."
+    },
+    {
+     "d": "1980s onwards",
+     "h": "Factories come apart",
+     "t": "When shipping costs almost nothing, a product no longer has to be made in one place. Parts can cross oceans several times. The global supply chain you studied rests on this. So does cheap clothing, and so does Walmart."
+    },
+    {
+     "d": "1986",
+     "h": "Even he gets it wrong",
+     "t": "McLean orders giant, slow, fuel-saving ships just before oil prices collapse. Speed wins, his ships do not, and his company goes bankrupt. He had solved the last crisis. He tries again a few years later with a new shipping line."
+    },
+    {
+     "d": "The lesson",
+     "h": "Fix the handover",
+     "t": "McLean did not make ships faster. He removed the waiting between ship and land. In most operations, the time is lost at the handovers, not in the work. That is worth saying in any operations interview."
+    }
+   ],
+   "year": "1956",
+   "g": "biz",
+   "n": 1
+  },
+  {
+   "id": "slater",
+   "title": "The factory in his head",
+   "sub": "How a 21-year-old carried the Industrial Revolution to America",
+   "tint": "biz",
+   "src": "US National Park Service; PBS; Smithsonian magazine; American Heritage",
+   "cards": [
+    {
+     "d": "1771",
+     "h": "The first real factory",
+     "t": "Richard Arkwright builds a cotton mill at Cromford in England. Water turns the machines, and people work in shifts to match them. Before this, families spun thread at home, at their own pace. Now the clock and the river decide."
+    },
+    {
+     "d": "1780s",
+     "h": "The secret everyone wants",
+     "t": "Britain is getting rich on machine-made thread, and the law protects it. Machines, drawings and even skilled textile workers are not allowed to leave the country. America offers cash rewards to anyone who can bring the knowledge."
+    },
+    {
+     "d": "1783-1789",
+     "h": "The perfect apprentice",
+     "t": "Samuel Slater is a farmer's son bound to a mill owner in Belper, a partner of Arkwright. For almost seven years he learns every machine and how to run the place. He becomes a supervisor. He also reads about those American rewards."
+    },
+    {
+     "d": "September 1789",
+     "h": "Dressed as a farmer",
+     "t": "At 21 he leaves for America without telling anyone the real reason. He travels as a farm worker and hides his apprentice papers. There are no drawings in his bags. Everything is in his memory. The voyage takes 66 days."
+    },
+    {
+     "d": "The other side",
+     "h": "Machines nobody can run",
+     "t": "In Rhode Island, a merchant called Moses Brown has bought copies of the English machines. They do not work and nobody knows why. He owns the hardware but not the know-how. Then a letter arrives from a young man who says he can fix it."
+    },
+    {
+     "d": "January 1790",
+     "h": "Throw it all away",
+     "t": "Slater looks at Brown's machines and says they are no good. He offers a deal: he will build the right ones from memory, and if they fail he takes nothing. Brown agrees. Slater gets a share of the business."
+    },
+    {
+     "d": "December 1790",
+     "h": "It turns",
+     "t": "With a few helpers and hardly any proper tools, he rebuilds the system part by part. Just before Christmas 1790 the machines at Pawtucket begin to spin. It is the first successful water-powered cotton mill in America."
+    },
+    {
+     "d": "The dark side",
+     "h": "The first workers are children",
+     "t": "His first employees are children aged about 7 to 12, because small hands are cheap and quick. Later he hires whole families, with company houses and a company shop. The factory system arrives complete, with its problems."
+    },
+    {
+     "d": "The contradiction",
+     "h": "The cotton",
+     "t": "Moses Brown is a Quaker who fights against slavery. Yet mills need cotton, and more and more of it is picked by enslaved people in the American South. A clean factory in the north rests on that. Supply chains hid things then, too."
+    },
+    {
+     "d": "1824",
+     "h": "The first factory strike",
+     "t": "Mill owners in Pawtucket cut pay and lengthen the day. Women weavers walk out and the town backs them. It is usually called the first factory strike in the United States. The machine age is a generation old, and people are pushing back."
+    },
+    {
+     "d": "Two names",
+     "h": "Father or traitor",
+     "t": "President Andrew Jackson is said to have called Slater the father of American manufactures. Back in Belper they called him Slater the Traitor. He died rich in 1835. America, built partly on copied technology, now complains when others copy it."
+    },
+    {
+     "d": "The lesson",
+     "h": "Know-how walks on two legs",
+     "t": "Brown had the machines and failed. Slater had only knowledge and succeeded. Drawings hold part of a process, and people hold the rest. When an experienced operator leaves a plant, what walks out of the gate with them?"
+    }
+   ],
+   "year": "1789",
+   "g": "biz",
+   "n": 1
+  },
+  {
+   "id": "saladoil",
+   "title": "The great salad oil swindle",
+   "sub": "Water in the tanks, and the bargain that made Warren Buffett",
+   "tint": "sport",
+   "src": "TIME magazine archive; Fortune; MoneyWeek",
+   "cards": [
+    {
+     "d": "1950s",
+     "h": "The butcher from the Bronx",
+     "t": "Tino De Angelis sells meat and has a record of cheating, including on a school lunch programme. He moves into vegetable oil in Bayonne, New Jersey. The US is shipping surplus food abroad and there is money to be made."
+    },
+    {
+     "d": "The need",
+     "h": "He wants cash, not oil",
+     "t": "Tino needs loans to grow. Banks will lend against oil in storage, if somebody trustworthy confirms that the oil is there. That somebody turns out to be American Express, which has a small side business in warehouse receipts."
+    },
+    {
+     "d": "How it works",
+     "h": "A receipt is as good as money",
+     "t": "American Express inspects the tanks and signs a paper saying how much oil is inside. Tino takes the paper to a lender and gets cash. The lender never looks in the tank. They trust the name on the receipt."
+    },
+    {
+     "d": "The trick",
+     "h": "Oil floats",
+     "t": "He fills tanks with water and leaves a layer of oil on top. Inspectors dip a stick from above and it comes up oily. Some tanks have a special pipe with real oil just under the opening. He also pumps the same oil from tank to tank ahead of the inspectors."
+    },
+    {
+     "d": "The inspectors",
+     "h": "Friendly faces",
+     "t": "The people checking the tanks are mostly local men who know Tino. He is generous, he hires their relatives, and he calls out the tank readings himself. They write down what he says. Nobody is rewarded for asking more."
+    },
+    {
+     "d": "1960",
+     "h": "A voice on the phone",
+     "t": "An unknown caller tells American Express that there is water in the tanks and names one. The company checks and finds some water. Tino blames a broken pipe. He is the unit's most profitable customer, and the matter is dropped."
+    },
+    {
+     "d": "1963",
+     "h": "The impossible number",
+     "t": "Tino now tries to corner the market, betting borrowed money that oil prices will rise. On paper he holds more vegetable oil than the government says exists in the whole country. The figures are public. No one puts them side by side."
+    },
+    {
+     "d": "November 1963",
+     "h": "The tap is opened",
+     "t": "Prices drop, his bets collapse and his company goes bankrupt on 19 November. When lenders come for their oil, they open the tanks. Water runs out, and keeps running. Around 150 million dollars or more of oil was never there."
+    },
+    {
+     "d": "22 November 1963",
+     "h": "The day it got buried",
+     "t": "Two brokers that lent to him are failing and Wall Street is trying to rescue one of them. Then news arrives that President Kennedy has been shot. The biggest fraud of its time slips to the back pages."
+    },
+    {
+     "d": "Winter 1963-64",
+     "h": "American Express in trouble",
+     "t": "The share price falls by about half, because nobody knows what it owes. It could have argued that its small subsidiary was responsible. Its boss, Howard Clark, chooses to help pay. The company's name is its real product."
+    },
+    {
+     "d": "1964",
+     "h": "A young man in Omaha",
+     "t": "Warren Buffett, 33, sits near the till in a steakhouse and watches. People are still using their American Express cards. The scandal hurt the balance sheet, not the habit. His fund puts about 20 million dollars into 5 percent of the company."
+    },
+    {
+     "d": "The lesson",
+     "h": "Go and look",
+     "t": "Tino got seven years in prison. Buffett got one of the best deals of his life. Both stories turn on one act: checking the real thing. One group trusted a paper, and one man went to see. In stock audits and in investing, go to the gemba."
+    }
+   ],
+   "year": "1963",
+   "g": "biz",
+   "n": 1
+  },
+  {
+   "id": "diamond",
+   "title": "How diamonds became forever",
+   "sub": "The tradition that an ad agency invented",
+   "tint": "mkt",
+   "src": "National Geographic; Sotheby's; Museum of Fine Arts, Boston; Al Jazeera; Encyclopedia.com",
+   "cards": [
+    {
+     "d": "Before 1870",
+     "h": "Truly rare",
+     "t": "For most of history diamonds come from a few riverbeds in India, including Golconda, and later Brazil. The whole world finds only a small amount each year. They belong to kings. An ordinary person may never see one."
+    },
+    {
+     "d": "1867-1871",
+     "h": "Too many diamonds",
+     "t": "Children playing by a South African river pick up a shiny stone. Soon thousands of men are digging at Kimberley, leaving a hole you can still visit. Diamonds come out by the ton. That is a disaster, because a diamond is worth a lot only if it is rare."
+    },
+    {
+     "d": "1888",
+     "h": "One man buys the mines",
+     "t": "Cecil Rhodes began by renting water pumps to miners. He buys claim after claim until his company, De Beers, controls nearly all of them. Now it can decide how many diamonds the world sees each year."
+    },
+    {
+     "d": "The system",
+     "h": "Rare on purpose",
+     "t": "De Beers buys up supply, stores it and releases just enough. Selected buyers are invited to view a box of stones at a fixed price: take it or leave it. Refuse, and you may not be asked again. For decades it controls up to 90 percent of the trade."
+    },
+    {
+     "d": "1938",
+     "h": "Supply is solved, demand is not",
+     "t": "The Depression has crushed sales, and in Europe war is coming. In America, few brides get a diamond, and the stones are small. De Beers hires the ad agency N. W. Ayer in 1938 with an odd problem: the law stops it from selling directly in the US."
+    },
+    {
+     "d": "The insight",
+     "h": "Do not sell the stone",
+     "t": "Surveys say people would rather have a washing machine or a car. So the agency does not advertise a brand or a price. It sets out to make a diamond ring feel like something you must do if you are in love."
+    },
+    {
+     "d": "1940s",
+     "h": "Stories, not ads",
+     "t": "Film stars are lent diamonds. Newspapers get stories about the size of celebrity rings. Speakers visit schools to talk to girls about engagement rings. Sales in the US rise by more than half in about three years."
+    },
+    {
+     "d": "1947",
+     "h": "Four words at the end of the day",
+     "t": "Copywriter Frances Gerety is tired and has forgotten the line for the bottom of the ad. She scribbles \"A diamond is forever\". Her colleagues are not impressed. Some say it is bad grammar. It becomes one of the most famous slogans ever."
+    },
+    {
+     "d": "What it really does",
+     "h": "The hidden job of \"forever\"",
+     "t": "It is romantic, and it is also practical. If a diamond is forever, you never sell it. That keeps millions of used stones off the market. Try to resell a ring and you learn how much of the price was the story."
+    },
+    {
+     "d": "1967-1981",
+     "h": "It works in Japan too",
+     "t": "Japan has no such custom, and in 1967 fewer than 5 in 100 brides get a diamond ring. Ads show modern couples in Western settings. By 1981 it is about 60 in 100. A tradition has been built in 14 years."
+    },
+    {
+     "d": "Today",
+     "h": "The spell weakens",
+     "t": "New mines in Russia, Australia and Canada broke the monopoly. Now laboratories can grow real diamonds at a small part of the price. If a stone can be made in weeks, what exactly were people paying for?"
+    },
+    {
+     "d": "The lesson",
+     "h": "They sold a meaning",
+     "t": "De Beers controlled supply, but its best asset was an idea in people's heads. In India, gold carries meaning and also resale value. So which of the two is an Indian jeweller really selling?"
+    }
+   ],
+   "year": "1947",
+   "g": "biz",
+   "n": 1
+  },
+  {
    "id": "toyota",
    "title": "How Toyota cracked America",
    "sub": "From an embarrassing flop to the best-selling car in the country",
@@ -73,7 +361,527 @@
      "t": "Toyota failed first, listened, and came back with a product made for the customer in front of it. When luck arrived in 1973, its cars and factories were ready. If you ever get a market entry case, this is the story to remember."
     }
    ],
-   "year": "1957"
+   "year": "1957",
+   "g": "biz"
+  },
+  {
+   "id": "leonardo",
+   "title": "Leonardo's unbuilt world",
+   "sub": "The genius who hardly finished anything",
+   "tint": "mkt",
+   "src": "National Geographic; History Hit; Google Arts & Culture",
+   "cards": [
+    {
+     "d": "1452",
+     "h": "Born outside the rules",
+     "t": "Leonardo is born near the town of Vinci to a notary and a peasant girl who are not married. So he cannot follow his father's profession, and gets little formal schooling. He later calls himself a man without letters. He learns by looking."
+    },
+    {
+     "d": "About 1482",
+     "h": "The strangest job application",
+     "t": "He writes to the ruler of Milan asking for work. He lists what he can do: bridges, cannons, armoured vehicles, ways to break a siege. Only near the end does he mention that he can also paint. He knows what the customer needs."
+    },
+    {
+     "d": "The notebooks",
+     "h": "Written backwards",
+     "t": "He fills page after page, from right to left in mirror writing. It may have been secrecy. More likely he was left-handed and did not want to smudge the ink. Around 7,000 pages survive, with shopping lists beside flying machines."
+    },
+    {
+     "d": "The horse",
+     "h": "70 tons of bronze",
+     "t": "Milan orders the largest bronze horse ever made. He spends years on it and builds a huge clay model. Then war comes, and the bronze is taken to make cannons. French soldiers use the clay horse for target practice."
+    },
+    {
+     "d": "The tank",
+     "h": "A mistake on purpose?",
+     "t": "He draws a round armoured car with guns on all sides. As drawn, the gears would make the front and back wheels turn against each other. Some think he hid the error so nobody could steal the design. Or it was just a mistake."
+    },
+    {
+     "d": "Flight",
+     "h": "He watches birds for years",
+     "t": "He is obsessed with flying. He draws wings that flap, and a screw that would bore up into the air. Human muscles are far too weak for it. Later he studies how birds glide without flapping, which is much closer to the truth."
+    },
+    {
+     "d": "2000",
+     "h": "The parachute works",
+     "t": "He sketched a pyramid-shaped parachute of cloth and wood. Experts said it would never work. In 2000 a British skydiver, Adrian Nicholas, builds one and jumps from a balloon at 10,000 feet. It carries him down smoothly for five minutes."
+    },
+    {
+     "d": "1502",
+     "h": "A bridge for the Sultan",
+     "t": "The Ottoman ruler wants a bridge in Istanbul. Leonardo offers a single flat arch, far longer than any bridge of the time. It is never built. In 2019 MIT engineers test a scale model with no glue or mortar. It stands."
+    },
+    {
+     "d": "The body",
+     "h": "Inside the heart",
+     "t": "He cuts open more than 30 bodies and draws what he sees. He works out that swirling blood helps a heart valve close. Doctors confirm it in the 20th century. He never publishes, so medicine has to discover it all again."
+    },
+    {
+     "d": "1519",
+     "h": "So much left undone",
+     "t": "He dies in France, a guest of the king. He leaves fewer than 20 paintings and a mountain of paper. The pages are scattered, sold and lost for centuries. His inventions change almost nothing in his own time, since hardly anyone knows about them."
+    },
+    {
+     "d": "1994",
+     "h": "The most expensive notebook",
+     "t": "Bill Gates buys one of the notebooks, mostly about water, for about 30.8 million dollars. Leonardo asks in it why the sky is blue, and why there are sea shells on top of mountains. He answers the second one correctly."
+    },
+    {
+     "d": "The lesson",
+     "h": "Curiosity and shipping",
+     "t": "His gift was refusing to separate art, science and machines. His weakness was not finishing or sharing. An idea in a drawer has the same effect as no idea. Be as curious as Leonardo, and then ship it."
+    }
+   ],
+   "year": "1452",
+   "g": "idea",
+   "n": 1
+  },
+  {
+   "id": "einstein",
+   "title": "The clerk who bent time",
+   "sub": "Relativity, told as a story, with no equations",
+   "tint": "world",
+   "src": "History.com; Princeton University Press; National Academies Press",
+   "cards": [
+    {
+     "d": "1905",
+     "h": "Desk job in Bern",
+     "t": "Albert Einstein is 26 and checks patent applications in Switzerland. No university would give him a post. He does his office work quickly and thinks about light. In this one year he publishes four papers, and each of them changes physics."
+    },
+    {
+     "d": "The puzzle",
+     "h": "Light never plays fair",
+     "t": "Throw a ball forward from a moving train and it goes faster. So should light from the train's lamp. But experiments keep finding that light always has the same speed, however you move. Everybody thinks the experiments must be missing something."
+    },
+    {
+     "d": "The leap",
+     "h": "What if light is right?",
+     "t": "Einstein accepts it. If the speed of light never changes, something else has to give. Speed is distance divided by time. So distance and time must be the things that change. Nobody had dared to say that time is not the same for everyone."
+    },
+    {
+     "d": "Try it",
+     "h": "A clock made of light",
+     "t": "Picture light bouncing straight up and down between two mirrors on a train. From the platform, the train moves, so you see the light travel a longer, slanted path. Same speed, longer path, so each tick takes longer. The moving clock runs slow."
+    },
+    {
+     "d": "So what",
+     "h": "It is not a trick",
+     "t": "It is not only the clock. Everything on the train slows down, including your heartbeat. You would not notice, because your thoughts slow too. At train speed the effect is far too small to feel. Near the speed of light it is enormous."
+    },
+    {
+     "d": "1907",
+     "h": "His happiest thought",
+     "t": "Sitting in the patent office, he imagines a man falling from a roof. While he falls, he does not feel his own weight. Einstein later calls it the happiest thought of his life. If falling cancels gravity, then gravity may not be a force at all."
+    },
+    {
+     "d": "The picture",
+     "h": "A ball on a stretched sheet",
+     "t": "Put a heavy ball on a stretched sheet and it sags. Roll a marble past and its path curves. Nothing pulls the marble; the surface is bent. In the same way, the Sun bends space and time, and the Earth follows the curve."
+    },
+    {
+     "d": "1912-1914",
+     "h": "Stuck, then lucky",
+     "t": "The maths is beyond him, so he asks his old classmate Marcel Grossmann for help. In 1914 a team goes to Crimea to test his idea during an eclipse, but war breaks out and they are arrested. It is good luck: his prediction then was wrong."
+    },
+    {
+     "d": "November 1915",
+     "h": "The race",
+     "t": "The great mathematician David Hilbert is chasing the same equations. Einstein works until he is ill. His new version explains a tiny oddity in Mercury's orbit that had puzzled astronomers for decades. He says he could not work for days from joy."
+    },
+    {
+     "d": "29 May 1919",
+     "h": "An eclipse decides",
+     "t": "If the Sun bends space, stars near its edge should look slightly out of place. You can check only in an eclipse. British astronomers sail to Brazil and an island off Africa. It is cloudy, then it clears. The stars have moved, as he said."
+    },
+    {
+     "d": "November 1919",
+     "h": "Famous overnight",
+     "t": "A year after a terrible war, a British team has proved a German-born scientist right. Newspapers everywhere run the story. Hardly anyone understands it, and everyone loves it. The patent clerk becomes the most famous scientist alive."
+    },
+    {
+     "d": "Today",
+     "h": "It is in your phone",
+     "t": "GPS satellites move fast and sit in weaker gravity, so their clocks gain about 38 millionths of a second a day. Without correcting for it, your map would drift by around 10 km daily. Each time you book a cab, you use Einstein."
+    },
+    {
+     "d": "The lesson",
+     "h": "Question the thing nobody questions",
+     "t": "Others had the same data and most of the maths. He was the one ready to drop a belief so obvious that no one had noticed it was a belief. When a problem will not move, look for the assumption that everyone shares."
+    }
+   ],
+   "year": "1905",
+   "g": "idea",
+   "n": 1
+  },
+  {
+   "id": "haber",
+   "title": "The man who made bread from air",
+   "sub": "He fed billions. He also invented gas warfare.",
+   "tint": "ai",
+   "src": "Science History Institute; Smithsonian magazine; Karlsruhe Institute of Technology",
+   "cards": [
+    {
+     "d": "1898",
+     "h": "The world is running out",
+     "t": "British scientist William Crookes gives a warning: within decades there will not be enough wheat. Crops need nitrogen, and the best source is natural nitrate from the deserts of Chile. When that runs out, millions will starve."
+    },
+    {
+     "d": "The puzzle",
+     "h": "Surrounded by it",
+     "t": "Air is almost four fifths nitrogen. The trouble is that its atoms hold each other in one of the strongest bonds in nature, so plants cannot use it. We are swimming in food for crops that they cannot eat. Whoever breaks that bond changes history."
+    },
+    {
+     "d": "1909",
+     "h": "Drops of ammonia",
+     "t": "Fritz Haber, a German chemist, pushes nitrogen and hydrogen together under huge pressure and heat over a rare metal. In the summer of 1909 he shows it to the company BASF. Slowly, ammonia drips out. Ammonia means fertiliser."
+    },
+    {
+     "d": "1909-1913",
+     "h": "From a table to a factory",
+     "t": "A working experiment is not a factory. Engineer Carl Bosch must build steel vessels that do not burst, and find a cheap catalyst. His team runs thousands of tests and settles on treated iron. The plant at Oppau opens in 1913."
+    },
+    {
+     "d": "1914",
+     "h": "The same pipe makes bombs",
+     "t": "War begins and Britain's navy cuts Germany off from Chile. Nitrate is needed for explosives as well as fertiliser. Haber's process fills the gap. Without it, many historians think Germany would have run short of ammunition early in the war."
+    },
+    {
+     "d": "22 April 1915",
+     "h": "A green cloud at Ypres",
+     "t": "Haber believes science should serve the nation. He leads the work on poison gas and goes to the front himself. That evening a cloud of chlorine rolls over the French lines. Thousands are hurt or killed. A new kind of war has started."
+    },
+    {
+     "d": "May 1915",
+     "h": "At home",
+     "t": "His wife Clara was one of the first women in Germany with a doctorate in chemistry. She is said to have called his work a perversion of science. She dies days after the attack. Haber leaves for the eastern front almost at once."
+    },
+    {
+     "d": "1919",
+     "h": "A Nobel Prize and an uproar",
+     "t": "Haber receives the Nobel Prize in Chemistry for 1918, for ammonia. Scientists from other countries are outraged that it goes to the father of gas warfare. Both facts about him are true. Nobody knows what to do with that."
+    },
+    {
+     "d": "1920s",
+     "h": "Gold from the sea",
+     "t": "Germany owes huge war payments. Haber has an idea to pay them: collect the gold dissolved in seawater. He spends years on it, even sailing with a hidden laboratory. There is far less gold than people thought. The plan fails."
+    },
+    {
+     "d": "1933",
+     "h": "Not German enough",
+     "t": "The Nazis order Jewish scientists out. Haber was born Jewish and had converted long before. He had given his country food, weapons and his name. He resigns rather than dismiss his staff, leaves Germany and dies in Switzerland in 1934."
+    },
+    {
+     "d": "Afterwards",
+     "h": "The darkest turn",
+     "t": "In the 1920s his institute had worked on a pesticide gas. Years after his death the Nazis used a version of it, Zyklon B, to murder people in the camps. Members of his own wider family were among those killed."
+    },
+    {
+     "d": "Today",
+     "h": "Half of us",
+     "t": "His process feeds about half the people alive. It also uses a lot of energy, and fertiliser run-off harms rivers. Was he good or bad? It may be the wrong question. The same tool did both, and people chose. Think of that when you read about AI."
+    }
+   ],
+   "year": "1909",
+   "g": "idea",
+   "n": 1
+  },
+  {
+   "id": "airlift",
+   "title": "The city fed by air",
+   "sub": "Two million people, no roads, and a general who hated heroes",
+   "tint": "world",
+   "src": "Smithsonian National Air and Space Museum; Allied Museum Berlin; PBS American Experience",
+   "cards": [
+    {
+     "d": "June 1948",
+     "h": "A city on an island",
+     "t": "After the war Berlin is split between the winners, but it lies deep inside the Soviet zone. The West brings in a new currency. On 24 June Stalin shuts every road, railway and canal into West Berlin. About 2 million people have food for a few weeks."
+    },
+    {
+     "d": "The choice",
+     "h": "Leave, fight or fly",
+     "t": "Pulling out means losing the city. Sending tanks could start a new world war. The third option looks silly: supply a whole city by air. Nobody has ever done it. Stalin is happy to wait for them to fail."
+    },
+    {
+     "d": "The maths",
+     "h": "Thousands of tons a day",
+     "t": "Planners work out what the city needs simply to survive: about 3,475 tons every day. Most of it is not food but coal. The first planes carry around three tons each. The numbers do not work."
+    },
+    {
+     "d": "July 1948",
+     "h": "Brave and chaotic",
+     "t": "Pilots fly all hours and land when they can. Planes circle and queue. Crews go off to look for coffee and gossip about the weather. It makes wonderful newspaper stories. It is also far short of what the city needs."
+    },
+    {
+     "d": "13 August 1948",
+     "h": "Black Friday",
+     "t": "In thick cloud, one plane crashes and burns at the runway and others burst tyres trying to avoid it. More aircraft stack up in the sky above, blind. General William Tunner is in one of them. He has just taken charge, and he is furious."
+    },
+    {
+     "d": "Tunner's rules",
+     "h": "Make it boring",
+     "t": "He wants a steady beat, not heroes. Every plane flies the same path at the same speed, a few minutes apart. You get one try at landing. Miss it, and you fly home with your full load and rejoin the line. No more circling."
+    },
+    {
+     "d": "On the ground",
+     "h": "Nobody leaves the plane",
+     "t": "Crews must stay by their aircraft. A van brings the weather report, and another brings snacks. German workers unload ten tons of coal in minutes. The time on the ground falls to about half an hour. It is a pit stop."
+    },
+    {
+     "d": "Autumn 1948",
+     "h": "One type of plane",
+     "t": "Small planes slow down the line, so he moves to the larger C-54 with the same speed, the same parts and the same training. Berliners, many of them women, build a new airfield at Tegel in about three months, using rubble from bombed streets."
+    },
+    {
+     "d": "The candy pilot",
+     "h": "Chocolate from the sky",
+     "t": "Pilot Gail Halvorsen promises some children at the fence that he will drop sweets, and will wiggle his wings so they know him. He ties them to handkerchief parachutes. He expects to be punished. Instead the whole airlift joins in."
+    },
+    {
+     "d": "16-17 April 1949",
+     "h": "The Easter Parade",
+     "t": "Tunner stages a contest to beat every record. In 24 hours, 1,398 flights bring in nearly 13,000 tons. That is about one plane a minute, all day and night. After this, more arrives by air than had once come by rail."
+    },
+    {
+     "d": "12 May 1949",
+     "h": "Stalin gives up",
+     "t": "The blockade is hurting him more than Berlin. Just after midnight the barriers go up and the lights come on. In all, about 278,000 flights carry 2.3 million tons, two thirds of it coal. More than 100 people have died doing it."
+    },
+    {
+     "d": "The lesson",
+     "h": "Rhythm beats effort",
+     "t": "The planes did not get much faster. Tunner cut variation, protected the runway and kept the flow even. The runway was his bottleneck, and one missed landing could not be allowed to block it. This is takt time with propellers."
+    }
+   ],
+   "year": "1948",
+   "g": "hist",
+   "n": 1
+  },
+  {
+   "id": "bombay",
+   "title": "The day it rained gold on Bombay",
+   "sub": "A ship, a fire and a secret the city was not told",
+   "tint": "india",
+   "src": "UK National Archives; Live History India; Scroll.in",
+   "cards": [
+    {
+     "d": "February 1944",
+     "h": "A strange cargo",
+     "t": "The Fort Stikine leaves Britain for Bombay in the middle of the war. On board are fighter planes, about 1,400 tons of explosives, and 31 crates of gold bars worth around 890,000 pounds, sent to steady the rupee."
+    },
+    {
+     "d": "30 March 1944",
+     "h": "Karachi makes it worse",
+     "t": "Some cargo comes off at Karachi, and the space is filled with 8,700 bales of cotton, along with oil, timber, sulphur and fish manure. Cotton burns easily. Some is packed right below explosives. The captain protests. It is wartime, and space is precious."
+    },
+    {
+     "d": "12 April 1944",
+     "h": "No red flag",
+     "t": "The ship docks at Victoria Dock in Bombay. A ship carrying explosives should fly a red flag. It does not, since that would tell the enemy what is inside. The dangerous cargo should come off first. For two days it does not."
+    },
+    {
+     "d": "14 April, after lunch",
+     "h": "Smoke",
+     "t": "Around 2 in the afternoon workers notice smoke rising from a hold. The crew and the fire brigade start pumping water. Nobody can find the heart of the fire. Hundreds of tons of water go in, and the cotton floats up, still burning, towards the explosives."
+    },
+    {
+     "d": "3 pm",
+     "h": "Nobody decides",
+     "t": "They could sink the ship where it lies, or tow it out to sea. Several officers are present, from the army, the docks and the fire brigade. Each has a view, and nobody has clear authority. The side of the ship begins to glow with heat."
+    },
+    {
+     "d": "4:06 pm",
+     "h": "The first blast",
+     "t": "The Fort Stikine blows up. A wave of water and metal sweeps the dock, and a ship of about 4,000 tons is thrown onto the land. Windows break far across the city. Instruments in Shimla, 1,700 km away, record it as an earthquake."
+    },
+    {
+     "d": "Minutes later",
+     "h": "The second blast",
+     "t": "A larger explosion follows. Burning cotton falls from the sky onto roofs, wooden houses and warehouses. Fires join up along the eastern side of the city. And among the burning pieces, gold bars are coming down."
+    },
+    {
+     "d": "The gold",
+     "h": "A bar through the roof",
+     "t": "A 12 kg gold bar is found about a mile away. By most accounts another crashes into the flat of a retired Parsi man, who hands it back. Bars were still being found during dredging decades later."
+    },
+    {
+     "d": "The cost",
+     "h": "A city in shock",
+     "t": "Somewhere between 800 and 1,300 people die, among them 66 firemen. About 13 ships are lost. More than 50,000 tons of grain burn, only months after the Bengal famine. Tens of thousands lose their homes."
+    },
+    {
+     "d": "The silence",
+     "h": "The enemy tells the news",
+     "t": "Censors stop the papers from explaining what has happened, and people suspect a Japanese attack. The world hears first from a Japanese-controlled radio station in Saigon. Indian papers can report it properly only weeks later."
+    },
+    {
+     "d": "Afterwards",
+     "h": "Digging out the docks",
+     "t": "Thousands of soldiers and workers clear about a million tons of debris. The docks are working again in around seven months. Every year 14 April is marked as Fire Service Day across India. Most people do not know why that date."
+    },
+    {
+     "d": "The lesson",
+     "h": "A chain of small choices",
+     "t": "No single mistake did this. Cotton beside explosives, no flag, slow unloading, no one in charge. Each looked acceptable on the day. Safety people call it the Swiss cheese model: disaster comes when the holes line up. If you live in Mumbai, the docks are still there."
+    }
+   ],
+   "year": "1944",
+   "g": "hist",
+   "n": 1
+  },
+  {
+   "id": "nanjing",
+   "title": "Nanjing, and those who stayed",
+   "sub": "A hard story, and the people who refused to leave",
+   "tint": "sport",
+   "src": "USC Shoah Foundation; Kupferberg Holocaust Center, CUNY; Princeton University; Women's Media Center",
+   "cards": [
+    {
+     "d": "Before you read",
+     "h": "This one is heavy",
+     "t": "It is about mass killing and violence against civilians. It is told here without graphic detail. It is worth knowing, because it still shapes how China and Japan see each other, and because of what a few people did in the middle of it."
+    },
+    {
+     "d": "Summer 1937",
+     "h": "War in China",
+     "t": "Japan has already taken Manchuria. In July 1937 a clash near Beijing grows into full war. Japan expects a quick win. Instead the battle for Shanghai lasts three months and costs both sides terribly. Its army turns inland, angry and exhausted."
+    },
+    {
+     "d": "November 1937",
+     "h": "The capital empties",
+     "t": "Nanjing is China's capital. As the army comes closer, the government moves inland, and those with money follow. Hundreds of thousands of people cannot leave. They are poor, or old, or have nowhere to go."
+    },
+    {
+     "d": "22 November 1937",
+     "h": "A few foreigners stay",
+     "t": "A small group of teachers, doctors, missionaries and businessmen could go home. They stay, and mark out a safety zone in the city for civilians. They elect as chairman a German, John Rabe, who runs the local Siemens office."
+    },
+    {
+     "d": "The odd hero",
+     "h": "A Nazi with an armband",
+     "t": "Rabe is a member of the Nazi party, and Germany is friendly with Japan. So he uses it. He waves his armband at soldiers to make them back off, and shelters people in his garden under a huge swastika flag. More than 600 live on his property."
+    },
+    {
+     "d": "13 December 1937",
+     "h": "The city falls",
+     "t": "Chinese commanders leave late and the defence collapses. Japanese troops enter. For about six weeks, prisoners and civilians are killed in large numbers. An estimated 20,000 or more women are raped. Homes and shops are looted and burned."
+    },
+    {
+     "d": "Ginling College",
+     "h": "The woman at the gate",
+     "t": "Minnie Vautrin, an American teacher, runs a women's college. She opens it to women and children, and as many as 10,000 crowd in. Day after day she goes to the gate to turn soldiers away. She writes it all down in her diary."
+    },
+    {
+     "d": "The zone",
+     "h": "200,000 people or more",
+     "t": "The zone is not safe, and soldiers often break in. But its members walk the streets, protest, and write reports every day. Around 200,000 to 250,000 people shelter there, and many survive because of it."
+    },
+    {
+     "d": "1938",
+     "h": "Nobody wants to hear",
+     "t": "Rabe goes home and tells Germans what he saw. He writes to Hitler. The secret police question him and order him to be silent. After the war he is poor and hungry in Berlin. People in Nanjing hear of it, collect money and send him food."
+    },
+    {
+     "d": "1946-1948",
+     "h": "Judgement",
+     "t": "A tribunal in Tokyo finds that more than 200,000 people were killed. The commander, Iwane Matsui, is hanged. Prince Asaka, the emperor's uncle by marriage and a senior officer there, is never charged. The Allies have decided to protect the imperial family."
+    },
+    {
+     "d": "The number",
+     "h": "Why it is still argued",
+     "t": "China's official figure is 300,000. Many historians say between 100,000 and 200,000 or more, depending on the area and dates counted. A few in Japan deny it. Serious historians, in Japan too, do not. The number is debated; the crime is not."
+    },
+    {
+     "d": "Today",
+     "h": "Diaries in a drawer",
+     "t": "Rabe's diaries became widely known only in the 1990s. In China, 13 December is now a national memorial day. When you see tension between China and Japan in the news, part of it goes back to these six weeks."
+    },
+    {
+     "d": "Something to think about",
+     "h": "Writing it down",
+     "t": "The safety zone had no soldiers and no weapons. It had people who stayed, who protested, and who kept records. Those diaries are a big reason that denial fails. Sometimes the most useful thing a witness can do is take notes."
+    }
+   ],
+   "year": "1937",
+   "g": "hist",
+   "n": 1
+  },
+  {
+   "id": "tiananmen",
+   "title": "Seven weeks in Tiananmen",
+   "sub": "The spring that China does not talk about",
+   "tint": "india",
+   "src": "PBS Frontline; US National Security Archive; National Geographic; Rappler/AFP",
+   "cards": [
+    {
+     "d": "1980s",
+     "h": "Richer, and restless",
+     "t": "After Mao, Deng Xiaoping opens China's economy. Life gets better, but prices jump and officials get rich from their connections. Students have more books and more ideas. The economy has been opened up, and the politics has not."
+    },
+    {
+     "d": "15 April 1989",
+     "h": "A funeral starts it",
+     "t": "Hu Yaobang, a leader who had been pushed out for being soft on students, dies of a heart attack. Students gather in Tiananmen Square to mourn him. Mourning is hard to ban. Within days it becomes a list of demands."
+    },
+    {
+     "d": "What they want",
+     "h": "Not one thing",
+     "t": "They ask for talks, a free press and an end to corruption. Most are not trying to bring down the government. They sing patriotic songs. Workers join them, worried about prices and jobs. The crowd is wide, and it does not have one plan."
+    },
+    {
+     "d": "26 April 1989",
+     "h": "One newspaper article",
+     "t": "The main party paper calls the protest \"turmoil\", a word from the worst years under Mao. It is meant to frighten people. It makes them furious instead. The next day huge crowds march past the police lines. Both sides now find it hard to step back."
+    },
+    {
+     "d": "13 May 1989",
+     "h": "The hunger strike",
+     "t": "Students stop eating, two days before Soviet leader Mikhail Gorbachev visits. The world's cameras are in Beijing for him. The government has to move his welcome away from the square. Leaders feel humiliated, and the city turns out to support the students."
+    },
+    {
+     "d": "19 May 1989",
+     "h": "\"We came too late\"",
+     "t": "Party chief Zhao Ziyang wants to talk. Before dawn he goes to the square with a megaphone and asks the students, close to tears, to look after themselves. It is his last public appearance. He spends the rest of his life under house arrest."
+    },
+    {
+     "d": "20 May 1989",
+     "h": "The city blocks the army",
+     "t": "Martial law is declared. Troops drive in, and ordinary people fill the roads, surround the trucks and bring the soldiers food and water. They explain, they argue, and the army pulls back. For two weeks it looks as if people have won."
+    },
+    {
+     "d": "30 May 1989",
+     "h": "A statue in the square",
+     "t": "The crowd is thinning and the leaders disagree about going home. Art students put up a white statue about ten metres high, the Goddess of Democracy, facing Mao's portrait. It brings people back. It stands for five days."
+    },
+    {
+     "d": "3-4 June 1989",
+     "h": "The night",
+     "t": "Troops come again, this time with orders to clear the square whatever happens. They fire on crowds blocking the roads. Most of the dead fall in the streets to the west, not in the square itself. Before dawn, the last students are allowed to walk out."
+    },
+    {
+     "d": "5 June 1989",
+     "h": "One man, two bags",
+     "t": "A column of tanks rolls down the avenue. A man in a white shirt, carrying what look like shopping bags, steps in front. The first tank swerves and he moves with it. It does not run him over. Nobody knows who he was, or what happened to him."
+    },
+    {
+     "d": "The count",
+     "h": "The missing number",
+     "t": "There is no full official count. Estimates run from several hundred to a few thousand. Many are arrested, and some are executed. A group of parents, the Tiananmen Mothers, has spent decades asking for the names of the dead."
+    },
+    {
+     "d": "Afterwards",
+     "h": "The unspoken deal",
+     "t": "In 1992 Deng pushes economic reform harder than ever. Many people see a bargain in it: you may get rich, but leave politics alone. China's great boom follows. The factories that changed world supply chains grew in those years."
+    },
+    {
+     "d": "Today",
+     "h": "Forgotten on purpose",
+     "t": "In China the date is censored online, along with hints such as \"May 35th\". Many young people there have never seen the tank photo. Hong Kong held a candlelight vigil each year until 2020. It is worth asking who decides what a country remembers."
+    }
+   ],
+   "year": "1989",
+   "g": "hist",
+   "n": 1
   },
   {
    "id": "oil",
@@ -143,7 +951,8 @@
      "t": "Rich importers create the International Energy Agency. America builds an emergency oil reserve and sets fuel economy rules. France bets on nuclear power. And small Japanese cars suddenly look brilliant, which is where the Toyota story picks up."
     }
    ],
-   "year": "1973"
+   "year": "1973",
+   "g": "hist"
   },
   {
    "id": "ww1",
@@ -213,7 +1022,8 @@
      "t": "The war spreads to the Middle East, Africa and Asia. More than a million Indian soldiers serve overseas. Around 9 to 10 million soldiers die in all, and four empires collapse. The peace that follows leaves many Germans bitter. One of them is a corporal named Adolf Hitler."
     }
    ],
-   "year": "1914"
+   "year": "1914",
+   "g": "hist"
   },
   {
    "id": "hitler",
@@ -288,7 +1098,8 @@
      "t": "He needed a lost war, an economic collapse, a divided opposition and powerful men who thought they could use him. Remove one and history may look different. What came next was a world war and the murder of six million Jews."
     }
    ],
-   "year": "1933"
+   "year": "1933",
+   "g": "hist"
   },
   {
    "id": "ww2",
@@ -363,7 +1174,8 @@
      "t": "In spring 1940 Germany turns west, and France falls in six weeks. In 1941 Hitler attacks the Soviet Union and Japan bombs Pearl Harbor. By 1945 roughly 60 million people or more are dead. The fall of France has its own story here."
     }
    ],
-   "year": "1939"
+   "year": "1939",
+   "g": "hist"
   },
   {
    "id": "france",
@@ -438,7 +1250,8 @@
      "t": "France was not lazy or cowardly. Tens of thousands of its soldiers died in those weeks. It had built a superb answer to the war of 1914. Its rival changed the question. That happens to companies too."
     }
    ],
-   "year": "1940"
+   "year": "1940",
+   "g": "hist"
   },
   {
    "id": "jamestown",
@@ -513,7 +1326,8 @@
      "t": "John Rolfe grows a sweeter tobacco that London loves, and the colony finally makes money. He marries Pocahontas, daughter of the Powhatan leader. In 1619 Virginia holds its first elected assembly. In the same summer, the first enslaved Africans arrive. Both would shape America."
     }
    ],
-   "year": "1607"
+   "year": "1607",
+   "g": "hist"
   },
   {
    "id": "colonies",
@@ -588,7 +1402,8 @@
      "t": "Napoleon plans an empire in America, but a revolt of enslaved people in Haiti destroys his army, and he needs money to fight Britain. He sells the vast Louisiana territory for 15 million dollars. The United States roughly doubles in size."
     }
    ],
-   "year": "1776"
+   "year": "1776",
+   "g": "hist"
   },
   {
    "id": "eic",
@@ -663,7 +1478,8 @@
      "t": "Indian soldiers rebel in Meerut and the uprising spreads across north India. It is crushed with great cruelty on both sides. In 1858 the British Crown takes over. A private company had ruled much of the subcontinent for about a century."
     }
    ],
-   "year": "1757"
+   "year": "1757",
+   "g": "hist"
   }
  ]
 }

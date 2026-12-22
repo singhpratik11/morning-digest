@@ -821,6 +821,9 @@ def main():
     with open(DATA, "w", encoding="utf-8") as f:
         json.dump(editions, f, ensure_ascii=False, indent=1)
         f.write("\n")
+    # The app reads this small file first, so it opens fast; digests.json holds the older days.
+    with open(os.path.join(os.path.dirname(DATA), "latest.json"), "w", encoding="utf-8") as f:
+        json.dump(editions[:1], f, ensure_ascii=False)
     log("Wrote", DATA, "-", len(editions), "editions.")
     return 0
 

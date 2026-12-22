@@ -55,13 +55,14 @@ older than 36 hours, cards fall back to the blurbs.
 Built from the app icon: night indigo, dawn amber, white. The sun on the cover rises as you read
 Today's 10. Schibsted Grotesk for headlines and controls, Newsreader for summaries, a 4px spacing
 scale, 44px minimum tap targets, WCAG AA text contrast. Photos run edge to edge at one fixed position;
-stories without one get a colour panel. Underlined terms explain themselves on tap (`TERMS` in
+stories without one get a colour panel of the same size (36% picture, 64% text on every card).
+`data/latest.json` holds only the newest edition and loads first; `digests.json` fills in older days. Skeletons show while either loads. Underlined terms explain themselves on tap (`TERMS` in
 `index.html`) and feed the three-question quiz. Reading progress, finished days and saves live in the
 browser's localStorage, on that phone only.
 
 ## Arcade
 For when the news is done. Static content, so it costs nothing to run.
-- **Stories** (`data/arcade/stories.json`): nine history stories of 12-13 swipe cards. Each has a small scene
+- **Stories** (`data/arcade/stories.json`): twenty stories of 12-13 swipe cards; `g` is the group (biz, idea, hist) and `n: 1` marks it New. Each has a small scene
   (`ART` in `index.html`) that moves along with the story. The app remembers the card you stopped on.
 - **Glossary** (`data/arcade/glossary.json`): operations, finance, marketing and sales. Each term has a clue `q`,
   meaning `m`, formula `f` and example `e`. Practice shows the clue first. A miss returns in the same round;
