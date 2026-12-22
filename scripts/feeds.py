@@ -24,6 +24,14 @@ FEEDS = [
     ("Business & markets", "Mint",             "https://www.livemint.com/rss/markets", 2),
     ("Business & markets", "BBC Business",     "https://feeds.bbci.co.uk/news/business/rss.xml", 2),
 
+    # --- Marketing & sales (filtered by build_digest.marketing_pick: no appointments or agency wins) ---
+    ("Marketing & sales", "ET BrandEquity", "https://brandequity.economictimes.indiatimes.com/rss/marketing", 3),
+    ("Marketing & sales", "ET Retail",      "https://retail.economictimes.indiatimes.com/rss/recentstories", 3),
+    ("Marketing & sales", "afaqs",          "https://www.afaqs.com/rss", 3),
+    ("Marketing & sales", "ET BrandEquity", "https://brandequity.economictimes.indiatimes.com/rss/advertising", 2),
+    ("Marketing & sales", "Marketing Dive", "https://www.marketingdive.com/feeds/news/", 2),
+    ("Marketing & sales", "Retail Dive",    "https://www.retaildive.com/feeds/news/", 2),
+
     # --- Startups & tech ---
     ("Startups & tech", "Inc42",   "https://inc42.com/feed/", 3),
     ("Startups & tech", "Entrackr","https://entrackr.com/rss", 3),
@@ -40,13 +48,15 @@ BUCKET_ORDER = [
     ("World", 10),
     ("India", 10),
     ("Business & markets", 10),
+    ("Marketing & sales", 8),
     ("Startups & tech", 6),
     ("Sports", 6),
 ]
 
 # "Today's 10": the short edition that opens the News tab (build_digest.build_brief). It is chosen
 # once a day, from the morning stories that have full summaries, and then stays put.
-BRIEF_QUOTA = [("World", 2), ("India", 3), ("Business & markets", 3), ("Startups & tech", 1), ("Sports", 1)]
+BRIEF_QUOTA = [("World", 2), ("India", 2), ("Business & markets", 3),
+               ("Marketing & sales", 1), ("Startups & tech", 1), ("Sports", 1)]
 
 # The parallel AI deck, also free RSS. "AI" items are routed into sections by keyword
 # (build_digest.ai_section); "India AI" feeds are general tech feeds kept only when the

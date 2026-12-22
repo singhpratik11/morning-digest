@@ -28,7 +28,7 @@
     --ink:#171b2e;--ink-2:#3d4359;--ink-3:#5d6480;
     --night:#2a3360;--indigo:#4a588f;--accent:#46548c;--on-accent:#fff;--amber:#f6b04a;--on-amber:#1a2040;
     --up:#1e6b45;--down:#a83a28;
-    --t-world:#1f5fae;--t-india:#a8520a;--t-biz:#1e6b45;--t-tech:#6a45b5;--t-sport:#b3342a;--t-ai:#0f6b70;
+    --t-world:#1f5fae;--t-india:#a8520a;--t-biz:#1e6b45;--t-tech:#6a45b5;--t-mkt:#a32a68;--t-sport:#b3342a;--t-ai:#0f6b70;
     --ui:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
     --read:"Newsreader",ui-serif,"New York",Georgia,serif;
   }
@@ -37,7 +37,7 @@
     --ink:#f1f3fa;--ink-2:#cdd2e4;--ink-3:#9aa3c4;
     --night:#1c2347;--indigo:#46548c;--accent:#aab6e6;--on-accent:#12162b;
     --up:#74cf9f;--down:#f09a86;
-    --t-world:#7db1f5;--t-india:#f0a35e;--t-biz:#74cf9f;--t-tech:#b9a0f2;--t-sport:#f58f84;--t-ai:#6fd0d3;
+    --t-world:#7db1f5;--t-india:#f0a35e;--t-biz:#74cf9f;--t-tech:#b9a0f2;--t-mkt:#f294c0;--t-sport:#f58f84;--t-ai:#6fd0d3;
   }}
   *{box-sizing:border-box}
   [hidden]{display:none!important}
@@ -231,6 +231,7 @@
 
   [data-tint=world]{--tint:var(--t-world);--panel:#1f5fae}[data-tint=india]{--tint:var(--t-india);--panel:#a8520a}
   [data-tint=biz]{--tint:var(--t-biz);--panel:#1e6b45}[data-tint=tech]{--tint:var(--t-tech);--panel:#6a45b5}
+  [data-tint=mkt]{--tint:var(--t-mkt);--panel:#a32a68}
   [data-tint=sport]{--tint:var(--t-sport);--panel:#b3342a}[data-tint=ai]{--tint:var(--t-ai);--panel:#0f6b70}
 
   @media (max-height:720px){
@@ -333,6 +334,21 @@
     "M&A":["Mergers and Acquisitions","Companies combining with, or buying, other companies."],
     "ARPU":["Average Revenue Per User","How much a company earns from each customer. Watched closely in telecom."],
     "GMV":["Gross Merchandise Value","The total value of goods sold on a platform. It is not the platform's own revenue."],
+    "D2C":["Direct to Consumer","A brand that sells to customers itself, through its own site or stores, instead of through retailers."],
+    "FMCG":["Fast-Moving Consumer Goods","Everyday products that sell quickly at low prices, such as soap, snacks and drinks."],
+    "GTM":["Go-to-Market","The plan for launching a product: who it is for, at what price, through which channels, and how people hear of it."],
+    "CAC":["Customer Acquisition Cost","What a company spends on marketing and sales to win one new customer."],
+    "LTV":["Customer Lifetime Value","The total a customer is expected to bring in before they leave. It should be well above the cost of winning them."],
+    "ROAS":["Return on Ad Spend","Sales earned for every rupee spent on advertising."],
+    "CTR":["Click-Through Rate","The share of people who click an ad after seeing it."],
+    "CTV":["Connected TV","Ads and shows streamed on an internet-connected television, instead of cable or satellite."],
+    "CMO":["Chief Marketing Officer","The executive who runs a company's marketing."],
+    "SKU":["Stock Keeping Unit","One specific product version, such as a 200 ml mango juice. More of them means more choice, but more complexity."],
+    "AOV":["Average Order Value","How much a customer spends per order, on average."],
+    "quick commerce":["Quick commerce","Delivery in roughly 10 to 30 minutes from small local warehouses, as Blinkit, Instamart and Zepto do."],
+    "modern trade":["Modern trade","Sales through organised chains such as supermarkets, as opposed to kirana shops."],
+    "general trade":["General trade","Sales through small independent shops such as kiranas, reached via distributors."],
+    "omnichannel":["Omnichannel","Selling through stores, apps and websites so that they work as one experience."],
     "CCI":["Competition Commission of India","The watchdog that stops companies from abusing market power or fixing prices."],
     "IRDAI":["Insurance Regulatory and Development Authority of India","The regulator for insurance companies."],
     "ED":["Enforcement Directorate","The agency that investigates money laundering and foreign exchange violations."],
@@ -406,7 +422,7 @@
     return out;
   }
 
-  var TINTS={"World":"world","Top stories":"world","Latest headlines":"world","India":"india","Business & markets":"biz",
+  var TINTS={"World":"world","Top stories":"world","Latest headlines":"world","India":"india","Business & markets":"biz","Marketing & sales":"mkt",
     "Startups & tech":"tech","Tech & AI":"tech","Science & health":"ai","Sports":"sport"};
   function tintFor(c){return c.deck==="ipo"?"biz":c.deck==="ai"?"ai":(TINTS[c.chip]||"world");}
   function photo(u,eager){return '<img src="'+esc(u)+'" alt="" loading="'+(eager?"eager":"lazy")+'" decoding="async" referrerpolicy="no-referrer">';}

@@ -28,8 +28,10 @@ else follows for anyone who wants more.
 1. **World** - BBC World, Al Jazeera, Guardian
 2. **India** - The Hindu, Indian Express, NDTV, Hindustan Times
 3. **Business & markets** - ET, Business Standard, Mint, BBC Business
-4. **Startups & tech** - Inc42, Entrackr, ET Tech
-5. **Sports** - ESPNcricinfo, BBC Sport, The Hindu
+4. **Marketing & sales** - ET BrandEquity, ET Retail, afaqs, Marketing Dive, Retail Dive; appointments, agency
+   wins and awards are filtered out, launches, market entries and campaigns come first (`marketing_pick`)
+5. **Startups & tech** - Inc42, Entrackr, ET Tech
+6. **Sports** - ESPNcricinfo, BBC Sport, The Hindu
 
 Today's 10 (`build_brief`, quotas in `BRIEF_QUOTA`) is picked once a day from the stories the morning
 run summarised, favouring ones several outlets cover, and stays fixed so finishing it means finished.

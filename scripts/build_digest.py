@@ -190,6 +190,22 @@ def safe_url(u):
     return u.replace(")", "%29").replace("(", "%28").replace(" ", "%20")
 
 
+# Marketing trade feeds are heavy on people moves, agency wins and awards. Those are dropped, and stories
+# about brands entering markets, launching, pricing, selling or advertising come first.
+MKT_NOISE = re.compile(r"(?i)\b(appoint\w*|joins|join as|elevat\w+|promot(?:es|ed) \w+ (?:to|as)|steps? down|moves? on|resign\w*|"
+                       r"quits|names \w+|new (?:ceo|cmo|coo|cfo)|cmo moves|(?:bags|wins|retains|awards?) .*(?:mandate|account|duties)|mandate|"
+                       r"podcast|the backroom|award(?:s|ed)?|winners|jury|csr|passes away|obituary|tariffs?|court|gst|webinar)\b")
+MKT_CORE = re.compile(r"(?i)\b(enter(?:s|ing)?|entry|debut\w*|launch\w*|expan\w+|stores?|outlets?|rolls? out|foray\w*|market share|"
+                      r"campaigns?|brand\w*|rebrand\w*|reposition\w*|partner\w*|pric(?:e|es|ing)|sales|sell\w*|consumers?|shoppers?|"
+                      r"retail\w*|d2c|quick commerce|q-comm\w*|e-?commerce|advert\w*|ads?|marketing|marketers?|premium\w*|distribution)\b")
+
+
+def marketing_pick(items):
+    keep = [x for x in items if not MKT_NOISE.search(x[0])]
+    core = [x for x in keep if MKT_CORE.search(x[0])]
+    return core + [x for x in keep if x not in core and MKT_CORE.search(x[2] or "")]
+
+
 def collect(feeds=FEEDS):
     # Fetch each feed into its own list, then round-robin merge within a bucket so
     # sources are interleaved (not five stories from whichever feed came first).
@@ -198,6 +214,8 @@ def collect(feeds=FEEDS):
     for bucket, source, url, maxn in feeds:
         log("- fetching", source, "->", bucket)
         items = parse_feed(fetch(url))
+        if bucket == "Marketing & sales":
+            items = marketing_pick(items)
         feed_list, taken = [], 0
         for title, link, desc, img in items:
             if taken >= maxn:
@@ -210,7 +228,8 @@ def collect(feeds=FEEDS):
             body = "" if source == "Not the Onion" else \
                 clean_text(desc, 220 if bucket == "Made me smile" else 320)
             feed_list.append({"headline": clean_text(title, 160), "body": body,
-                              "source": source, "url": u, "key": norm(title), "img": img})
+                              "source": source, "url": u, "key": norm(title), "img": img,
+                          "feed": " ".join(clean_text(desc, 2000).split()[:180])})
             taken += 1
         log("    kept", taken)
         if bucket not in index:
@@ -582,7 +601,7 @@ def latest_headlines(rss):
     return out
 
 
-NEWS_MIX = "**The mix:** world, India, business, tech and sport."
+NEWS_MIX = "**The mix:** world, India, business, marketing, tech and sport."
 AI_MIX = "**The mix:** chips, labs, China, what the CEOs said and what Washington is doing."
 AI_RSS_MIX = "**The mix:** labs, chips, China, policy, money and India AI, straight from the outlets."
 
@@ -656,6 +675,9 @@ def write_pool(now, news, ai):
             # mentions this headline's own words is not this story.
             if len(title_words(it["headline"]) & title_words(text)) < 2:
                 text = ""
+            # Sites that block the article often put a longer extract in the feed itself.
+            if not text and len(it.get("feed", "").split()) >= 30:
+                text = it["feed"]
             items.append({"url": it["url"], "deck": deck, "section": section, "headline": it["headline"],
                           "source": it.get("source", ""), "img": it.get("img", ""),
                           "blurb": it.get("body", ""), "text": text})
@@ -698,7 +720,7 @@ def build_brief(now, prev):
         return (len(others), bool(x.get("img")))
     buckets, total = {}, 0
     for section, quota in BRIEF_QUOTA:
-        ready = [x for x in pool if x["section"] == section and len(summ.get(x["url"], "").split()) >= 30]
+        ready = [x for x in pool if x["section"] == section and len(summ.get(x["url"], "").split()) >= 25]
         ready.sort(key=score, reverse=True)          # stable: feed order breaks ties
         chosen, used = [], set()
         for x in ready:                              # one per outlet first, so one paper can't fill a section
