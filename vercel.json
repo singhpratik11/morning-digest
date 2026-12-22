@@ -14,15 +14,15 @@
   "rewrites": [
     {
       "source": "/li",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/wa",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/poster",
-      "destination": "/index.html"
+      "destination": "/"
     }
   ]
 }
