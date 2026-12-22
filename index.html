@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+<html lang="en">
 <meta charset="utf-8">
 <title>Morning Digest</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400..800&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -13,413 +14,266 @@
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
-<meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#2a3360" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c2347" media="(prefers-color-scheme: dark)">
 <style>
+  /* Design tokens. Spacing is a 4px scale (--s1..--s8). Colour comes from the app icon: night indigo,
+     dawn amber, white. Schibsted Grotesk (drawn for a news publisher) carries headlines and controls;
+     Newsreader carries the summaries. */
   :root{
-    --tab-h:62px;
-    --app-bg:#eceae4;
-    --ground:#f7f6f3;
-    --surface:#fffdf8;
-    --surface-2:#f1efe9;
-    --ink:#2b2f36;
-    --ink-soft:#565a62;
-    --ink-mute:#8a8d93;
-    --accent:#5b6aa0;
-    --accent-ink:#ffffff;
-    --accent-soft:#eef0f6;
-    --hair:#e6e2da;
-    --hair-strong:#d8d3c8;
-    --up:#3f7d5b;
-    --down:#b0553f;
-    --shadow:0 1px 2px rgba(43,47,54,.05), 0 10px 34px rgba(43,47,54,.10);
-    --frame-radius:30px;
-    /* Apple type: SF for UI/body, New York for headlines; Manrope/Newsreader off Apple devices */
-    --font-ui:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Manrope","Segoe UI",sans-serif;
-    --font-serif:ui-serif,"New York","Newsreader",Georgia,serif;
-    /* section tints (muted Apple system colours) */
-    --t-world:#2f6db5;--t-india:#c0691b;--t-biz:#2c7a51;--t-tech:#7254b8;--t-sport:#c03f35;--t-ai:#1f8585;--t-ipo:#2c7a51;
+    --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;
+    --tab-h:56px;--bar-h:52px;
+    --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+    --page:#e6e8f0;--ground:#fbfbfd;--fill:#eff1f7;--line:#dfe2ec;
+    --ink:#171b2e;--ink-2:#3d4359;--ink-3:#5d6480;
+    --night:#2a3360;--indigo:#4a588f;--accent:#46548c;--on-accent:#fff;--amber:#f6b04a;--on-amber:#1a2040;
+    --up:#1e6b45;--down:#a83a28;
+    --t-world:#1f5fae;--t-india:#a8520a;--t-biz:#1e6b45;--t-tech:#6a45b5;--t-sport:#b3342a;--t-ai:#0f6b70;
+    --ui:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --read:"Newsreader",ui-serif,"New York",Georgia,serif;
   }
-  :root:not([data-theme="light"]){
-    @media (prefers-color-scheme: dark){
-      --app-bg:#000000;
-      --ground:#0b0b0c;
-      --surface:#1c1c1e;
-      --surface-2:#2c2c2e;
-      --ink:#eceae4;
-      --ink-soft:#bcbdc0;
-      --ink-mute:#8a8d93;
-      --accent:#96a2d1;
-      --accent-ink:#15171a;
-      --accent-soft:#2a2f3d;
-      --hair:#2c2c2e;
-      --hair-strong:#3a3a3c;
-      --t-world:#6aa2ee;--t-india:#eb9a4f;--t-biz:#5fbf8c;--t-tech:#a88be8;--t-sport:#f0776b;--t-ai:#5cc6c6;--t-ipo:#5fbf8c;
-      --up:#6fb98d;
-      --down:#d98a72;
-      --shadow:0 1px 2px rgba(0,0,0,.4), 0 14px 40px rgba(0,0,0,.45);
-    }
-  }
-  :root[data-theme="dark"]{
-    --app-bg:#000000;--ground:#0b0b0c;--surface:#1c1c1e;--surface-2:#2c2c2e;
-    --ink:#eceae4;--ink-soft:#bcbdc0;--ink-mute:#8a8d93;--accent:#96a2d1;--accent-ink:#15171a;
-    --accent-soft:#2a2f3d;--hair:#2c2c2e;--hair-strong:#3a3a3c;--up:#6fb98d;--down:#d98a72;
-    --t-world:#6aa2ee;--t-india:#eb9a4f;--t-biz:#5fbf8c;--t-tech:#a88be8;--t-sport:#f0776b;--t-ai:#5cc6c6;--t-ipo:#5fbf8c;
-    --shadow:0 1px 2px rgba(0,0,0,.4), 0 14px 40px rgba(0,0,0,.45);
-  }
-
+  @media (prefers-color-scheme:dark){:root{
+    --page:#05070f;--ground:#0f1222;--fill:#1b2038;--line:#2a3050;
+    --ink:#f1f3fa;--ink-2:#cdd2e4;--ink-3:#9aa3c4;
+    --night:#1c2347;--indigo:#46548c;--accent:#aab6e6;--on-accent:#12162b;
+    --up:#74cf9f;--down:#f09a86;
+    --t-world:#7db1f5;--t-india:#f0a35e;--t-biz:#74cf9f;--t-tech:#b9a0f2;--t-sport:#f58f84;--t-ai:#6fd0d3;
+  }}
   *{box-sizing:border-box}
   [hidden]{display:none!important}
   html,body{height:100%}
-  body{
-    margin:0;background:var(--app-bg);color:var(--ink);
-    font-family:var(--font-ui);
-    -webkit-font-smoothing:antialiased;overscroll-behavior:none;
-  }
-  button{font-family:inherit;color:inherit}
-  a{color:inherit;text-decoration:none}
+  body{margin:0;background:var(--page);color:var(--ink);font-family:var(--ui);-webkit-font-smoothing:antialiased;
+    overscroll-behavior:none;-webkit-text-size-adjust:100%}
+  button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+  h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;padding:0}
+  svg{display:block}
+  .i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  :focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
 
-  /* ---------- phone frame ---------- */
-  .app{
-    position:relative;width:100%;max-width:468px;margin:0 auto;height:100vh;height:100dvh;
-    background:var(--ground);overflow:hidden;overflow:clip; /* clip: can't be scrolled by focus/scrollIntoView */
-  }
+  .app{position:relative;width:100%;max-width:480px;margin:0 auto;height:100vh;height:100dvh;background:var(--ground);
+    overflow:hidden;overflow:clip}
   @media (min-width:520px){
-    body{padding:22px;display:flex;align-items:center;justify-content:center;min-height:100dvh}
-    .app{height:min(920px,calc(100dvh - 44px));border-radius:var(--frame-radius);
-      box-shadow:var(--shadow);border:1px solid var(--hair);}
-    .deck{border-radius:var(--frame-radius)}
-    .tabbar{border-radius:0 0 var(--frame-radius) var(--frame-radius)}
+    body{display:flex;align-items:center;justify-content:center}
+    .app{height:min(900px,calc(100dvh - 48px));border-radius:32px;box-shadow:0 24px 64px rgba(23,27,46,.18)}
   }
 
-  /* ---------- HUD ---------- */
-  .hud{position:absolute;top:0;left:0;right:0;z-index:12;pointer-events:none;
-    background:color-mix(in srgb,var(--ground) 80%,transparent);
-    -webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);
-    padding:calc(env(safe-area-inset-top) + 16px) 14px 8px;}
-  .bar{display:flex;align-items:center;gap:6px;pointer-events:auto}
-  .edpick{display:flex;align-items:center;gap:1px;background:var(--surface);border:1px solid var(--hair);
-    border-radius:999px;padding:2px;box-shadow:var(--shadow)}
-  .edpick .date{font-size:.72rem;font-weight:700;color:var(--ink-soft);padding:.2rem .5rem;border:0;background:transparent;
-    font-variant-numeric:tabular-nums;white-space:nowrap}
-  .chev{width:1.5rem;height:1.5rem;border-radius:50%;border:0;background:transparent;color:var(--ink-mute);
-    cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
-  .chev:disabled{opacity:.3;cursor:default}
-  .chev:not(:disabled):hover{color:var(--ink)}
-  .spacer{flex:1}
-  /* bottom tab bar: News · AI · IPOs · Saved (tap the active tab again = back to the first card) */
-  .tabbar{position:absolute;left:0;right:0;bottom:0;z-index:16;display:flex;
-    padding:6px 6px calc(env(safe-area-inset-bottom) + 6px);border-top:.5px solid var(--hair-strong);
-    background:color-mix(in srgb,var(--ground) 80%,transparent);
-    -webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px)}
-  .tabbar[hidden]{display:none}
-  .tabbar button{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;
-    background:none;color:var(--ink-mute);font:700 .66rem var(--font-ui);letter-spacing:.03em;padding:5px 0 3px;cursor:pointer}
-  .tabbar button[hidden]{display:none}
-  .tabbar svg{width:1.4rem;height:1.4rem}
-  .tabbar button[aria-pressed="true"]{color:var(--accent)}
-  .tabbar button:hover{color:var(--ink)}
-  .tabbar button[aria-pressed="true"]:hover{color:var(--accent)}
-  .count{position:absolute;top:0;left:calc(50% + 5px);min-width:1.05rem;height:1.05rem;padding:0 .25rem;
-    border-radius:999px;background:var(--accent);color:var(--accent-ink);font-size:.6rem;font-weight:700;
-    display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
-  .count[hidden]{display:none}
-  /* story position "12/45", bottom-left of each card */
-  .pos{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-mute);margin-right:.55rem}
-  .progress{margin:9px 2px 0;height:3px;border-radius:3px;background:var(--hair);overflow:hidden;pointer-events:auto}
-  .progress-fill{height:100%;width:0;background:var(--tint,var(--accent));transition:width .18s ease,background-color .4s}
-  .secnav{position:relative;pointer-events:auto;align-self:flex-start}
-  @media (max-width:385px){.bar{gap:4px}.edpick .date{padding:.2rem .3rem}.chev{width:1.25rem}.sec-trigger{max-width:46vw}}
-  .sec-trigger{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--hair);
-    background:var(--surface);color:var(--ink);font-size:.72rem;font-weight:700;letter-spacing:.02em;
-    padding:.34rem .7rem;border-radius:999px;cursor:pointer;box-shadow:var(--shadow);max-width:52vw}
-  .sec-trigger span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .sec-trigger .chev-d{width:.85rem;height:.85rem;flex:none;color:var(--ink-mute);transition:transform .18s}
-  .sec-trigger[aria-expanded="true"] .chev-d{transform:rotate(180deg)}
-  .sec-menu{position:absolute;top:calc(100% + 6px);right:0;z-index:18;min-width:236px;max-width:88vw;
-    background:var(--surface);border:1px solid var(--hair);border-radius:14px;box-shadow:var(--shadow);
-    padding:5px;max-height:62vh;overflow-y:auto}
-  .sec-item{display:flex;align-items:center;gap:.5rem;width:100%;text-align:left;border:0;background:transparent;
-    color:var(--ink);font-size:.82rem;font-weight:600;padding:.55rem .6rem;border-radius:9px;cursor:pointer}
-  .sec-item::before{content:"";width:6px;height:6px;border-radius:50%;flex:none;background:transparent}
-  .sec-item:hover{background:var(--surface-2)}
-  .sec-item.active{color:var(--accent)}
-  .sec-item.active::before{background:var(--accent)}
+  /* top bar: where you are. Hidden on covers, which carry their own date row. */
+  .hud{position:absolute;inset:0 0 auto;z-index:12;height:calc(var(--safe-t) + var(--bar-h));padding:var(--safe-t) var(--s2) 0 var(--s2);
+    display:flex;align-items:center;justify-content:space-between;background:var(--ground)}
+  .hud.off{visibility:hidden}
+  .sec-trigger{display:flex;align-items:center;gap:var(--s1);height:44px;padding:0 var(--s3);font-weight:700;font-size:16px;color:var(--ink)}
+  .sec-trigger .i{width:18px;height:18px;color:var(--ink-3)}
+  .pos{font-size:14px;font-weight:500;color:var(--ink-3);padding:0 var(--s3)}
+  .progress{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--line)}
+  .progress i{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:var(--amber);transition:transform .25s ease}
+  .sec-menu{position:absolute;top:calc(var(--safe-t) + var(--bar-h) + var(--s1));left:var(--s3);z-index:18;width:264px;padding:var(--s2);
+    background:var(--ground);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(23,27,46,.22);max-height:64vh;overflow-y:auto}
+  .sec-item{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;padding:0 var(--s3);border-radius:10px;
+    font-size:16px;font-weight:500;text-align:left}
+  .sec-item span:last-child{font-size:14px;color:var(--ink-3)}
+  .sec-item.active{background:var(--fill);font-weight:700}
 
-  /* ---------- deck ---------- */
-  .deck{position:absolute;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;
-    -webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .deck{position:absolute;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;outline-offset:-3px}
   .deck::-webkit-scrollbar{display:none}
+  .card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;
+    padding:calc(var(--safe-t) + var(--bar-h)) 0 calc(var(--safe-b) + var(--tab-h))}
 
-  .card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;
-    display:flex;flex-direction:column;
-    padding:calc(env(safe-area-inset-top) + 72px) 22px calc(env(safe-area-inset-bottom) + var(--tab-h) + 16px);}
-  .chip{align-self:flex-start;font-size:.66rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
-    color:var(--accent);background:var(--accent-soft);padding:.34rem .66rem;border-radius:999px}
-  .card-body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.7rem;min-height:0;padding:6px 0}
-  .hl{font-family:var(--font-serif);font-weight:600;letter-spacing:-.01em;line-height:1.16;
-    margin:0;color:var(--ink);text-wrap:balance;
-    font-size:clamp(1.7rem,6.4vw,2.35rem);}
-  .card.long .hl{font-size:clamp(1.45rem,5.4vw,1.95rem)}
-  .card.brief .sum{font-size:.93rem;line-height:1.6}
-  .card.brief .sum strong{color:var(--ink)}
-  .reveal{margin-top:.75rem;padding-top:.65rem;border-top:1px solid var(--hair)}
-  .reveal summary{cursor:pointer;list-style:none;color:var(--accent);font-weight:600;font-size:.88rem}
-  .reveal summary::-webkit-details-marker{display:none}
-  .reveal summary::before{content:"+ "}
-  .reveal[open] summary::before{content:"\2212  "}
-  .reveal[open] summary{margin-bottom:.45rem}
-  .sum{margin:0;color:var(--ink-soft);font-size:1.0625rem;line-height:1.5;text-wrap:pretty;
-    overflow-y:auto;scrollbar-width:none}
-  .sum::-webkit-scrollbar{display:none}
-  .sum strong{font-weight:600;color:var(--ink)}
-  .num{font-variant-numeric:tabular-nums}
-  .chg{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
-  .chg.up{color:var(--up)}
-  .chg.down{color:var(--down)}
-  .gloss{margin-top:.7rem;font-size:.72rem;line-height:1.55;color:var(--ink-mute)}
-  .gloss b{color:var(--ink-soft);font-weight:700}
+  /* story: picture (or a colour panel holding the headline) always starts at the same place, edge to edge */
+  .ph{flex:none;width:100%;aspect-ratio:16/10;max-height:34%;background:var(--fill);overflow:hidden}
+  .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+  .panel{flex:none;width:100%;aspect-ratio:16/10;max-height:38%;background:var(--panel,var(--indigo));color:#fff;display:flex;align-items:flex-end;padding:var(--s5)}
+  .panel .hl{color:#fff;font-size:30px;line-height:1.14}
+  .no-img .panel{flex:1 1 38%;min-height:38%;max-height:none;aspect-ratio:auto}
+  .no-img .body{flex:0 1 auto}
+  .body{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;padding:var(--s4) var(--s5) var(--s5);
+    -webkit-mask-image:linear-gradient(#000 calc(100% - 20px),transparent);mask-image:linear-gradient(#000 calc(100% - 20px),transparent)}
+  .body::-webkit-scrollbar{display:none}
+  .meta{font-size:14px;line-height:20px;font-weight:500;color:var(--ink-3);margin-bottom:var(--s2)}
+  .meta b{font-weight:700;color:var(--tint,var(--accent))}
+  .hl{font-weight:700;font-size:26px;line-height:1.16;letter-spacing:-.015em;color:var(--ink);text-wrap:balance}
+  .hl.m{font-size:23px;line-height:1.2}
+  .hl.s{font-size:20px;line-height:1.25}
+  .sum{font-family:var(--read);font-size:19px;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+  .hl + .sum{margin-top:var(--s3)}
+  .chg{font-weight:600;white-space:nowrap}.chg.up{color:var(--up)}.chg.down{color:var(--down)}
+  .term{display:inline;font:inherit;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--amber);text-underline-offset:3px}
+  .foot{flex:none;display:flex;gap:var(--s3);padding:var(--s3) var(--s5) var(--s4)}
+  .btn{display:flex;align-items:center;justify-content:center;gap:var(--s2);min-height:48px;padding:0 var(--s5);border-radius:14px;
+    font-weight:700;font-size:16px;text-align:center;transition:transform .15s ease}
+  .btn:active,.t-item:active{transform:scale(.98)}
+  .btn.main{background:var(--amber);color:var(--on-amber)}
+  .btn.quiet{background:var(--fill);color:var(--ink)}
+  .foot .open{flex:1;min-width:0}
+  .foot .open span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .foot .open .i{width:20px;height:20px}
+  .save{width:48px;padding:0;flex:none}
+  .save[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+  .save[aria-pressed=true] .i{fill:currentColor}
 
-  .card.intro .hl{font-size:clamp(1.9rem,7vw,2.5rem)}
-  .card.intro .card-body{padding-bottom:70px} /* keep text clear of the swipe hint */
-  .card.intro .kicker{display:none} /* the animated SWIPE hint already says it */
-  .card.intro .kicker{font-family:var(--font-ui);font-size:.9rem;color:var(--ink-mute);font-weight:600;margin-top:.2rem}
-  .intro-pos{position:absolute;left:22px;bottom:calc(env(safe-area-inset-bottom) + var(--tab-h) + 16px);
-    font-size:.78rem;font-weight:700;color:var(--ink-mute);font-variant-numeric:tabular-nums}
-  .byline{position:absolute;right:22px;bottom:calc(env(safe-area-inset-bottom) + var(--tab-h) + 16px);
-    font-size:.7rem;font-weight:600;color:var(--ink-mute);letter-spacing:.03em}
+  /* cover: the icon's sunrise. The sun climbs as today's stories are read. */
+  .cover{padding-top:0}
+  .dawn{position:relative;flex:none;height:42%;min-height:270px;overflow:hidden;color:#fff;background:linear-gradient(var(--night),var(--indigo));
+    padding:calc(var(--safe-t) + var(--s1)) var(--s5) var(--s5);display:flex;flex-direction:column}
+  .sun{position:absolute;right:-24px;bottom:-190px;width:190px;height:190px;border-radius:50%;background:var(--amber);
+    transform:translateY(calc(-60px - 210px*var(--p,0)));transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+  .daybar{position:relative;display:flex;align-items:center;margin:0 -12px}
+  .daybar button{width:44px;height:44px;display:grid;place-items:center}
+  .daybar button:disabled{opacity:.3;cursor:default}
+  .daybar .i{width:20px;height:20px}
+  .daybar span{font-size:15px;font-weight:500}
+  .dawn .copy{position:relative;margin-top:auto;max-width:52%}
+  .dawn h1{font-weight:800;font-size:46px;line-height:1;letter-spacing:-.03em}
+  .dawn p{margin-top:var(--s2);font-size:16px;line-height:22px;color:#dfe4f6;text-wrap:balance}
+  .cover-body{flex:1;min-height:0;display:flex;flex-direction:column;padding:var(--s2) var(--s5) 0;overflow:hidden}
+  .t-item{display:flex;align-items:center;gap:var(--s3);width:100%;text-align:left;padding:var(--s2) 0;transition:transform .15s ease}
+  .t-item + .t-item{border-top:1px solid var(--line)}
+  .t-th{flex:none;width:64px;height:64px;border-radius:12px;overflow:hidden;background:var(--panel,var(--indigo));position:relative}
+  .t-th::before{content:"";position:absolute;left:18px;right:18px;top:18px;height:14px;border-radius:14px 14px 0 0;background:var(--amber)}
+  .t-th::after{content:"";position:absolute;left:14px;right:14px;top:37px;height:4px;border-radius:2px;background:#fff;box-shadow:0 8px 0 rgba(255,255,255,.6)}
+  .t-th img{z-index:1;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .t-h{font-weight:600;font-size:16px;line-height:21px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  .cover .foot{padding-top:var(--s2)}
+  .cover .foot .btn{flex:1}
 
-  .card-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
-  .via{font-size:.82rem;color:var(--ink-mute);font-weight:600;max-width:60%}
-  .via b{color:var(--ink-soft);font-weight:700}
+  /* IPO cover: every issue in one table */
+  .ipo-list{overflow-y:auto;scrollbar-width:none;padding-bottom:var(--s3)}
+  .ipo-row,.ipo-hd{display:grid;grid-template-columns:1fr 92px 64px;gap:var(--s2);align-items:center;width:100%;text-align:left}
+  .ipo-hd{font-size:13px;line-height:18px;color:var(--ink-3);padding:var(--s2) 0}
+  .ipo-hd span:not(:first-child),.ipo-row>span:not(:first-child){text-align:right}
+  .ipo-row{min-height:60px;padding:var(--s2) 0;border-top:1px solid var(--line);font-size:16px}
+  .ipo-row b{display:block;font-weight:600;line-height:20px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ipo-row span span{min-width:0}
+  .ipo-row small{display:block;font-size:13px;line-height:18px;color:var(--ink-3)}
+  .ipo-row .n{min-width:0}
+  .today{color:var(--down)!important;font-weight:600}
 
-  /* action rail */
-  .rail{display:flex;gap:10px}
-  .act{display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:transparent;cursor:pointer}
-  .act .ic{width:2.9rem;height:2.9rem;border-radius:50%;background:var(--surface);border:1px solid var(--hair);
-    box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;color:var(--ink-soft);
-    transition:transform .16s cubic-bezier(.3,1.4,.5,1),color .16s,background .16s,border-color .16s}
-  .act .ic svg{width:1.3rem;height:1.3rem}
-  .act .lbl{font-size:.62rem;font-weight:700;letter-spacing:.03em;color:var(--ink-mute);text-transform:uppercase}
-  .act:hover .ic{transform:translateY(-2px)}
-  .act.save[aria-pressed="true"] .ic{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-  .act.save[aria-pressed="true"] .ic svg{fill:var(--accent-ink)}
-  .act.save[aria-pressed="true"] .lbl{color:var(--accent)}
-  .act.pop .ic{animation:pop .34s cubic-bezier(.3,1.5,.5,1)}
-  @keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.22)}100%{transform:scale(1)}}
-  .act.open .ic{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  /* IPO card */
+  .ipo .body{padding-top:var(--s5)}
+  .ipo .ind{font-family:var(--read);font-size:18px;line-height:1.45;color:var(--ink-2);margin-top:var(--s2)}
+  .big2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin:var(--s5) 0 var(--s3)}
+  .big2>div{background:var(--fill);border-radius:16px;padding:var(--s4)}
+  .big2 .k{font-size:14px;line-height:20px;color:var(--ink-3)}
+  .big2 .v{font-weight:800;font-size:28px;line-height:34px;letter-spacing:-.02em}
+  .big2 .v.na{font-size:17px;font-weight:600;letter-spacing:0}
+  .big2 .x{font-size:14px;line-height:20px;color:var(--ink-3)}
+  .facts>div{display:flex;justify-content:space-between;gap:var(--s4);padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}
+  .facts>div:first-child{border-top:0}
+  .facts dt{color:var(--ink-3);flex:none}
+  .facts dd{text-align:right;font-weight:600}
+  .facts small{display:block;font-size:13px;line-height:18px;font-weight:500;color:var(--ink-3)}
+  .fine{font-size:13px;line-height:18px;color:var(--ink-3);margin-top:var(--s2)}
 
-  /* swipe hint */
-  .hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + var(--tab-h) + 44px);
-    display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--ink-mute);
-    font-size:.7rem;font-weight:600;letter-spacing:.05em;pointer-events:none;transition:opacity .4s}
-  .hint svg{width:1.1rem;height:1.1rem;animation:bob 1.5s ease-in-out infinite}
-  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+  /* finish card */
+  .done{padding-top:0;color:#fff;background:linear-gradient(var(--night),var(--indigo) 80%)}
+  .done .in{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--safe-t) + var(--s6)) var(--s5) var(--s5);position:relative;overflow:hidden}
+  .done .disc{width:min(200px,26vh);aspect-ratio:1;border-radius:50%;background:var(--amber);margin:auto auto var(--s8)}
+  .done h2{font-weight:800;font-size:34px;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+  .done p{margin-top:var(--s3);font-size:17px;line-height:25px;color:#dfe4f6}
+  .week{display:flex;justify-content:space-between;list-style:none;margin:var(--s6) 0}
+  .week li{display:grid;justify-items:center;gap:var(--s2);font-size:13px;color:#dfe4f6}
+  .week i{width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.35)}
+  .week .on i{background:var(--amber);border-color:var(--amber)}
+  .week .now{font-weight:700;color:#fff}.week .now i{border-color:#fff}.week .now.on i{border-color:var(--amber)}
+  .stack{display:grid;gap:var(--s3)}
+  .done .btn.quiet{background:rgba(255,255,255,.14);color:#fff}
 
-  /* end card */
-  .card.end{align-items:center;justify-content:center;text-align:center}
-  .card.end .big{font-family:var(--font-serif);font-size:1.7rem;color:var(--ink);margin:.4rem 0}
-  .card.end p{color:var(--ink-mute);max-width:15rem;margin:.2rem auto 1.2rem;font-size:.92rem;line-height:1.5}
-  .restart{border:1px solid var(--hair);background:var(--surface);color:var(--ink);border-radius:999px;
-    padding:.6rem 1.2rem;font-weight:700;font-size:.85rem;cursor:pointer;box-shadow:var(--shadow)}
+  /* tab bar */
+  .tabbar{position:absolute;inset:auto 0 0;z-index:16;display:flex;height:calc(var(--tab-h) + var(--safe-b));padding-bottom:var(--safe-b);
+    background:var(--ground);border-top:1px solid var(--line)}
+  .tabbar button{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    font-size:12px;line-height:16px;font-weight:500;color:var(--ink-3)}
+  .tabbar button[aria-pressed=true]{color:var(--accent);font-weight:700}
+  .count{position:absolute;top:4px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--accent);
+    color:var(--on-accent);font-size:12px;line-height:18px;font-weight:700}
 
-  /* ---------- states ---------- */
-  .state{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
-    text-align:center;padding:2rem;gap:.5rem;color:var(--ink-mute)}
-  .state .big{font-family:var(--font-serif);font-size:1.4rem;color:var(--ink-soft)}
-  .spin{width:26px;height:26px;border-radius:50%;border:3px solid var(--hair);border-top-color:var(--accent);
-    animation:spin 1s linear infinite;margin-bottom:.4rem}
-  @keyframes spin{to{transform:rotate(360deg)}}
+  /* explainer: tap an underlined term */
+  .explain{position:absolute;left:var(--s3);right:var(--s3);bottom:calc(var(--safe-b) + var(--tab-h) + var(--s3));z-index:19;display:flex;gap:var(--s2);
+    background:var(--night);color:#fff;border-radius:18px;padding:var(--s4) var(--s2) var(--s4) var(--s5);box-shadow:0 16px 40px rgba(10,14,34,.4)}
+  .explain div{flex:1;min-width:0}
+  .explain b{display:block;font-size:17px;line-height:22px}
+  .explain p{font-family:var(--read);font-size:18px;line-height:25px;color:#e4e8f8;margin-top:var(--s1)}
+  .x{flex:none}
+  .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;flex:none}
+  .icon .i{width:20px;height:20px}
 
-  /* ---------- saved sheet ---------- */
-  .scrim{position:absolute;inset:0;background:rgba(20,20,22,.42);opacity:0;pointer-events:none;
-    transition:opacity .25s;z-index:20}
+  /* sheet: saved stories, quiz */
+  .scrim{position:absolute;inset:0;background:rgba(10,14,34,.55);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
   .scrim.on{opacity:1;pointer-events:auto}
-  .sheet{position:absolute;left:0;right:0;bottom:0;z-index:21;background:var(--ground);
-    border-top-left-radius:22px;border-top-right-radius:22px;box-shadow:0 -10px 40px rgba(0,0,0,.2);
-    transform:translateY(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);
-    max-height:82%;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
-  @media (min-width:520px){.sheet{border-bottom-left-radius:var(--frame-radius);border-bottom-right-radius:var(--frame-radius)}}
-  .sheet.on{transform:translateY(0)}
-  .sheet-grip{width:38px;height:4px;border-radius:4px;background:var(--hair-strong);margin:10px auto 4px}
-  .sheet-head{display:flex;align-items:center;justify-content:space-between;padding:.4rem 1.1rem .6rem}
-  .sheet-head h2{font-family:var(--font-serif);font-size:1.2rem;margin:0}
-  .sheet-close{border:0;background:var(--surface-2);width:2rem;height:2rem;border-radius:50%;cursor:pointer;
-    color:var(--ink-soft);display:inline-flex;align-items:center;justify-content:center}
-  .sheet-list{overflow-y:auto;padding:0 1.1rem 1.1rem}
-  .srow{display:grid;grid-template-columns:1fr auto auto;gap:.4rem .5rem;align-items:center;
-    padding:.85rem 0;border-bottom:1px solid var(--hair)}
-  .srow:last-child{border-bottom:0}
-  .srow .st{grid-column:1;font-family:var(--font-serif);font-size:1.02rem;line-height:1.28;color:var(--ink)}
-  .srow .smeta{grid-column:1;font-size:.72rem;color:var(--ink-mute);font-weight:600;margin-top:.15rem}
-  .srow .sbtn{width:2rem;height:2rem;border-radius:50%;border:1px solid var(--hair);background:var(--surface);
-    color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
-  .srow .sbtn svg{width:1rem;height:1rem}
-  .srow .sbtn:hover{color:var(--ink)}
-  .sheet-empty{text-align:center;color:var(--ink-mute);padding:2.4rem 1rem;line-height:1.5}
-  .sheet-empty .big{font-family:var(--font-serif);font-size:1.25rem;color:var(--ink-soft);display:block;margin-bottom:.3rem}
+  .sheet{position:absolute;inset:auto 0 0;z-index:21;background:var(--ground);border-radius:24px 24px 0 0;transform:translateY(100%);visibility:hidden;
+    transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s .28s;max-height:88%;display:flex;flex-direction:column;padding-bottom:var(--safe-b)}
+  .sheet.on{transform:none;visibility:visible;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+  .sheet-head{display:flex;align-items:center;justify-content:space-between;padding:var(--s4) var(--s2) var(--s2) var(--s5)}
+  .sheet-head h2{font-weight:800;font-size:24px;line-height:30px;letter-spacing:-.02em}
+  .sheet-list{overflow-y:auto;padding:0 var(--s5) var(--s6)}
+  .srow{display:flex;align-items:center;gap:var(--s1);border-top:1px solid var(--line);margin-right:-12px}
+  .srow:first-child{border-top:0}
+  .srow a,.srow>div{flex:1;min-width:0;padding:var(--s3) 0}
+  .srow b{display:block;font-weight:600;font-size:17px;line-height:22px}
+  .srow small{display:block;font-size:14px;line-height:20px;color:var(--ink-3);margin-top:2px}
+  .empty{font-size:16px;line-height:24px;color:var(--ink-3);padding:var(--s2) 0 var(--s8)}
+  .q-n{font-size:14px;line-height:20px;color:var(--ink-3)}
+  .q{font-weight:700;font-size:21px;line-height:27px;letter-spacing:-.01em;margin:var(--s1) 0 var(--s4)}
+  .opt{display:block;width:100%;text-align:left;min-height:52px;padding:var(--s3) var(--s4);border-radius:14px;background:var(--fill);
+    border:2px solid transparent;font-size:16px;line-height:22px;margin-bottom:var(--s2)}
+  .opt.right{border-color:var(--up)}.opt.wrong{border-color:var(--down)}
+  .opt em{display:block;font-style:normal;font-weight:700;font-size:14px}
+  .opt.right em{color:var(--up)}.opt.wrong em{color:var(--down)}
+  .sheet .btn{width:100%;margin-top:var(--s2)}
 
-  /* toast */
-  .toast{position:absolute;left:50%;transform:translateX(-50%) translateY(20px);
-    bottom:calc(env(safe-area-inset-bottom) + var(--tab-h) + 14px);z-index:30;background:var(--ink);color:var(--ground);
-    font-size:.82rem;font-weight:600;padding:.5rem .95rem;border-radius:999px;opacity:0;pointer-events:none;
-    transition:opacity .2s,transform .2s;box-shadow:var(--shadow)}
-  .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+  .state{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:var(--s4);text-align:center;padding:var(--s8);font-size:16px;line-height:24px;color:var(--ink-3)}
+  .state b{color:var(--ink);font-size:20px}
+  .toast{position:absolute;left:50%;bottom:calc(var(--safe-b) + var(--tab-h) + 88px);z-index:30;transform:translate(-50%,8px);opacity:0;pointer-events:none;
+    background:var(--ink);color:var(--ground);font-size:15px;font-weight:600;padding:10px 16px;border-radius:12px;white-space:nowrap;transition:opacity .18s,transform .18s}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  .fresh{position:absolute;left:50%;top:calc(var(--safe-t) + var(--bar-h) + var(--s3));z-index:17;transform:translateX(-50%);min-height:44px;padding:0 var(--s5);
+    border-radius:22px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(10,14,34,.3)}
 
-  /* IPO card: name, status pill, industry, GMP panel, 2-column facts */
-  .card.ipo .card-body{gap:.6rem;justify-content:flex-start;overflow-y:auto;scrollbar-width:none}
-  .card.ipo .card-body::-webkit-scrollbar{display:none}
-  .card.ipo .card-body>:first-child{margin-top:auto}   /* centred when it fits, top-aligned + scrollable when not */
-  .card.ipo .card-body>:last-child{margin-bottom:auto}
-  .ipo-ind{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
-  @media (max-height:740px){
-    .card.ipo .card-body{gap:.45rem}
-    .card.ipo .hl{font-size:1.45rem}
-    .ipo-ind{-webkit-line-clamp:2;font-size:.86rem}
-    .ipo-gmp{padding:.5rem .75rem}.ipo-gmp .note{display:none}.ipo-gmp .v{font-size:1.3rem}
-    .ipo-grid{gap:.4rem .9rem}.ipo-grid dd{font-size:.88rem}
+  [data-tint=world]{--tint:var(--t-world);--panel:#1f5fae}[data-tint=india]{--tint:var(--t-india);--panel:#a8520a}
+  [data-tint=biz]{--tint:var(--t-biz);--panel:#1e6b45}[data-tint=tech]{--tint:var(--t-tech);--panel:#6a45b5}
+  [data-tint=sport]{--tint:var(--t-sport);--panel:#b3342a}[data-tint=ai]{--tint:var(--t-ai);--panel:#0f6b70}
+
+  @media (max-height:720px){
+    .ph{max-height:30%}.panel .hl{font-size:24px}.t-item:nth-child(n+4){display:none}.t-th::before{left:13px;right:13px;top:13px}.t-th::after{left:10px;right:10px;top:30px}
+    .hl{font-size:22px}.hl.m{font-size:20px}.hl.s{font-size:18px}.sum{font-size:17px;line-height:1.45}
+    .body{padding-top:var(--s3)}.foot{padding:var(--s2) var(--s5) var(--s3)}
+    .dawn{min-height:220px;height:38%}.dawn h1{font-size:38px}.sun{width:150px;height:150px;bottom:-150px;transform:translateY(calc(-46px - 160px*var(--p,0)))}
+    .t-th{width:52px;height:52px}.t-h{font-size:15px;line-height:19px;-webkit-line-clamp:2}
+    .big2{margin:var(--s3) 0 var(--s1)}.big2>div{padding:var(--s3)}.facts>div{padding:7px 0}
+    .done .disc{width:110px;margin-bottom:var(--s4)}.done h2{font-size:28px}.week{margin:var(--s4) 0}
   }
-  .card.ipo .hl{font-size:clamp(1.6rem,6vw,2.1rem)}
-  .ipo-status{align-self:flex-start;font-size:.72rem;font-weight:700;padding:.28rem .62rem;border-radius:999px;
-    background:var(--surface-2);color:var(--ink-soft)}
-  .ipo-status.open{color:var(--up);background:color-mix(in srgb,var(--up) 13%,transparent)}
-  .ipo-status.today{color:var(--down);background:color-mix(in srgb,var(--down) 13%,transparent)}
-  .ipo-status.soon{color:var(--accent);background:var(--accent-soft)}
-  .ipo-ind{margin:0;color:var(--ink-soft);font-size:.92rem;line-height:1.5}
-  .ipo-gmp{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .55rem;padding:.7rem .9rem;
-    border:1px solid var(--hair);border-radius:14px;background:var(--surface)}
-  .ipo-gmp .k{font-size:.64rem;font-weight:800;letter-spacing:.12em;color:var(--ink-mute)}
-  .ipo-gmp .v{font:600 1.55rem var(--font-serif);color:var(--ink);font-variant-numeric:tabular-nums}
-  .ipo-gmp .chg{font-size:1rem}
-  .ipo-gmp .note{flex-basis:100%;font-size:.7rem;color:var(--ink-mute)}
-  .ipo-gmp.none .v{font:600 1rem var(--font-ui);color:var(--ink-mute)}
-  .ipo-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1rem;margin:0}
-  .ipo-grid div{border-top:1px solid var(--hair);padding-top:.45rem;min-width:0}
-  .ipo-grid .wide{grid-column:1/-1}
-  .ipo-grid dt{font-size:.62rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)}
-  .ipo-grid dd{margin:.14rem 0 0;font-size:.95rem;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-  .ipo-grid dd small{display:block;font-size:.72rem;font-weight:600;color:var(--ink-mute)}
-
-
-  /* ---------- alive: tints, photos, Today card, monograms, motion ---------- */
-  [data-tint=world]{--tint:var(--t-world)}[data-tint=india]{--tint:var(--t-india)}[data-tint=biz]{--tint:var(--t-biz)}
-  [data-tint=tech]{--tint:var(--t-tech)}[data-tint=sport]{--tint:var(--t-sport)}[data-tint=ai]{--tint:var(--t-ai)}
-  [data-tint=ipo]{--tint:var(--t-ipo)}[data-tint=practice],[data-tint=accent]{--tint:var(--accent)}
-  .sec-k{font:700 .7rem var(--font-ui);letter-spacing:.09em;text-transform:uppercase;color:var(--tint,var(--accent))}
-  .ph{margin:0;flex:none;width:100%;aspect-ratio:16/10;max-height:28vh;border-radius:20px;overflow:hidden;
-    background:var(--surface-2);box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.10)}
-  .ph img{width:100%;height:100%;object-fit:cover;display:block}
-  .card.has-img .card-body{justify-content:flex-start;gap:.65rem}
-  .card.has-img .card-body>:first-child{margin-top:auto}
-  .card.has-img .card-body>:last-child{margin-bottom:auto}
-  .card.has-img .hl{font-size:clamp(1.4rem,5.4vw,1.85rem)}
-  .card.has-img .sum{flex:0 1 auto;min-height:0}   /* full summary; scrolls inside the card if it must */
-  @media (max-height:740px){.ph{max-height:22vh}.card.has-img .hl{font-size:1.3rem}}
-
-  /* opening card, Apple News "Today" style */
-  .card.intro .card-body.today{justify-content:center;gap:.5rem}
-  .t-date{font:700 .78rem var(--font-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--tint,var(--accent))}
-  .t-title{margin:0;font:700 clamp(2.5rem,11.5vw,3.2rem)/1.02 var(--font-serif);letter-spacing:-.02em;color:var(--ink)}
-  .card.intro .sum{font-size:1rem;line-height:1.45}
-  .t-list{margin-top:.55rem;border-top:.5px solid var(--hair-strong)}
-  .t-list-h{font:700 .68rem var(--font-ui);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute);padding:.75rem 0 .15rem}
-  .t-item{display:flex;align-items:center;gap:.8rem;width:100%;text-align:left;border:0;background:none;
-    padding:.55rem 0;cursor:pointer;border-bottom:.5px solid var(--hair)}
-  .t-item:last-child{border-bottom:0}
-  .t-th{position:relative;flex:none;width:56px;height:56px;border-radius:12px;overflow:hidden;display:flex;
-    align-items:center;justify-content:center;font:700 1rem var(--font-ui);color:var(--tint,var(--accent));
-    background:color-mix(in srgb,var(--tint,var(--accent)) 15%,var(--surface))}
-  .t-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .t-txt{min-width:0;display:flex;flex-direction:column;gap:.12rem}
-  .t-k{font:700 .62rem var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--tint,var(--accent))}
-  .t-h{font:600 .97rem/1.28 var(--font-serif);color:var(--ink);display:-webkit-box;-webkit-box-orient:vertical;
-    -webkit-line-clamp:2;overflow:hidden}
-  @media (max-height:740px){.t-item:nth-child(4){display:none}.t-title{font-size:2.3rem}}
-
-  /* IPO monogram tile (like Stocks / Wallet) */
-  .ipo-head{display:flex;align-items:center;gap:.75rem}
-  .ipo-head .hl{min-width:0}
-  .mono{flex:none;width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;
-    font:700 1rem var(--font-ui);letter-spacing:.02em;color:var(--tint);background:color-mix(in srgb,var(--tint) 15%,var(--surface))}
-
-  /* motion with purpose: content settles in as each card arrives (off under Reduce Motion) */
-  .deck.motion .card .card-body>*,.deck.motion .card .card-foot,.deck.motion .card .gloss{
-    transition:opacity .55s cubic-bezier(.2,.8,.2,1),transform .65s cubic-bezier(.2,.8,.2,1)}
-  .deck.motion .card:not(.in) .card-body>*,.deck.motion .card:not(.in) .card-foot,.deck.motion .card:not(.in) .gloss{
-    opacity:0;transform:translateY(12px)}
-  .deck.motion .card .card-body>:nth-child(2){transition-delay:.05s}
-  .deck.motion .card .card-body>:nth-child(3){transition-delay:.1s}
-  .deck.motion .card .card-body>:nth-child(4){transition-delay:.15s}
-  .deck.motion .card .card-body>:nth-child(n+5){transition-delay:.2s}
-  .deck.motion .card .card-foot,.deck.motion .card .gloss{transition-delay:.22s}
-  .deck.motion .card .ph img{transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
-  .deck.motion .card:not(.in) .ph img{transform:scale(1.06)}
-  .deck.swap{animation:deckIn .32s ease both}
-  @keyframes deckIn{from{opacity:0}to{opacity:1}}
-  .tabbar button.bounce svg{animation:tabBounce .5s cubic-bezier(.3,1.6,.5,1)}
-  @keyframes tabBounce{0%{transform:none}35%{transform:scale(1.22) translateY(-2px)}100%{transform:none}}
-  /* press feedback: things you touch give a little */
-  .tabbar button svg,.restart,.chev,.sec-trigger,.t-item,.act .ic{transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
-  .tabbar button:active svg,.restart:active,.chev:active,.sec-trigger:active,.t-item:active{transform:scale(.94)}
-  .act:active .ic{transform:scale(.9)}
-  /* "New stories" pill: appears under the top bar when fresh content lands mid-read */
-  .fresh{position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 66px);z-index:17;transform:translateX(-50%);
-    border:0;border-radius:999px;padding:.5rem 1rem;background:var(--accent);color:var(--accent-ink);
-    font:700 .8rem var(--font-ui);box-shadow:var(--shadow);cursor:pointer;animation:freshIn .45s cubic-bezier(.3,1.4,.5,1)}
-  @keyframes freshIn{from{opacity:0;transform:translate(-50%,-10px)}to{opacity:1;transform:translate(-50%,0)}}
-  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
-  @media (prefers-reduced-motion:reduce){
-    .deck{scroll-behavior:auto}
-    .hint svg,.act.pop .ic,.tabbar button.bounce svg,.deck.swap{animation:none}
-    .sheet,.scrim,.toast{transition:none}
-  }
+  @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
 </style>
 
 <div class="app" id="app">
-  <div class="hud" id="hud" hidden>
-    <div class="bar">
-      <span class="edpick">
-        <button class="chev" id="prevDay" aria-label="Older edition"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <button class="date" id="editionDate" aria-label="Edition date">—</button>
-        <button class="chev" id="nextDay" aria-label="Newer edition"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
-      </span>
-      <span class="spacer"></span>
-      <div class="secnav" id="secnav" hidden>
-        <button class="sec-trigger" id="secTrigger" aria-haspopup="true" aria-expanded="false">
-          <span id="secCurrent">Sections</span>
-          <svg class="chev-d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="sec-menu" id="secMenu" hidden></div>
-      </div>
-    </div>
-    <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
-  </div>
+  <header class="hud off" id="hud">
+    <button class="sec-trigger" id="secTrigger" aria-haspopup="true" aria-expanded="false"><span id="secCurrent"></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <span class="pos" id="pos"></span>
+    <div class="progress"><i id="progressFill"></i></div>
+  </header>
+  <div class="sec-menu" id="secMenu" hidden></div>
 
-  <div class="deck" id="deck" tabindex="0" aria-label="News feed" hidden></div>
+  <main class="deck" id="deck" tabindex="0" aria-label="Stories" hidden></main>
 
-  <nav class="tabbar" id="tabbar" hidden aria-label="Decks">
-    <button data-mode="news" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14H6a2 2 0 0 1-2-2V5z"/><path d="M16 9h4v8a2 2 0 0 1-2 2h-2"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3"/></svg><span>News</span></button>
-    <button data-mode="ai" aria-pressed="false" id="aiTab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5l1.9 4.6 4.6 1.9-4.6 1.9L11 16.5l-1.9-4.6L4.5 10l4.6-1.9z"/><path d="M18.5 14.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg><span>AI</span></button>
-    <button data-mode="ipo" aria-pressed="false" id="ipoTab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16.5l5.5-5.5 4 4 7.5-7.5"/><path d="M15 7.5h5.5V13"/><path d="M3.5 20.5h17"/></svg><span>IPOs</span></button>
-    <button data-view="saved" id="openSaved" aria-label="Saved stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg><span>Saved</span><span class="count" id="savedCount" hidden>0</span></button>
+  <aside class="explain" id="explain" role="status" hidden></aside>
+
+  <nav class="tabbar" id="tabbar" hidden aria-label="Sections of the app">
+    <button data-mode="news" aria-pressed="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H6a2 2 0 0 1-2-2V5z"/><path d="M16 9h4v8a2 2 0 0 1-2 2h-2"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3"/></svg><span>News</span></button>
+    <button data-mode="ai" aria-pressed="false" id="aiTab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3.5l1.9 4.6 4.6 1.9-4.6 1.9L11 16.5l-1.9-4.6L4.5 10l4.6-1.9z"/><path d="M18.5 14.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg><span>AI</span></button>
+    <button data-mode="ipo" aria-pressed="false" id="ipoTab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 16.5l5.5-5.5 4 4 7.5-7.5"/><path d="M15 7.5h5.5V13"/><path d="M3.5 20.5h17"/></svg><span>IPOs</span></button>
+    <button id="openSaved" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg><span>Saved</span><span class="count" id="savedCount" hidden>0</span></button>
   </nav>
 
-  <div class="state" id="state">
-    <div class="spin"></div>
-    <div>Loading your digest…</div>
-  </div>
+  <div class="state" id="state">Loading today’s stories…</div>
 
   <div class="scrim" id="scrim"></div>
-  <div class="sheet" id="sheet" role="dialog" aria-label="Saved stories" aria-modal="true">
-    <div class="sheet-grip"></div>
-    <div class="sheet-head"><h2 id="sheetTitle">Saved</h2>
-      <button class="sheet-close" id="sheetClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    </div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head"><h2 id="sheetTitle">Saved</h2><button class="icon" id="sheetClose" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sheet-list" id="sheetList"></div>
-  </div>
+  </section>
 
-  <div class="toast" id="toast"></div>
-  <button class="fresh" id="freshPill" hidden>↑ New stories</button>
+  <div class="toast" id="toast" role="status"></div>
+  <button class="fresh" id="freshPill" hidden>Show new stories</button>
 </div>
 
 <script>
@@ -427,21 +281,79 @@
   "use strict";
 
   // ---------- helpers ----------
+  function $(id){return document.getElementById(id);}
   function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
-    return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&apos;"}[c];});}
+    return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
   function safeUrl(u){u=String(u||"").trim();return /^https?:\/\//i.test(u)?u:"";}
-  function inlineMd(s){return s.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
-    .replace(/(^|[^*])\*([^*]+)\*/g,"$1<em>$2</em>").replace(/\*\*/g,"");}
+  function inlineMd(s){return s.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/\*/g,"");}
   function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60)||"item";}
-  function icClose(){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';}
-  function icBm(){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>';}
-  function icOpen(){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg>';}
-  function icDown(){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>';}
-  function prettyDate(iso){var d=new Date(iso+"T00:00:00");if(isNaN(d))return iso;
-    return d.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});}
-  function shortDate(iso){var d=new Date(iso+"T00:00:00");if(isNaN(d))return iso;
-    return d.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"});}
+  function ic(d){return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';}
+  var IC={bm:ic('<path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/>'),out:ic('<path d="M7 17L17 7M9 7h8v8"/>'),
+    x:ic('<path d="M6 6l12 12M18 6L6 18"/>'),l:ic('<path d="M15 18l-6-6 6-6"/>'),r:ic('<path d="M9 18l6-6-6-6"/>')};
+  function day(iso){return new Date(iso+"T00:00:00");}
+  function prettyDate(iso){var d=day(iso);return isNaN(d)?iso:d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"});}
+  function shortDate(iso){var d=day(iso);return isNaN(d)?iso:d.toLocaleDateString("en-IN",{day:"numeric",month:"short"});}
+  function isoOf(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
   function host(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return "";}}
+  function norm(s){return String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"");}
+  function lsGet(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
+  function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+  var GONE={"Case brief":1,"Guesstimate":1,"Framework":1};      // practice lanes in older editions
+
+  // Terms: full name + what it means in plain words. They are underlined in stories, and the quiz draws on them.
+  var TERMS={
+    "RBI":["Reserve Bank of India","India's central bank. It sets interest rates, manages the rupee and supervises banks."],
+    "SEBI":["Securities and Exchange Board of India","The regulator for India's stock markets, mutual funds and IPOs."],
+    "CPI":["Consumer Price Index","Tracks what households pay for everyday goods. It is the usual measure of retail inflation."],
+    "WPI":["Wholesale Price Index","Tracks prices at the wholesale level, before goods reach shops."],
+    "MPC":["Monetary Policy Committee","The six-member RBI panel that votes on interest rates."],
+    "GDP":["Gross Domestic Product","The value of everything a country produces in a period. The main measure of an economy's size."],
+    "FPI":["Foreign Portfolio Investor","An overseas investor buying Indian shares and bonds, without running the business."],
+    "FII":["Foreign Institutional Investor","An overseas fund or institution investing in Indian markets."],
+    "FDI":["Foreign Direct Investment","Overseas money that buys lasting ownership in a business, such as a factory or a large stake."],
+    "IPO":["Initial Public Offering","The first time a company sells its shares to the public."],
+    "OFS":["Offer for Sale","Existing owners sell their shares. The money goes to them, not to the company."],
+    "GMP":["Grey Market Premium","The unofficial extra price traders quote for an IPO share before it lists. Nobody regulates it."],
+    "QIB":["Qualified Institutional Buyer","Large professional investors, such as mutual funds and insurers, with their own share of an IPO."],
+    "NSE":["National Stock Exchange","India's largest stock exchange by trading. Its main index is the Nifty 50."],
+    "BSE":["Bombay Stock Exchange","Asia's oldest stock exchange. Its main index is the Sensex."],
+    "MCX":["Multi Commodity Exchange","The Indian exchange where gold, silver, crude and metals contracts trade."],
+    "FOMC":["Federal Open Market Committee","The group inside the US Federal Reserve that decides US interest rates."],
+    "Fed":["US Federal Reserve","America's central bank. Its rate decisions move money around the world, including India."],
+    "ECB":["European Central Bank","The central bank for countries that use the euro."],
+    "OPEC":["Organization of the Petroleum Exporting Countries","A group of oil producers that coordinates output, which affects oil prices."],
+    "GST":["Goods and Services Tax","India's single indirect tax on most goods and services."],
+    "UPI":["Unified Payments Interface","India's instant bank-to-bank payment system, used by apps like PhonePe and Google Pay."],
+    "NPCI":["National Payments Corporation of India","The body that runs UPI, RuPay and other payment systems."],
+    "NBFC":["Non-Banking Financial Company","A lender that gives loans like a bank but cannot take ordinary savings deposits."],
+    "NPA":["Non-Performing Asset","A loan where repayments are more than 90 days overdue."],
+    "PLI":["Production-Linked Incentive","A government scheme that pays companies for making more goods in India."],
+    "EBITDA":["Earnings before interest, tax, depreciation and amortisation","A rough measure of profit from running the business, before financing and accounting costs."],
+    "PAT":["Profit After Tax","What is left for shareholders after every cost and tax."],
+    "M&A":["Mergers and Acquisitions","Companies combining with, or buying, other companies."],
+    "ARPU":["Average Revenue Per User","How much a company earns from each customer. Watched closely in telecom."],
+    "GMV":["Gross Merchandise Value","The total value of goods sold on a platform. It is not the platform's own revenue."],
+    "CCI":["Competition Commission of India","The watchdog that stops companies from abusing market power or fixing prices."],
+    "IRDAI":["Insurance Regulatory and Development Authority of India","The regulator for insurance companies."],
+    "ED":["Enforcement Directorate","The agency that investigates money laundering and foreign exchange violations."],
+    "PMLA":["Prevention of Money Laundering Act","The law used to investigate and seize money earned through crime."],
+    "MeitY":["Ministry of Electronics and Information Technology","The ministry in charge of India's IT, internet and electronics policy."],
+    "MEA":["Ministry of External Affairs","The ministry that handles India's foreign relations."],
+    "MoU":["Memorandum of Understanding","A written statement of intent between two sides. It is usually not a binding contract."],
+    "FTA":["Free Trade Agreement","A deal where countries cut or remove import duties on each other's goods."],
+    "Section 301":["Section 301 of the US Trade Act","A US law that lets Washington put duties on countries it says trade unfairly."],
+    "GTRI":["Global Trade Research Initiative","A Delhi-based think tank that studies trade policy."],
+    "BRICS":["Brazil, Russia, India, China, South Africa and partners","A group of large emerging economies that coordinate on trade and politics."],
+    "ISRO":["Indian Space Research Organisation","India's space agency."],
+    "EV":["Electric Vehicle","A vehicle that runs on a battery and motor instead of an engine."],
+    "TNT":["Trinitrotoluene","An explosive used mostly in military munitions."],
+    "delimitation":["Delimitation","Redrawing constituency boundaries, usually to match changes in population."],
+    "LLM":["Large Language Model","An AI system trained on huge amounts of text to understand and write language."],
+    "GPU":["Graphics Processing Unit","A chip that does many calculations at once, which makes it the workhorse for training AI."],
+    "AGI":["Artificial General Intelligence","A hoped-for AI that could do most intellectual work as well as people."],
+    "T20I":["Twenty20 International","A 20-overs-a-side cricket match between two countries."],
+    "InvIT":["Infrastructure Investment Trust","A fund that owns income-earning infrastructure and pays most of the cash to unit holders."]
+  };
 
   // ---------- parser ----------
   function pullLinks(text){var links=[];var stripped=text.replace(/\[([^\]]+)\]\(([^)]+)\)/g,function(_,label,url){
@@ -474,395 +386,287 @@
     flush();
     var tone=introLines.map(function(l){return l.replace(/^\*\*Tone:?\*\*\s*/i,"").trim();}).filter(Boolean).join("\n");
     return {deck:pfx||"news",date:date,displayDate:displayDate||prettyDate(date),tone:tone,
-      sections:sections.filter(function(s){return s.items.length;})};}
+      sections:sections.filter(function(s){return s.items.length&&!GONE[s.title];})};}
 
-  // flatten an edition into ordered cards
+
+  // ---------- cards ----------
+  function linkOf(c){return c.kind==="worth"?safeUrl(c.url):(c.links&&c.links[0]?safeUrl(c.links[0].url):"");}
+  function srcOf(c){return c.kind==="worth"?(c.source||host(c.url)):(c.links&&c.links[0]?c.links[0].label:"");}
+  // News: cover -> today's 10 -> finish card -> everything else by section. AI and IPOs: cover -> stories -> end.
   function toCards(ed){
-    var cards=[];
-    cards.push({kind:"intro",deck:ed.deck,date:ed.date,displayDate:ed.displayDate,tone:ed.tone});
-    ed.sections.forEach(function(s){
-      var label=/worth opening/i.test(s.title)?"Worth opening":s.title;
-      s.items.forEach(function(it){var c=Object.assign({},it);c.chip=label;c.deck=ed.deck;cards.push(c);});
-    });
-    var total=cards.length-1;               // number of story/worth cards (excludes intro)
-    for(var i=1;i<cards.length;i++){cards[i].n=i;cards[i].total=total;}
-    cards[0].total=total;                    // intro shows "<total> stories"
-    cards.push({kind:"end",deck:ed.deck,date:ed.date,total:total});
-    return cards;
+    var out=[{kind:"cover"}],seen={},brief=[],rest=[];
+    function add(list,s){s.items.forEach(function(it){var u=linkOf(it)||it.id;if(seen[u])return;seen[u]=1;
+      var c=Object.assign({},it);c.chip=/worth opening/i.test(s.title)?"Worth opening":s.title;c.deck=ed.deck;list.push(c);});}
+    if(ed.brief)ed.brief.sections.forEach(function(s){add(brief,s);});
+    ed.sections.forEach(function(s){add(rest,s);});
+    brief.forEach(function(c,i){c.group="brief";c.n=i+1;c.total=brief.length;out.push(c);});
+    if(brief.length)out.push({kind:"done",total:brief.length,more:rest.length});
+    rest.forEach(function(c,i){c.group="rest";c.n=i+1;c.total=rest.length;out.push(c);});
+    out.push({kind:"end",total:rest.length});
+    return out;
   }
 
-  // ---------- render ----------
-  // "‖" splits a curated card into what's shown and what's behind a reveal (active recall).
-  function sumHTML(why,label){
-    if(!why)return "";
-    var at=why.indexOf("‖");
-    if(at<0||!label)return '<p class="sum">'+renderSum(why.replace("‖","¶"))+'</p>';
-    return '<div class="sum">'+renderSum(why.slice(0,at))+
-      '<details class="reveal"><summary>'+esc(label)+'</summary><div>'+renderSum(why.slice(at+1))+'</div></details></div>';
-  }
-  function renderSum(s){
-    var h=inlineMd(esc(s));
-    // colour signed percentage moves: green for +, red for - / − (kept to % to avoid ranges/dates)
-    h=h.replace(/([+−-])(\d[\d,]*\.?\d*)(\s?%)/g,function(m,sign){
-      return '<span class="chg '+(sign==="+"?"up":"down")+'">'+m+'</span>';});
-    return h.replace(/\s*¶\s*/g,"<br>");
-  }
-  var ACRONYMS={"RBI":"Reserve Bank of India","CPI":"Consumer Price Index","MPC":"Monetary Policy Committee","GDP":"Gross Domestic Product","FPI":"Foreign Portfolio Investors","FII":"Foreign Institutional Investors","IPO":"Initial Public Offering","NSE":"National Stock Exchange","BSE":"Bombay Stock Exchange","MCX":"Multi Commodity Exchange","FOMC":"Federal Open Market Committee","Fed":"US Federal Reserve","ECB":"European Central Bank","BoE":"Bank of England","BoJ":"Bank of Japan","VIX":"Volatility Index","WTI":"West Texas Intermediate crude","OMC":"Oil Marketing Company","OMO":"Open Market Operations","VRRR":"Variable Rate Reverse Repo","CAD":"Current Account Deficit","PPI":"Producer Price Index","GST":"Goods and Services Tax","UPI":"Unified Payments Interface","MDR":"Merchant Discount Rate","NPCI":"National Payments Corporation of India","SEBI":"Securities and Exchange Board of India","PMLA":"Prevention of Money Laundering Act","ED":"Enforcement Directorate","CIC":"Core Investment Company","NBFC":"Non-Banking Financial Company","BRICS":"Brazil, Russia, India, China, South Africa & partners","UCC":"Uniform Civil Code","MEA":"Ministry of External Affairs","MCD":"Municipal Corporation of Delhi","GMP":"Grey Market Premium","OFS":"Offer For Sale","QIB":"Qualified Institutional Buyer","S&P":"Standard & Poor's","M&A":"Mergers & Acquisitions","T20I":"Twenty20 International","ISL":"Indian Super League","ISRO":"Indian Space Research Organisation","DU":"Delhi University","AOV":"Average Order Value","ARPU":"Average Revenue Per User","CASK":"Cost per Available Seat-Kilometre","RASK":"Revenue per Available Seat-Kilometre","EDLP":"Everyday Low Pricing","SKU":"Stock Keeping Unit","RTO":"Return To Origin (failed delivery)","COD":"Cash On Delivery","MECE":"Mutually Exclusive, Collectively Exhaustive","PLI":"Production-Linked Incentive","EV":"Electric Vehicle","KYC":"Know Your Customer","CCI":"Competition Commission of India","AVOD":"Ad-supported Video On Demand","SVOD":"Subscription Video On Demand","RICE":"Reach, Impact, Confidence, Effort","HEART":"Happiness, Engagement, Adoption, Retention, Task success","AARRR":"Acquisition, Activation, Retention, Referral, Revenue","CIRCLES":"Comprehend, Identify, Report, Cut, List, Evaluate, Summarise","GMV":"Gross Merchandise Value","CAC":"Customer Acquisition Cost","LTV":"Customer Lifetime Value","TAM":"Total Addressable Market","NCR":"National Capital Region","IRDAI":"Insurance Regulatory and Development Authority of India"};
-  function glossHTML(text){
-    text=" "+String(text||"")+" "; var out=[];
-    for(var k in ACRONYMS){
-      var ke=k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
-      if(new RegExp("(^|[^A-Za-z0-9])"+ke+"([^A-Za-z0-9]|$)").test(text)){out.push('<b>'+esc(k)+'</b> '+esc(ACRONYMS[k]));}
-      if(out.length>=5)break;
-    }
-    return out.length?'<div class="gloss">'+out.join(" · ")+'</div>':"";
-  }
-  // Section tints, monograms and thumbnails (Apple-style colour + identity without clutter).
   var TINTS={"World":"world","Top stories":"world","Latest headlines":"world","India":"india","Business & markets":"biz",
-    "Startups & tech":"tech","Tech & AI":"tech","Science & health":"ai","Sports":"sport",
-    "Case brief":"practice","Guesstimate":"practice","Framework":"practice"};
-  function tintFor(chip,deck){return deck==="ipo"?"ipo":deck==="ai"?"ai":(TINTS[chip]||"accent");}
-  var MONO_T=["world","india","biz","tech","sport","ai"];
-  function initials(name){var w=String(name||"").replace(/[^A-Za-z0-9 ]/g," ").split(/\s+/).filter(function(x){
-    return x&&!/^(the|of|and|ltd|limited|india)$/i.test(x);});
-    return ((w[0]||"?").charAt(0)+(w[1]?w[1].charAt(0):"")).toUpperCase();}
-  function monoTint(name){var h=0;String(name).split("").forEach(function(ch){h=(h*31+ch.charCodeAt(0))>>>0;});return MONO_T[h%MONO_T.length];}
-  function photoTag(u,eager){return '<img src="'+esc(u)+'" alt="" loading="'+(eager?"eager":"lazy")+'" decoding="async" referrerpolicy="no-referrer">';}
-  // Opening-card list: the first photo story from each of the first sections, so it reads like a cover.
-  function topPicks(n){var st=CARDS.filter(function(x){return x.kind==="story";}),out=[],secs={};
-    st.forEach(function(x){if(out.length<n&&x.img&&!secs[x.chip]){secs[x.chip]=1;out.push(x);}});
-    st.forEach(function(x){if(out.length<n&&out.indexOf(x)<0)out.push(x);});
-    return out.sort(function(a,b){return a.n-b.n;});}
-  function thumbHTML(x){return '<span class="t-th" data-tint="'+(x.deck==="ipo"?monoTint(x.headline):tintFor(x.chip,x.deck))+'">'+
-    esc(initials(x.headline))+(x.img?photoTag(x.img,true):'')+'</span>';}   // the cover's thumbs load at once
+    "Startups & tech":"tech","Tech & AI":"tech","Science & health":"ai","Sports":"sport"};
+  function tintFor(c){return c.deck==="ipo"?"biz":c.deck==="ai"?"ai":(TINTS[c.chip]||"world");}
+  function photo(u,eager){return '<img src="'+esc(u)+'" alt="" loading="'+(eager?"eager":"lazy")+'" decoding="async" referrerpolicy="no-referrer">';}
 
-  // IPO cards carry "**Label:** value ¶" fields (scripts/build_digest.py ipo_card) -> status, GMP panel, facts grid.
+  var TERM_KEYS=Object.keys(TERMS).sort(function(a,b){return b.length-a.length;});
+  function termRe(k){return new RegExp("(^|[^A-Za-z0-9&;])("+esc(k).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")(?![A-Za-z0-9]|\\(M\\))");}
+  function termsIn(text){var t=esc(text);return TERM_KEYS.filter(function(k){return termRe(k).test(t);});}
+  function rich(s){
+    var h=inlineMd(esc(s)),slots=[];
+    TERM_KEYS.forEach(function(k){h=h.replace(termRe(k),function(_,pre,w){
+      slots.push('<button class="term" data-term="'+esc(k)+'">'+w+'</button>');return pre+"\u0001"+(slots.length-1)+"\u0002";});});
+    // signed percentage moves: green up, red down
+    h=h.replace(/(^|[\s(])([+\u2212-])(\d[\d,]*\.?\d*\s?%)/g,function(_,p,sign,n){return p+'<span class="chg '+(sign==="+"?"up":"down")+'">'+sign+n+'</span>';});
+    return h.replace(/\s*[¶‖]\s*/g,"<br>").replace(/\u0001(\d+)\u0002/g,function(_,i){return slots[+i];});
+  }
+  // A blurb that only repeats the headline adds nothing.
+  function blurb(c){var a=norm(c.headline),b=norm(c.why);return !b||a===b||a.indexOf(b)>=0||(b.indexOf(a)===0&&b.length<a.length+20)?"":c.why;}
+  function minutes(list){var w=0;list.forEach(function(c){w+=(c.headline+" "+(c.why||"")).split(/\s+/).length;});return Math.max(1,Math.round(w/190));}
+
   function ipoFields(why){var f={};String(why||"").split(/\s*¶\s*/).forEach(function(seg){
-    var m=seg.match(/^\*\*([^*:]+):\*\*\s*(.*)$/);if(m)f[m[1].trim()]=m[2].trim();});return f;}
-  function ipoBodyHTML(c){
-    var f=ipoFields(c.why),st=f["Status"]||"",cls=/today/i.test(st)?"today":/^open /i.test(st)?"open":/^opens/i.test(st)?"soon":"";
-    var g=f["GMP"]||"",gv=(g.match(/^(-?\s*₹\s*-?[\d,.]+)/)||[])[1],gp=(g.match(/([+−-]\d[\d.]*\s?%)/)||[])[1];
-    var gmp=gv?'<div class="ipo-gmp"><span class="k">GMP</span><span class="v">'+esc(gv.replace(/\s+/g,""))+'</span>'+
-        (gp?renderSum(gp):"")+'<span class="note">Grey-market premium · est. listing gain over the top of the band · unofficial</span></div>'
-      :'<div class="ipo-gmp none"><span class="k">GMP</span><span class="v">Not quoted yet</span></div>';
-    var lot=f["Lot"]||"",lm=lot.match(/^(.*?)\s*\((₹[^)]+)\)$/);
-    function cell(k,v,small,wide){return v?'<div'+(wide?' class="wide"':'')+'><dt>'+esc(k)+'</dt><dd>'+esc(v)+(small?'<small>'+esc(small)+'</small>':'')+'</dd></div>':"";}
-    var type=f["Type"]||"",split=/\+/.test(type)?type.charAt(0).toUpperCase()+type.slice(1):"";
-    if(split)type="Fresh + OFS";             // the ₹ split goes under the issue size, keeping the grid even
-    return '<div class="card-body"><div class="ipo-head"><span class="mono" data-tint="'+monoTint(c.headline)+'">'+
-      esc(initials(c.headline))+'</span><h2 class="hl">'+esc(c.headline)+'</h2></div>'+
-      (st?'<span class="ipo-status '+cls+'">'+esc(st)+'</span>':'')+
-      (f["Industry"]?'<p class="ipo-ind">'+esc(f["Industry"])+'</p>':'')+gmp+
-      '<dl class="ipo-grid">'+cell("Issue size",f["Size"],split)+cell("Type",type)+
-        cell("Price band",f["Price band"])+cell("Lot",lm?lm[1]:lot,lm?lm[2]+" for one lot":"")+
-        cell("Bidding",f["Dates"])+cell("Listing",f["Listing"])+cell("Subscribed",(f["Subscribed"]||"").replace(/\s*\(.*$/,""),((f["Subscribed"]||"").match(/\((.*)\)/)||[])[1],true)+'</dl></div>';
+    var m=seg.match(/^\*\*([^*:]+):\*\*\s*(.*)$/);if(m)f[m[1].trim()]=m[2].trim();});
+    var g=f["GMP"]||"";f.gv=((g.match(/^(-?\s*₹\s*-?[\d,.]+)/)||[])[1]||"").replace(/\s+/g,"");f.gp=((g.match(/([+\u2212-]\d[\d.]*)\s?%/)||[])[1]||"");
+    if(f.gp)f.gp=f.gp.replace(/\.0$/,"")+"%";
+    var s=(f["Subscribed"]||"").match(/^([\d.,]+x)\s*(?:\((.*)\))?/);f.sv=s?s[1]:"";f.sa=(s&&s[2]||"").replace(/^as of /,"");return f;}
+  function pct(p){return p?'<span class="chg '+(/^\+0(\.0)?%$/.test(p)?"":p[0]==="+"?"up":"down")+'">'+esc(p)+'</span>':"";}
+  function foot(c){
+    var url=linkOf(c),on=SAVED.has(c.id);
+    return '<div class="foot">'+(url?'<a class="btn quiet open" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer"><span>Read on '+esc(srcOf(c)||host(url))+'</span>'+IC.out+'</a>':'<span class="open"></span>')+
+      '<button class="btn quiet save" aria-pressed="'+on+'" aria-label="Save this story">'+IC.bm+'</button></div>';
   }
-  function cardHTML(c,idx){
-    if(c.kind==="intro"){
-      var title=c.deck==="ai"?"AI":c.deck==="ipo"?"IPOs":"Today";
-      var top=topPicks(3);
-      return '<section class="card intro" data-idx="'+idx+'" data-tint="'+(c.deck==="ai"?"ai":c.deck==="ipo"?"ipo":"accent")+'">'+
-        '<div class="card-body today">'+
-          '<div class="t-date">'+esc(c.displayDate)+'</div>'+
-          '<h1 class="t-title">'+title+'</h1>'+
-          (c.tone?c.tone.split("\n").map(function(t){return '<p class="sum">'+inlineMd(esc(t))+'</p>';}).join(""):'')+
-          (top.length?'<div class="t-list"><div class="t-list-h">'+(c.deck==="ipo"?"Closing soonest":"Top stories")+'</div>'+
-            top.map(function(x){return '<button class="t-item" data-go="'+x.n+'" data-tint="'+tintFor(x.chip,x.deck)+'">'+thumbHTML(x)+
-              '<span class="t-txt"><span class="t-k">'+esc(x.chip||"")+'</span><span class="t-h">'+esc(x.headline)+'</span></span></button>';}).join("")+
-          '</div>':'')+
-        '</div>'+
-        '<div class="hint">'+icDown()+'<span>SWIPE</span></div>'+
-        (c.total?'<div class="intro-pos">0/'+c.total+'</div>':'')+
-        '<div class="byline">Pratik Singh</div>'+
-      '</section>';
-    }
-    if(c.kind==="end"){
-      return '<section class="card end" data-idx="'+idx+'">'+
-        '<div class="big">'+(c.deck==="ipo"?"That’s every IPO.":"That’s the brief.")+'</div>'+
-        '<p>'+(c.deck==="ipo"?"Open and upcoming mainboard issues for "+esc(shortDate(c.date))+". GMP updates through the day."
-          :"You’re all caught up for "+esc(shortDate(c.date))+". Fresh stories land through the day.")+'</p>'+
-        '<button class="restart" data-restart>Back to top</button>'+
-      '</section>';
-    }
-    var isSaved=SAVED.has(c.id);
-    var url=c.kind==="worth"?safeUrl(c.url):(c.links&&c.links[0]?safeUrl(c.links[0].url):"");
-    var srcName=c.kind==="worth"?(c.source||host(url)):(c.links&&c.links[0]?c.links[0].label:host(url));
-    var longCls=(c.headline.length>90||(c.why||"").length>260)?" long":"";
-    var PRACTICE={"Case brief":"Structure it yourself, then reveal","Guesstimate":"Try it first, then reveal the approach","Framework":""};
-    if(c.chip in PRACTICE)longCls+=" brief";
-    var open=url?'<a class="act open" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="Open source"><span class="ic">'+icOpen()+'</span><span class="lbl">Open</span></a>':'';
-    var isIpo=c.deck==="ipo",photo=(!isIpo&&c.img)?'<figure class="ph">'+photoTag(c.img)+'</figure>':'';
-    return '<section class="card'+(isIpo?" ipo":longCls)+(photo?" has-img":"")+'" data-idx="'+idx+'" data-id="'+esc(c.id)+'" data-tint="'+tintFor(c.chip,c.deck)+'">'+
-      (isIpo?ipoBodyHTML(c):
-      '<div class="card-body">'+photo+'<div class="sec-k">'+esc(c.chip||"")+'</div><h2 class="hl">'+inlineMd(esc(c.headline))+'</h2>'+
-      sumHTML(c.why,PRACTICE[c.chip])+'</div>'+
-      glossHTML(c.headline+" "+(c.why||"")))+
-      '<div class="card-foot">'+
-        '<div class="via">'+(c.n?'<span class="pos">'+c.n+'/'+c.total+'</span>':'')+(srcName?'via <b>'+esc(srcName)+'</b>':'')+'</div>'+
-        '<div class="rail">'+
-          '<button class="act save" aria-pressed="'+(isSaved?"true":"false")+'" aria-label="Save story"><span class="ic">'+icBm()+'</span><span class="lbl">'+(isSaved?"Saved":"Save")+'</span></button>'+
-          open+
-        '</div>'+
-      '</div>'+
-    '</section>';
+  function ipoCard(c){
+    var f=ipoFields(c.why),lot=(f["Lot"]||"").match(/^(.*?)\s*\((₹[^)]+)\)$/),type=f["Type"]||"",split=/\+/.test(type);
+    function row(k,v,small){return v?'<div><dt>'+k+'</dt><dd>'+esc(v)+(small?'<small>'+esc(small)+'</small>':'')+'</dd></div>':"";}
+    return '<div class="body"><p class="meta'+(/today/i.test(f["Status"])?' today':'')+'">'+esc(f["Status"]||"")+'</p><h2 class="hl">'+esc(c.headline)+'</h2>'+
+      (f["Industry"]?'<p class="ind">'+esc(f["Industry"])+'</p>':'')+
+      '<div class="big2"><div><div class="k"><button class="term" data-term="GMP">GMP</button></div>'+(f.gv?'<div class="v">'+esc(f.gv)+'</div><div class="x">'+pct(f.gp)+' over price</div>':'<div class="v na">Not quoted yet</div>')+'</div>'+
+      '<div><div class="k">Subscribed</div>'+(f.sv?'<div class="v">'+esc(f.sv)+'</div><div class="x">'+esc(f.sa)+'</div>':'<div class="v na">'+(/^opens/i.test(f["Status"])?"Not open yet":"No figure yet")+'</div>')+'</div></div>'+
+      '<dl class="facts">'+row("Price band",f["Price band"])+row("One lot",lot?lot[2]:f["Lot"],lot?lot[1]:"")+row("Bidding",f["Dates"])+row("Listing",f["Listing"])+
+        row("Issue size",f["Size"])+row("Type",split?type.replace(/^fresh/,"Fresh").replace(/ \+ /," + "):type.charAt(0).toUpperCase()+type.slice(1))+'</dl>'+
+      '<p class="fine">GMP is an unofficial quote and often wrong. Don’t rely on it alone.</p></div>'+foot(c);
   }
-
-  function openMenu(){secMenu.hidden=false;secTrigger.setAttribute("aria-expanded","true");}
-  function closeMenu(){secMenu.hidden=true;secTrigger.setAttribute("aria-expanded","false");}
-  function buildFilters(){
-    FILTERS=[]; var prev=null;
-    CARDS.forEach(function(c,i){ if(c.chip){ if(c.chip!==prev){FILTERS.push({label:c.chip,idx:i});} prev=c.chip; } });
-    secMenu.innerHTML=FILTERS.map(function(f){
-      return '<button class="sec-item" data-idx="'+f.idx+'">'+esc(f.label)+'</button>';}).join("");
-    secnav.hidden=!FILTERS.length; secCurrent.textContent="Sections"; LAST_SEC=-1; closeMenu();
+  function storyCard(c){
+    var b=blurb(c),len=c.headline.length,size=len>110?" s":len>70?" m":"";
+    var hl='<h2 class="hl'+size+'">'+inlineMd(esc(c.headline))+'</h2>',meta='<p class="meta"><b>'+esc(c.chip)+'</b>'+(srcOf(c)?' from '+esc(srcOf(c)):'')+'</p>';
+    return (c.img?'<figure class="ph">'+photo(c.img)+'</figure>':'<div class="panel">'+hl+'</div>')+
+      '<div class="body">'+meta+(c.img?hl:'')+(b?'<p class="sum">'+rich(b)+'</p>':'<p class="sum">The source gave no summary for this one. Open it to read more.</p>')+'</div>'+foot(c);
   }
-  function renderDeck(){
-    if(!EDITIONS.length){
-      deck.hidden=true; hud.hidden=true; state.hidden=false;
-      state.innerHTML='<div class="big">No digest yet</div><div>Your next edition lands here automatically.</div>';
-      return;
-    }
-    var ed=EDITIONS[CUR];
-    CARDS=toCards(ed);
-    deck.innerHTML=CARDS.map(cardHTML).join("");
-    deck.classList.toggle("motion",MOTION);
-    buildFilters();
-    deck.hidden=false; state.hidden=true; hud.hidden=false;
-    editionDate.textContent=shortDate(ed.date);
-    prevDay.disabled=(CUR>=EDITIONS.length-1);
-    nextDay.disabled=(CUR<=0);
-    deck.scrollTop=0;
-    updateProgress();
+  function groupCards(g){return CARDS.filter(function(c){return c.group===g;});}
+  function mainGroup(){return groupCards("brief").length?groupCards("brief"):groupCards("rest");}
+  function readShare(){var g=mainGroup();return g.length?g.filter(function(c){return READ[c.id];}).length/g.length:0;}
+  function coverCard(){
+    var ed=EDITIONS[CUR],g=mainGroup(),brief=groupCards("brief").length>0,ipo=ed.deck==="ipo",today=ed.date===isoOf(new Date());
+    var done=g.filter(function(c){return READ[c.id];}).length,next=g.filter(function(c){return !READ[c.id];})[0],left=g.length-done;
+    var title=ipo?"IPOs":ed.deck==="ai"?"AI":today?"Today":shortDate(ed.date);
+    var line=ipo?g.filter(function(c){return c.chip==="Open now";}).length+" open, "+g.filter(function(c){return c.chip!=="Open now";}).length+" coming up"
+      :!left?"All "+g.length+" read. You’re up to date.":done?left+" of "+g.length+" stories left":g.length+" stories, about "+minutes(g)+" minutes";
+    var top='<div class="dawn"><div class="sun" style="--p:'+(ipo?.55:readShare())+'"></div>'+
+      '<div class="daybar"><button data-day="1" aria-label="Previous day"'+(CUR>=EDITIONS.length-1?" disabled":"")+'>'+IC.l+'</button><span>'+esc(prettyDate(ed.date))+'</span>'+
+      '<button data-day="-1" aria-label="Next day"'+(CUR<=0?" disabled":"")+'>'+IC.r+'</button></div><div class="copy"><h1>'+title+'</h1><p>'+line+'</p></div></div>';
+    if(ipo)return top+'<div class="cover-body"><div class="ipo-hd"><span>Company</span><span>Subscribed</span><span>GMP</span></div><div class="ipo-list">'+
+      g.map(function(c){var f=ipoFields(c.why);return '<button class="ipo-row" data-id="'+esc(c.id)+'"><span class="n"><b>'+esc(c.headline)+'</b><small'+(/today/i.test(f["Status"])?' class="today"':'')+'>'+esc(f["Status"]||"")+'</small></span>'+
+        '<span>'+(esc(f.sv)||"–")+'</span><span>'+(pct(f.gp)||"–")+'</span></button>';}).join("")+'</div></div>';
+    var rest=groupCards("rest"),lead=next||(brief?rest[0]:null),from=lead?CARDS.indexOf(lead):1;
+    var list=CARDS.slice(from).filter(function(c){return c.group;}).slice(0,4);
+    var cta=!left?(brief&&rest.length?"Browse "+rest.length+" more":"Read again"):done?"Continue reading":"Start reading";
+    return top+'<div class="cover-body">'+list.map(function(c){return '<button class="t-item" data-id="'+esc(c.id)+'" data-tint="'+tintFor(c)+'"><span class="t-th">'+(c.img?photo(c.img,true):"")+
+      '</span><span class="t-h">'+esc(c.headline)+'</span></button>';}).join("")+'</div><div class="foot"><button class="btn main" data-go="'+(lead?from:1)+'">'+cta+'</button></div>';
   }
-
-  function updateProgress(){
-    var h=deck.clientHeight||1;
-    var idx=Math.round(deck.scrollTop/h);
-    var max=Math.max(1,(deck.scrollHeight-h));
-    progressFill.style.width=(Math.min(1,deck.scrollTop/max)*100)+"%";
-    // the card in view "arrives" once (content settles in) and lends its tint to the top bar
-    var el=deck.children[idx];
-    if(el){if(!el.classList.contains("in"))el.classList.add("in");hud.setAttribute("data-tint",el.getAttribute("data-tint")||"accent");}
-    // reflect the active section in the dropdown (only when it changes)
-    var ai=-1;
-    for(var k=0;k<FILTERS.length;k++){ if(FILTERS[k].idx<=idx) ai=k; else break; }
-    if(ai!==LAST_SEC){
-      LAST_SEC=ai;
-      secCurrent.textContent = ai>=0 ? FILTERS[ai].label : "Sections";
-      var items=secMenu.children;
-      for(var j=0;j<items.length;j++){ items[j].classList.toggle("active", j===ai); }
-    }
-    // hide swipe hint after first move
-    if(deck.scrollTop>12){var hint=deck.querySelector(".hint");if(hint)hint.style.opacity="0";}
+  function weekHTML(){
+    var now=new Date(),mon=new Date(now);mon.setDate(now.getDate()-(now.getDay()+6)%7);
+    return '<ul class="week" aria-label="Days you finished this week">'+["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(function(n,i){var d=new Date(mon);d.setDate(mon.getDate()+i);
+      var iso=isoOf(d),on=DAYS[iso];return '<li class="'+(on?"on ":"")+(iso===isoOf(now)?"now":"")+'"><i></i><span>'+n+(on?'<span hidden> finished</span>':'')+'</span></li>';}).join("")+'</ul>';
   }
-
-  // ---------- saved sheet ----------
-  function renderSheet(){
-    var items=SAVED_ITEMS.slice().sort(function(a,b){return (b.savedAt||0)-(a.savedAt||0);});
-    if(!items.length){
-      sheetList.innerHTML='<div class="sheet-empty"><span class="big">Nothing saved yet</span>Tap <b>Save</b> on any story to keep it here. Your saves sync across your devices.</div>';
-      return;
-    }
-    sheetList.innerHTML=items.map(function(it){
-      var url=it.url||(it.links&&it.links[0]?it.links[0].url:"");
-      var meta=(it.bucket?esc(it.bucket):"")+(it.source?" · "+esc(it.source):"")+" · "+esc(shortDate(it.date));
-      var open=safeUrl(url)?'<a class="sbtn" href="'+esc(safeUrl(url))+'" target="_blank" rel="noopener noreferrer" aria-label="Open">'+icOpen()+'</a>':'';
-      return '<div class="srow" data-id="'+esc(it.id)+'">'+
-        '<div class="st">'+esc(it.headline)+'</div>'+
-        '<div class="smeta">'+meta+'</div>'+
-        open+
-        '<button class="sbtn" data-remove aria-label="Remove">'+icClose()+'</button>'+
-      '</div>';
-    }).join("");
+  function doneCard(c){
+    return '<div class="in"><div class="disc"></div><h2>That’s today’s '+c.total+'.</h2><p>You know what’s going on. This is a good place to put the phone down.</p>'+weekHTML()+
+      '<div class="stack"><button class="btn main" data-quiz>Quiz me on 3 terms</button>'+(c.more?'<button class="btn quiet" data-next>Browse '+c.more+' more</button>':'')+'</div></div>';
   }
-  function openSheetFn(){sheetTitle.textContent="Saved";renderSheet();scrim.classList.add("on");sheet.classList.add("on");}
-  function closeSheetFn(){scrim.classList.remove("on");sheet.classList.remove("on");}
+  function endCard(){
+    var d=EDITIONS[CUR].deck;
+    return '<div class="in"><div class="disc"></div><h2>'+(d==="ipo"?"That’s every IPO.":"Nothing left to read.")+'</h2><p>'+(d==="ipo"?"GMP and subscription figures update through the day.":"New stories arrive every few hours. Your next set of 10 is ready tomorrow morning.")+'</p>'+
+      '<div class="stack" style="margin-top:24px">'+(d==="ipo"?"":'<button class="btn main" data-quiz>Quiz me on 3 terms</button>')+'<button class="btn quiet" data-go="0">Back to the start</button></div></div>';
+  }
+  function cardHTML(c,i){
+    var cls=c.kind==="cover"?"cover":c.kind==="done"||c.kind==="end"?"done":c.deck==="ipo"?"ipo":"story";
+    var inner=c.kind==="cover"?coverCard():c.kind==="done"?doneCard(c):c.kind==="end"?endCard():c.deck==="ipo"?ipoCard(c):storyCard(c);
+    if(cls==="story"&&!c.img)cls+=" no-img";
+    return '<section class="card '+cls+'" data-idx="'+i+'"'+(c.id?' data-id="'+esc(c.id)+'" data-tint="'+tintFor(c)+'"':'')+'>'+inner+'</section>';
+  }
 
   // ---------- state ----------
-  var DB=null,EDITIONS=[],CARDS=[],CUR=0,SAVED=new Set(),SAVED_ITEMS=[],toastT=null,FILTERS=[],LAST_SEC=-1,
-      BY={news:[],ai:[],ipo:[]},MODE=({ai:1,ipo:1}[lsGet("md_mode")])?lsGet("md_mode"):"news";
-  var app=document.getElementById("app"),deck=document.getElementById("deck"),hud=document.getElementById("hud"),
-      state=document.getElementById("state"),editionDate=document.getElementById("editionDate"),
-      prevDay=document.getElementById("prevDay"),nextDay=document.getElementById("nextDay"),
-      openSaved=document.getElementById("openSaved"),savedCount=document.getElementById("savedCount"),
-      progressFill=document.getElementById("progressFill"),
-      secnav=document.getElementById("secnav"),secTrigger=document.getElementById("secTrigger"),
-      secCurrent=document.getElementById("secCurrent"),secMenu=document.getElementById("secMenu"),
-      scrim=document.getElementById("scrim"),
-      sheet=document.getElementById("sheet"),sheetClose=document.getElementById("sheetClose"),
-      sheetList=document.getElementById("sheetList"),toast=document.getElementById("toast"),
-      tabbar=document.getElementById("tabbar"),sheetTitle=document.getElementById("sheetTitle"),
-      aiTab=document.getElementById("aiTab"),ipoTab=document.getElementById("ipoTab"),
-      freshPill=document.getElementById("freshPill");
+  var EDITIONS=[],CARDS=[],CUR=0,AT=-1,FILTERS=[],SAVED=new Set(),SAVED_ITEMS=[],BY={news:[],ai:[],ipo:[]},
+      MODE=({ai:1,ipo:1}[lsGet("md_mode")])?lsGet("md_mode"):"news",READ=lsGet("md_read")||{},DAYS=lsGet("md_days")||{},toastT,readT,lastFocus;
+  var deck=$("deck"),hud=$("hud"),state=$("state"),tabbar=$("tabbar"),secMenu=$("secMenu"),secTrigger=$("secTrigger"),
+      explain=$("explain"),sheet=$("sheet"),scrim=$("scrim"),sheetList=$("sheetList"),toast=$("toast"),freshPill=$("freshPill");
+  var CALM=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  function showToast(msg){toast.textContent=msg;toast.classList.add("on");
-    clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("on");},1400);}
-  function refreshSavedCount(){savedCount.textContent=SAVED_ITEMS.length;savedCount.hidden=SAVED_ITEMS.length===0;}
-  function findCard(id){for(var i=0;i<CARDS.length;i++)if(CARDS[i].id===id)return CARDS[i];
-    for(var j=0;j<SAVED_ITEMS.length;j++)if(SAVED_ITEMS[j].id===id)return SAVED_ITEMS[j];return null;}
-
-  function toggleSave(id,btn){
-    var isSaved=SAVED.has(id);
-    if(isSaved){
-      SAVED.delete(id);
-      SAVED_ITEMS=SAVED_ITEMS.filter(function(x){return x.id!==id;});
-      if(DB)DB.doc("saved/"+id).delete().catch(function(){});
-    }else{
-      var it=findCard(id);if(!it)return;
-      SAVED.add(id);
-      var doc={id:it.id,date:it.date,bucket:it.bucket||it.chip||"",headline:it.headline,why:it.why||"",savedAt:Date.now()};
-      if(it.links)doc.links=it.links;if(it.url)doc.url=it.url;if(it.source)doc.source=it.source;
-      SAVED_ITEMS=SAVED_ITEMS.filter(function(x){return x.id!==id;});SAVED_ITEMS.push(doc);
-      if(DB)DB.doc("saved/"+id).set(doc).catch(function(){});
+  function render(){
+    if(!EDITIONS.length)return;
+    CARDS=toCards(EDITIONS[CUR]);
+    deck.innerHTML=CARDS.map(cardHTML).join("");
+    FILTERS=[];CARDS.forEach(function(c,i){if(!c.group)return;var l=c.group==="brief"?"Today’s "+c.total:c.chip,p=FILTERS[FILTERS.length-1];
+      if(p&&p.label===l)p.n++;else FILTERS.push({label:l,idx:i,n:1});});
+    secMenu.innerHTML=FILTERS.map(function(f){return '<button class="sec-item" data-go="'+f.idx+'"><span>'+esc(f.label)+'</span><span>'+f.n+'</span></button>';}).join("");
+    deck.hidden=false;state.hidden=true;deck.scrollTop=0;AT=-1;track();
+  }
+  function redrawCover(){var el=deck.children[0];if(el&&CARDS[0])el.innerHTML=coverCard();}
+  function track(){
+    var h=deck.clientHeight||1,i=Math.round(deck.scrollTop/h),c=CARDS[i];if(!c||i===AT)return;
+    AT=i;hideExplain();closeMenu();clearTimeout(readT);
+    hud.classList.toggle("off",!c.group);
+    if(c.group){
+      var f=0;FILTERS.forEach(function(x,k){if(x.idx<=i)f=k;});
+      $("secCurrent").textContent=FILTERS[f].label;$("pos").textContent=c.n+" of "+c.total;
+      $("progressFill").style.transform="scaleX("+c.n/c.total+")";
+      Array.prototype.forEach.call(secMenu.children,function(b,k){b.classList.toggle("active",k===f);});
+      // read = on screen for a second and a half
+      readT=setTimeout(function(){if(READ[c.id])return;READ[c.id]=Date.now();saveRead();redrawCover();},1500);
     }
-    persistSaved();
-    reflectSaved();
-    if(sheet.classList.contains("on"))renderSheet();
-    if(btn){var pressed=!isSaved;btn.setAttribute("aria-pressed",pressed?"true":"false");
-      var lbl=btn.querySelector(".lbl");if(lbl)lbl.textContent=pressed?"Saved":"Save";
-      btn.classList.remove("pop");void btn.offsetWidth;btn.classList.add("pop");}
-    showToast(isSaved?"Removed":"Saved");
+    if(c.kind==="done"){var g=groupCards("brief"),d=EDITIONS[CUR].date;
+      if(d===isoOf(new Date())&&g.filter(function(x){return READ[x.id];}).length>=g.length*.7&&!DAYS[d]){DAYS[d]=1;lsSet("md_days",DAYS);
+        deck.children[i].innerHTML=doneCard(c);}}
   }
-  function reflectSaved(){
-    refreshSavedCount();
-    deck.querySelectorAll(".card[data-id]").forEach(function(el){
-      var b=el.querySelector(".act.save");if(!b)return;
-      var on=SAVED.has(el.getAttribute("data-id"));
-      b.setAttribute("aria-pressed",on?"true":"false");
-      var lbl=b.querySelector(".lbl");if(lbl)lbl.textContent=on?"Saved":"Save";
-    });
+  function saveRead(){var cut=Date.now()-14*864e5;for(var k in READ)if(READ[k]<cut)delete READ[k];lsSet("md_read",READ);}
+  function goTo(i){var top=i*(deck.clientHeight||1);deck.scrollTo({top:top,behavior:CALM||Math.abs(i-AT)>2?"auto":"smooth"});
+    setTimeout(function(){if(Math.abs(deck.scrollTop-top)>4)deck.scrollTo({top:top});track();},450);}
+
+  // ---------- menu, explainer, sheets ----------
+  function closeMenu(){secMenu.hidden=true;secTrigger.setAttribute("aria-expanded","false");}
+  function hideExplain(){explain.hidden=true;}
+  function showTerm(k){var t=TERMS[k];if(!t)return;
+    explain.innerHTML='<div><b>'+esc(t[0]===k?k:k+": "+t[0])+'</b><p>'+esc(t[1])+'</p></div><button class="icon" data-x aria-label="Close explanation">'+IC.x+'</button>';explain.hidden=false;}
+  function openSheet(title){lastFocus=document.activeElement;$("sheetTitle").textContent=title;scrim.classList.add("on");sheet.classList.add("on");$("sheetClose").focus({preventScroll:true});}
+  function closeSheet(){if(!sheet.classList.contains("on"))return;scrim.classList.remove("on");sheet.classList.remove("on");if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true});}
+  function renderSaved(){
+    var items=SAVED_ITEMS.slice().sort(function(a,b){return (b.savedAt||0)-(a.savedAt||0);});
+    sheetList.innerHTML=items.length?items.map(function(it){var u=safeUrl(it.url||(it.links&&it.links[0]?it.links[0].url:"")),
+      t='<b>'+esc(it.headline)+'</b><small>'+esc([srcOf(it),shortDate(it.date)].filter(Boolean).join(", "))+'</small>';
+      return '<div class="srow" data-id="'+esc(it.id)+'">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+t+'</a>':'<div>'+t+'</div>')+
+        '<button class="icon" data-remove aria-label="Remove from saved">'+IC.x+'</button></div>';}).join("")
+      :'<p class="empty">Nothing saved yet. Tap the bookmark on a story to keep it here. Saved stories stay on this phone.</p>';
   }
+  // Quiz: three terms, taken first from the stories in this edition.
+  var QUIZ;
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function startQuiz(){
+    var pool=shuffle(termsIn(CARDS.map(function(c){return c.group&&c.deck!=="ipo"?c.headline+" "+(c.why||""):"";}).join(" ")));
+    shuffle(TERM_KEYS.slice()).forEach(function(k){if(pool.length<3&&pool.indexOf(k)<0)pool.push(k);});
+    QUIZ={keys:pool.slice(0,3),i:0,score:0};openSheet("Quick quiz");askQuiz();
+  }
+  function askQuiz(){
+    if(QUIZ.i>=QUIZ.keys.length){sheetList.innerHTML='<p class="q">'+QUIZ.score+' of '+QUIZ.keys.length+' right.</p><p class="empty" style="padding-bottom:8px">Any underlined word in a story explains itself when you tap it.</p><button class="btn main" data-close>Done</button>';return;}
+    var k=QUIZ.keys[QUIZ.i],opts=shuffle([k].concat(shuffle(TERM_KEYS.filter(function(x){return x!==k;})).slice(0,2)));
+    sheetList.innerHTML='<p class="q-n">Question '+(QUIZ.i+1)+' of '+QUIZ.keys.length+'</p><p class="q">What is '+esc(k)+'?</p>'+
+      opts.map(function(o){return '<button class="opt" data-opt="'+esc(o)+'">'+esc(TERMS[o][1])+'</button>';}).join("");
+  }
+  function answer(b){
+    var k=QUIZ.keys[QUIZ.i],ok=b.dataset.opt===k;if(ok)QUIZ.score++;
+    sheetList.querySelectorAll(".opt").forEach(function(o){o.disabled=true;if(o.dataset.opt===k){o.classList.add("right");o.insertAdjacentHTML("afterbegin","<em>"+(ok?"Correct: ":"Right answer: ")+esc(TERMS[k][0])+"</em>");}
+      else if(o===b){o.classList.add("wrong");o.insertAdjacentHTML("afterbegin","<em>That’s "+esc(o.dataset.opt)+"</em>");}});
+    sheetList.insertAdjacentHTML("beforeend",'<button class="btn main" data-qnext>'+(QUIZ.i<QUIZ.keys.length-1?"Next question":"See score")+'</button>');
+    sheetList.querySelector("[data-qnext]").focus({preventScroll:true});sheetList.scrollTop=9999;
+  }
+
+  // ---------- saving ----------
+  function showToast(m){toast.textContent=m;toast.classList.add("on");clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("on");},1400);}
+  function toggleSave(id){
+    var on=SAVED.has(id);
+    if(on){SAVED.delete(id);SAVED_ITEMS=SAVED_ITEMS.filter(function(x){return x.id!==id;});}
+    else{var it=CARDS.filter(function(c){return c.id===id;})[0];if(!it)return;SAVED.add(id);
+      SAVED_ITEMS.push({id:it.id,date:it.date,bucket:it.chip||"",headline:it.headline,why:it.why||"",links:it.links,url:it.url,source:it.source,savedAt:Date.now()});}
+    lsSet("md_saved",SAVED_ITEMS);reflectSaved();showToast(on?"Removed from saved":"Saved");
+  }
+  function reflectSaved(){var n=$("savedCount");n.textContent=SAVED_ITEMS.length;n.hidden=!SAVED_ITEMS.length;
+    deck.querySelectorAll(".card[data-id]").forEach(function(el){var b=el.querySelector(".save");if(b)b.setAttribute("aria-pressed",SAVED.has(el.dataset.id));});}
 
   // ---------- events ----------
-  var MOTION=!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
-  // A photo that fails to load is dropped (the card falls back to its text layout; a thumb shows its monogram).
+  // A photo that fails to load is replaced by the colour panel layout.
   deck.addEventListener("error",function(e){var t=e.target;if(!t||t.tagName!=="IMG")return;
-    var ph=t.closest(".ph");if(ph){var card=ph.closest(".card");ph.remove();if(card)card.classList.remove("has-img");}else t.remove();},true);
-  // Smooth scroll, but land there anyway if snapping swallowed it (some engines stall smooth scrolls on a snap deck).
-  function scrollDeck(top){deck.scrollTo({top:top,behavior:"smooth"});
-    setTimeout(function(){if(Math.abs(deck.scrollTop-top)>4)deck.scrollTo({top:top});},450);}
+    var card=t.closest(".story");if(!card){t.remove();return;}var c=CARDS[+card.dataset.idx];c.img="";card.classList.add("no-img");card.innerHTML=storyCard(c);},true);
   var raf=false;
-  deck.addEventListener("scroll",function(){if(raf)return;raf=true;requestAnimationFrame(function(){raf=false;updateProgress();});});
-  deck.addEventListener("click",function(e){
-    var go=e.target.closest("[data-go]");
-    if(go){scrollDeck(+go.getAttribute("data-go")*(deck.clientHeight||1));return;}
-    var save=e.target.closest(".act.save");
-    if(save){var host=save.closest(".card[data-id]");if(host){toggleSave(host.getAttribute("data-id"),save);}return;}
-    var rs=e.target.closest("[data-restart]");
-    if(rs){scrollDeck(0);}
+  deck.addEventListener("scroll",function(){if(raf)return;raf=true;requestAnimationFrame(function(){raf=false;track();});},{passive:true});
+  $("app").addEventListener("click",function(e){
+    function hit(s){return e.target.closest(s);}
+    var b;
+    if(b=hit(".term")){showTerm(b.dataset.term);return;}
+    if(!hit(".explain")||hit("[data-x]"))hideExplain();
+    if(b=hit("[data-day]")){CUR=Math.max(0,Math.min(EDITIONS.length-1,CUR+(+b.dataset.day)));render();return;}
+    if(b=hit("[data-go]")){closeMenu();goTo(+b.dataset.go);return;}
+    if(b=hit(".t-item,.ipo-row")){goTo(CARDS.findIndex(function(c){return c.id===b.dataset.id;}));return;}
+    if(hit("[data-next]")){goTo(AT+1);return;}
+    if(hit("[data-quiz]")){startQuiz();return;}
+    if(b=hit(".save")){toggleSave(b.closest(".card").dataset.id);return;}
+    if(hit("#secTrigger")){var o=secMenu.hidden;secMenu.hidden=!o;secTrigger.setAttribute("aria-expanded",String(o));return;}
+    if(!hit(".sec-menu"))closeMenu();
   });
-  // Opening a "reveal" scrolls that card's text to the answer (toggle doesn't bubble: capture).
-  deck.addEventListener("toggle",function(e){
-    var d=e.target; if(!d.classList||!d.classList.contains("reveal")||!d.open)return;
-    var sum=d.closest(".sum"); if(!sum)return;
-    sum.scrollTo({top:sum.scrollTop+d.getBoundingClientRect().top-sum.getBoundingClientRect().top-4,behavior:"smooth"});
-  },true);
-  deck.addEventListener("keydown",function(e){
-    if(e.key==="ArrowDown"||e.key==="PageDown"||e.key===" "){e.preventDefault();deck.scrollBy({top:deck.clientHeight,behavior:"smooth"});}
-    else if(e.key==="ArrowUp"||e.key==="PageUp"){e.preventDefault();deck.scrollBy({top:-deck.clientHeight,behavior:"smooth"});}
+  sheetList.addEventListener("click",function(e){var b;
+    if(b=e.target.closest("[data-remove]")){toggleSave(b.closest(".srow").dataset.id);renderSaved();return;}
+    if(b=e.target.closest(".opt")){answer(b);return;}
+    if(e.target.closest("[data-qnext]")){QUIZ.i++;askQuiz();return;}
+    if(e.target.closest("[data-close]"))closeSheet();
   });
-
-  function reflectMode(){tabbar.querySelectorAll("button[data-mode]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.mode===MODE));});}
-  // Tab bar: switch deck (keeping the date); tapping the active tab again goes back to the first card.
-  tabbar.addEventListener("click",function(e){var b=e.target.closest("button[data-mode]");
-    if(!b||!BY[b.dataset.mode].length)return;
-    if(b.dataset.mode===MODE){scrollDeck(0);return;}
+  $("openSaved").addEventListener("click",function(){renderSaved();openSheet("Saved");});
+  $("sheetClose").addEventListener("click",closeSheet);scrim.addEventListener("click",closeSheet);
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){closeSheet();closeMenu();hideExplain();return;}
+    if(sheet.classList.contains("on")){
+      if(e.key==="Tab"){var f=sheet.querySelectorAll("button:not(:disabled),a[href]"),a=f[0],z=f[f.length-1];
+        if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}}
+      return;}
+    if(e.target.closest&&e.target.closest("button,a")&&e.key===" ")return;
+    if(e.key==="ArrowDown"||e.key==="PageDown"||e.key===" "){e.preventDefault();goTo(Math.min(CARDS.length-1,AT+1));}
+    else if(e.key==="ArrowUp"||e.key==="PageUp"){e.preventDefault();goTo(Math.max(0,AT-1));}
+  });
+  // Tab bar: switch deck (keeping the date); tapping the current tab goes back to its cover.
+  tabbar.addEventListener("click",function(e){var b=e.target.closest("button[data-mode]");if(!b||!BY[b.dataset.mode].length)return;
+    if(b.dataset.mode===MODE){goTo(0);return;}
     var date=EDITIONS[CUR]&&EDITIONS[CUR].date;MODE=b.dataset.mode;lsSet("md_mode",MODE);EDITIONS=BY[MODE];
-    var i=EDITIONS.findIndex(function(x){return x.date===date;});CUR=i<0?0:i;reflectMode();renderDeck();deck.scrollTo({top:0});
-    if(MOTION){b.classList.remove("bounce");void b.offsetWidth;b.classList.add("bounce");
-      deck.classList.remove("swap");void deck.offsetWidth;deck.classList.add("swap");}});
-  prevDay.addEventListener("click",function(){if(CUR<EDITIONS.length-1){CUR++;renderDeck();}});
-  nextDay.addEventListener("click",function(){if(CUR>0){CUR--;renderDeck();}});
-  editionDate.addEventListener("click",function(){scrollDeck(0);});
-  secTrigger.addEventListener("click",function(e){e.stopPropagation();if(secMenu.hidden)openMenu();else closeMenu();});
-  secMenu.addEventListener("click",function(e){var b=e.target.closest(".sec-item");if(!b)return;
-    var i=+b.getAttribute("data-idx");closeMenu();scrollDeck(i*(deck.clientHeight||1));});
-  document.addEventListener("click",function(e){if(!secMenu.hidden&&!secnav.contains(e.target))closeMenu();});
+    CUR=Math.max(0,EDITIONS.findIndex(function(x){return x.date===date;}));reflectMode();render();});
+  function reflectMode(){tabbar.querySelectorAll("button[data-mode]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.mode===MODE));});}
+  window.addEventListener("resize",function(){var i=AT;if(i>0)deck.scrollTop=i*deck.clientHeight;});
 
-  openSaved.addEventListener("click",openSheetFn);
-  sheetClose.addEventListener("click",closeSheetFn);
-  scrim.addEventListener("click",closeSheetFn);
-  sheetList.addEventListener("click",function(e){
-    var rm=e.target.closest("[data-remove]");if(!rm)return;
-    var row=rm.closest(".srow");if(!row)return;
-    toggleSave(row.getAttribute("data-id"),null);renderSheet();
-  });
-  document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeSheetFn();closeMenu();}});
-  window.addEventListener("resize",updateProgress);
-
-  // ---------- boot ----------
-  // Baked-in latest edition so the app ALWAYS shows content instantly — even
-  // before, or entirely without, the live db. The db (when it connects) upgrades
-  // this with the full history and enables saving across devices.
-  var EMBEDDED=[{date:"2026-09-14",markdown:"# Monday, 14 September 2026\n\n**Markets:** Dalal Street is shut for Ganesh Chaturthi after Friday closed near three-month lows \u2014 Sensex down 121 pts, Nifty just under 23,400 \u2014 with Brent above $108 and the 10-year US yield knocking on 5%.\n**Off-market:** Saudi Arabia has shut the East-West pipeline that bypasses the Strait of Hormuz after a drone attack, and an Indian-crewed tanker was hit off Oman with one seafarer still missing.\n\n---\n\n## Top 3 today\n\n**1. Saudi pipeline shut, oil punches through $108**\nRiyadh closed the East-West crude line \u2014 the one artery that lets Gulf barrels skip the Strait of Hormuz \u2014 after a drone strike, and a fresh attack near Qeshm Island killed one crew member on an Iranian vessel. Brent settled at $108.03 (+3.27%), WTI at $103.42 (+3.37%), with Business Standard flagging a scenario where roughly 4% of global supply goes offline.\n*What to watch:* India imports ~85% of its crude, so this runs straight into the CAD, the rupee (95.57/$) and OMC marketing margins \u2014 HPCL is called out as the most exposed. Every extra $10 on Brent is the single biggest variable in the RBI's October MPC call. [The National](https://www.thenationalnews.com/business/energy/2026/09/14/oil-nears-108-after-saudi-arabia-shuts-pipeline-amid-attacks) \u00b7 [Al Jazeera](https://www.aljazeera.com/news/2026/9/12/saudi-arabia-shuts-critical-oil-pipeline-after-drone-attack-what-happened)\n\n**2. Fed week, and the G7 is hiking, not cutting**\nThe FOMC decides Wednesday with market-implied odds of a 25bp *hike* at 85\u201390% after August US CPI printed 3.4%. The ECB already moved on 10 September, lifting rates to 2.5% \u2014 Lagarde called it a \"no brainer\" \u2014 and the BoE and BoJ follow later in the week. Treasury Secretary Bessent is reportedly weighing intervention to stop the 10-year clearing 5% (it closed at 4.982%).\n*What to watch:* A synchronised G7 tightening into an energy shock is the 1970s playbook running in reverse order. For India it compresses the rate differential, pressures the rupee, and makes the RBI's \u20b91 trn liquidity drain look like pre-positioning rather than housekeeping. [CNBC](https://www.cnbc.com/2026/08/31/markets-see-warsh-endorsing-a-rate-hike-in-september.html) \u00b7 [CNBC \u2014 ECB](https://www.cnbc.com/2026/09/10/ecb-interest-rate-hike-lagarde-iran.html)\n\n**3. RBI forces the Tata Sons listing question**\nThe Reserve Bank has rejected Tata Sons' application to surrender its Core Investment Company registration \u2014 the manoeuvre that would have let it avoid a mandatory listing. The board meets on 17 September to take up both the IPO and the group's top leadership in the same sitting.\n*What to watch:* This would be the largest listing India has ever seen, and it arrives bundled with a succession question at the holdco. Watch Tata Sons' listed subsidiaries \u2014 the market has historically priced a Tata Sons IPO as a re-rating event for the whole group. [Business Standard](https://www.business-standard.com/companies/news/tata-sons-to-take-up-top-leadership-ipo-issues-on-sep-17-after-rbi-missive-126091300858_1.html) \u00b7 [Moneylife](https://www.moneylife.in/)\n\n---\n\n## Indian markets & macro\n\n**Markets closed today for Ganesh Chaturthi; Friday ended at three-month lows** \u2014 Sensex \u2212121 pts, Nifty a shade below 23,400, with crude and rising yields doing the damage. [Business Standard](https://www.business-standard.com/markets/capital-market-news/sensex-settles-121-pts-lower-nifty-ends-tad-below-23-400-level-126091100824_1.html)\n\n**RBI to drain \u20b91 trillion via OMO bond sales in September** \u2014 against a record ~\u20b911 trillion banking system surplus. A durable-liquidity withdrawal of this size is a tightening signal in everything but name. [Business Standard](https://www.business-standard.com/economy/news/rbi-to-drain-1-trillion-through-bond-sales-to-tackle-surplus-cash-126091101190_1.html)\n\n**August CPI is the week's number** \u2014 a Business Standard poll pencils in 4.5\u20135% against July's 4.45%, and a Reuters poll calls it a 20-month high on food and fuel. Print above 5% and the October MPC conversation changes shape. [Investing.com](https://www.investing.com/news/economy-news/india-august-consumer-inflation-likely-hit-20month-high-on-food-fuel-prices-reuters-poll-4892966)\n\n**Rupee at 95.57/$, down 5 paise** \u2014 traders cite a crude correction plus suspected RBI support on the bid. The defence gets more expensive if Brent holds three figures. [Business Standard](https://www.business-standard.com/economy)\n\n**HDFC Bank at a 52-week low, down ~30% in 2026** \u2014 and management has submitted two names to the RBI to succeed Sashidhar Jagdishan. India's largest private lender de-rating this hard is a systemic story, not a stock story. [Business Standard](https://www.business-standard.com/markets/news/hdfc-bank-hdfc-life-hit-52-week-lows-down-30-in-2026-what-lies-ahead-126090900324_1.html)\n\n**Railway freight loading up 5.4% to 137.9 mt in August** \u2014 one of the few clean high-frequency indicators still pointing up, and useful cover against the demand-slowdown narrative. [Business Standard](https://www.business-standard.com/industry)\n\n**Vodafone Idea denies Airtel and Jio's \"unfair practice\" charge** \u2014 the incumbents are contesting the relief Vi has received; any regulatory tilt here reprices all three. [Business Standard](https://www.business-standard.com/industry/news/vodafone-idea-denies-bharti-airtel-jio-s-charge-of-unfair-practice-126091300696_1.html)\n\n---\n\n## India \u2014 national\n\n**Amit Shah sets a 2029 deadline for UCC in all 21 NDA-ruled states** \u2014 the clearest timeline yet, and framed explicitly against the next Lok Sabha cycle. [The Week](https://www.theweek.in/news/india/2026/09/13/21-nda-ruled-states-to-have-uniform-civil-code-by-2029-amit-shah-s-big-statement-ahead-of-next-lok-sabha-polls.html)\n\n**Indian-crewed tanker 'El Gaia' attacked off Oman: 13 rescued, 1 missing** \u2014 the MEA has condemned the strike. Indian seafarers crew a large share of Gulf tonnage, so the Hormuz conflict now has a direct domestic casualty list. Still developing. [The Week](https://www.theweek.in/news/india/2026/09/13/mea-condemns-attack-on-indian-crewed-tanker-el-gaia-off-oman-coast-13-rescued-after-fire-breaks-out-1-missing.html)\n\n**West Bengal orders 252 madrassas shut after a statewide survey**, with show-cause notices to roughly 100 more; institutions with valid approvals continue. A months-long political fight starts here. [The Tribune](https://www.tribuneindia.com/news/india/bengal-govt-orders-close-of-252-madrassas-sends-show-cause-notice-to-100/)\n\n**US proposes scrapping the H-1B 60-day grace period after job loss** \u2014 laid-off workers would face immediate departure. Indians hold the overwhelming majority of H-1Bs; this is a live risk for anyone planning a US stint. [Business Standard](https://www.business-standard.com/immigration/us-proposes-ending-h-1b-60-day-grace-period-after-job-loss-what-changes-126091100418_1.html)\n\n**BRICS New Delhi Declaration adopted by full consensus** \u2014 Modi pressed on weaponisation of technology and critical minerals; Xi pitched a \"large integrated market\" across the bloc. India banked a genuine diplomatic win as host. [The Tribune](https://www.tribuneindia.com/)\n\n**Harish Rawat resigns from Congress posts** after cash and gold were recovered from an aide \u2014 an unwelcome opening for the party in Uttarakhand. [The Tribune](https://www.tribuneindia.com/)\n\n**Supreme Court seeks the Centre's response on a national pay commission for judges**, while Kapil Sibal urges the Court to revisit the Tenth Schedule's treatment of legislative-party mergers. [LiveLaw](https://www.livelaw.in/top-stories)\n\n---\n\n## Global markets & macro\n\n**Wall Street rallied into the Fed** \u2014 S&P 500 7,656.98 (+0.86%), Dow 52,573.29 (+0.98%), Nasdaq 26,333.04 (+0.96%), VIX down 11.2% to 15.84. Stocks are pricing a hike they think is already survivable. [Investing.com](https://www.investing.com/news/stock-market-news)\n\n**US 10-year at 4.982%, 30-year at 5.367%** \u2014 and Bessent is reportedly weighing intervention if the long end clears 5%. That threshold is now a policy line, not just a chart level. [Investing.com](https://www.investing.com/news/stock-market-news)\n\n**Gold slipped to $4,369/oz (\u22120.90%), silver to $64.39 (\u22121.23%)** \u2014 an odd divergence from the war premium in crude, and worth watching as a tell on whether the oil move is read as supply-shock or escalation. [Investing.com](https://www.investing.com/news/stock-market-news)\n\n**Indonesian ferry capsizes in the Java Sea: 6 dead, about 130 missing** from roughly 240 aboard, with 107 rescued. Search operations continue; numbers still moving. [Al Jazeera](https://www.aljazeera.com/news/2026/9/13/one-dead-102-rescued-after-indonesian-ferry-goes-missing-in-java-sea)\n\n**India supplied 70% of Russia's oil product imports in August**, including 120,000 tonnes of gasoline, as Ukrainian strikes knock out Russian refining. A strange inversion of the usual trade, and a sanctions headache in waiting. [Business Standard](https://www.business-standard.com/world-news)\n\n**India\u2013EU FTA heads to the EU Council; signing expected in December** \u2014 the Commission calls it the largest trade agreement either side has ever concluded. [Business Standard](https://www.business-standard.com/economy/news/india-eu-fta-heads-to-eu-council-for-approval-signing-likely-in-december-126091101402_1.html)\n\n**Korea Exchange extends trading to 8pm** for nearly all local stocks, testing global investor appetite \u2014 a template other Asian exchanges will be watching. [Business Standard](https://www.business-standard.com/world-news)\n\n---\n\n## Deals, IPOs & corporate\n\n**Anthropic picks Nasdaq for an October IPO** \u2014 reporting points to a valuation target around $2 trillion, which would make it one of the largest listings ever attempted. Sam Altman, meanwhile, called an OpenAI IPO in 2026 \"ill-advised\". [The Next Web](https://thenextweb.com/news/anthropic-ipo-nasdaq-october-listing) \u00b7 [TechCrunch](https://techcrunch.com/category/artificial-intelligence/)\n\n**Nvidia's $12.93bn purchase of Hugging Face goes definitive** \u2014 the argument being that the infrastructure around open models is worth more than the models. [TechCrunch](https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/)\n\n**RentoMojo IPO closes subscribed 72.88x, QIB book at 177x** \u2014 the strongest institutional bid in the Indian new-issue market in some time, and a read-through for the rest of the consumer-rental pipeline. [Inc42](https://inc42.com/)\n\n**China's Z.AI raises $5bn** across shares and convertible bonds \u2014 direct pressure on the valuations US labs are taking to market. [Business Standard](https://www.business-standard.com/companies)\n\n**Indian startups raised $321.9mn last week** \u2014 Popo Global took \u20b9532 cr from Artal Asia, Swish $24mn led by Bertelsmann India, Piston $15mn Series A, and Uber led a $10mn Series B into Carrum Mobility. [Entrackr](https://entrackr.com/)\n\n**PwC US and PwC India form an advisory joint venture** \u2014 a structural bet on India as a delivery hub rather than a back office. [Business Standard](https://www.business-standard.com/industry)\n\n**Larry Ellison cancels a plan to sell up to 50mn Oracle shares (~$7.5bn)** \u2014 read as a confidence signal into the AI infrastructure cycle. [Business Standard](https://www.business-standard.com/world-news)\n\n---\n\n## AI, tech & science\n\n**Amodei calls for slowing the frontier \u2014 and Altman and Musk back him** \u2014 a three-step pacing plan from Anthropic's CEO, endorsed by two rivals, which is itself the news. Trump rejected it flatly: \"whoever wins with AI wins.\" Chip stocks wobbled; Business Standard notes the underlying compute demand looks intact. [TechCrunch](https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/) \u00b7 [Business Standard](https://www.business-standard.com/technology/tech-news/why-altman-musk-and-amodei-want-to-slow-the-ai-race-126091400087_1.html)\n\n**Human heart muscle regrows after a heart attack \u2014 shown for the first time** \u2014 overturning the assumption that post-infarct cardiac damage is permanent. If it replicates, it reframes an entire treatment field. [ScienceDaily](https://www.sciencedaily.com/)\n\n**DeepMind's AlphaGenome maps the effects of ~9 billion possible human genetic mutations** \u2014 a variant-effect atlas at a scale no wet lab could reach, and the most consequential AI-for-biology result of the week. [Nature](https://www.nature.com/news)\n\n**Modified bone-marrow cells rebuild bone in osteoporosis patients** in a small early trial \u2014 promising, but small-n and early; treat the effect size with care until a larger cohort reports. [Nature](https://www.nature.com/news)\n\n**DeepSeek-V4.1-Flash claims to beat GPT-5.6 Sol and Claude Opus 5 on price-performance** at $0.003 per 1M cached input tokens off-peak. The claim is the lab's own and unaudited \u2014 but the pricing, if real, is the competitive story. [VentureBeat](https://venturebeat.com/category/ai/)\n\n**KAIST's \"chameleon\" chip cuts AI prediction errors up to 40-fold** by adapting to varying data speeds \u2014 a hardware answer to a problem usually thrown at models. [Phys.org](https://phys.org/)\n\n**Quantum error detection gets a cleaner primitive** \u2014 a two-qubit entangling gate that flags its own failures as detectable photon losses, alongside separate work quadrupling microscope resolution with entangled photons. [Phys.org](https://phys.org/)\n\n---\n\n## Worth opening yourself\n\n- [Oil shock 2026: Milder than the 1970s but reshaping India's energy outlook](https://www.business-standard.com/opinion/columns/oil-shock-2026-milder-than-the-1970s-but-reshaping-india-s-energy-outlook-126042600751_1.html) \u2014 Business Standard. The framing you'll want before the CPI print and the MPC.\n- [HDFC Bank, HDFC Life at 52-wk lows, down 30% in 2026; analyst flags worries](https://www.business-standard.com/markets/news/hdfc-bank-hdfc-life-hit-52-week-lows-down-30-in-2026-what-lies-ahead-126090900324_1.html) \u2014 Business Standard. A proper analyst teardown of the de-rating, not just the headline.\n- [Lenskart, Groww, and the 'doosra' that turns losses into IPO-ready profits](https://the-ken.com/story_morning_email/lenskart-groww-and-the-doosra-that-turns-losses-into-ipo-ready-profits/) \u2014 The Ken. Accounting-forensics on pre-IPO profit engineering; directly useful given the current listing queue.\n- [The succession coaches standing between India's super-rich and their ruin](https://the-ken.com/story_morning_email/the-succession-coaches-standing-between-indias-super-rich-and-their-ruin/) \u2014 The Ken. Timely alongside the Tata Sons leadership question.\n- [Regulatory clarity](https://www.business-standard.com/opinion/editorial/regulatory-clarity-126091300745_1.html) \u2014 Business Standard editorial, on the RBI's line with Tata Sons.\n"}];
-
-  function buildEditions(list,key,pfx){
-    var eds=[];key=key||"markdown";
-    list.forEach(function(d){if(!d[key])return;try{var ed=parseDigest(d[key],d.date||d.id||"",pfx);
-      if(ed.sections.length||ed.tone)eds.push(ed);}catch(e){}});
-    eds.sort(function(a,b){return a.date<b.date?1:(a.date>b.date?-1:0);});
-    return eds;
-  }
-
-  // News, AI and IPO decks come from the same rows (`markdown`, `ai`, `ipos`); MODE picks which one shows.
+  // ---------- data ----------
+  function editionsOf(list,key,pfx){var eds=[];list.forEach(function(d){if(!d[key])return;try{var ed=parseDigest(d[key],d.date||"",pfx);
+      if(key==="markdown"&&d.brief){ed.brief=parseDigest(d.brief,d.date||"","");}
+      if(ed.sections.length)eds.push(ed);}catch(e){}});
+    return eds.sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0;});}
   function setEditions(rows){
-    var news=buildEditions(rows,"markdown",""),ai=buildEditions(rows,"ai","ai"),ipo=buildEditions(rows,"ipos","ipo");
+    var news=editionsOf(rows,"markdown",""),ai=editionsOf(rows,"ai","ai"),ipo=editionsOf(rows,"ipos","ipo");
     if(!news.length&&!ai.length&&!ipo.length)return false;
-    BY={news:news,ai:ai,ipo:ipo};
-    if(!BY[MODE].length)MODE=news.length?"news":(ai.length?"ai":"ipo");
-    EDITIONS=BY[MODE];tabbar.hidden=false;aiTab.hidden=!ai.length;ipoTab.hidden=!ipo.length;reflectMode();
-    return true;
+    BY={news:news,ai:ai,ipo:ipo};if(!BY[MODE].length)MODE=news.length?"news":ai.length?"ai":"ipo";
+    EDITIONS=BY[MODE];tabbar.hidden=false;$("aiTab").hidden=!ai.length;$("ipoTab").hidden=!ipo.length;reflectMode();return true;
   }
-
-  // localStorage: per-device fallback so the home-screen/PWA version keeps the last
-  // synced editions and saves even when the live db isn't reachable (top-level open).
-  function lsGet(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
-  function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
-  function cacheEditions(rows){lsSet("md_editions",rows);}
-  function persistSaved(){lsSet("md_saved",SAVED_ITEMS);}
-  function loadLocalSaved(){var a=lsGet("md_saved");if(a&&a.length){SAVED=new Set();SAVED_ITEMS=[];
-    a.forEach(function(v){if(v&&v.id){SAVED.add(v.id);SAVED_ITEMS.push(v);}});}}
-
-  // 1) instant render — from the last cached editions if present, else the baked-in copy
-  try{
-    loadLocalSaved();
-    var cached=lsGet("md_editions");
-    var rows=(cached&&cached.length)?cached:EMBEDDED;
-    setEditions(rows); CUR=0; renderDeck(); reflectSaved();
-  }catch(e){ try{setEditions(EMBEDDED);renderDeck();}catch(e2){} }
-
-  // 2) hydrate from the published data on Vercel (same-origin fetch, always fresh), and check
-  //    again whenever the app comes back to the foreground (a home-screen app resumes from
-  //    memory without reloading) and every 10 minutes while it's open.
-  //    New content: re-render if you're on the first card, it's a new day, or you've been away
-  //    20+ minutes; otherwise show a "New stories" pill so a story you're reading never jumps.
-  var SIG=sigOf(lsGet("md_editions"))||null,LAST_FETCH=0,HIDDEN_AT=0,STALE=false,PENDING=null;  // unchanged data = no re-render
-  function sigOf(rows){var r=rows&&rows[0];return r?r.date+"|"+String(r.markdown||"").slice(0,200)+"|"+String(r.markdown||"").length:"";}
-  function applyRows(rows){if(setEditions(rows)){CUR=0;renderDeck();}PENDING=null;freshPill.hidden=true;}
+  (lsGet("md_saved")||[]).forEach(function(v){if(v&&v.id){SAVED.add(v.id);SAVED_ITEMS.push(v);}});
+  // 1) show the last edition kept on this phone at once
+  var cached=lsGet("md_editions");
+  try{if(cached&&cached.length&&setEditions(cached))render();}catch(e){}
+  reflectSaved();
+  // 2) fetch the published edition now, when the app comes back to the front, and every 10 minutes.
+  //    New stories replace the deck if you're on the cover, it's a new day, or you've been away 20+ minutes;
+  //    otherwise a button offers them, so a story you're reading never jumps.
+  function sigOf(rows){var r=rows&&rows[0];return r?[r.date,r.markdown,r.brief,r.ai,r.ipos].join("|"):"";}
+  var SIG=sigOf(cached)||null,LAST_FETCH=0,HIDDEN_AT=0,STALE=false,PENDING=null;
+  function applyRows(rows){if(setEditions(rows)){CUR=0;render();reflectSaved();}PENDING=null;freshPill.hidden=true;}
+  function failed(){if(!EDITIONS.length)state.innerHTML='<b>Couldn’t load the stories</b><span>Check your connection, then try again.</span><button class="btn main" id="retry">Try again</button>';}
+  state.addEventListener("click",function(e){if(e.target.id==="retry"){state.textContent="Loading today’s stories…";refresh();}});
   function refresh(){
     LAST_FETCH=Date.now();
-    try{
-      fetch("data/digests.json",{cache:"no-store"})
-        .then(function(r){return r.ok?r.json():null;})
-        .then(function(list){
-          if(!list||!list.length)return;
-          var rows=list.map(function(d){return {date:d.date,markdown:d.markdown,ai:d.ai,ipos:d.ipos};});
-          var sig=sigOf(rows),first=SIG===null;
-          if(sig===SIG){STALE=false;return;}
-          var newDay=!EDITIONS.length||rows[0].date!==EDITIONS[0].date,atTop=deck.scrollTop<10;
-          SIG=sig;cacheEditions(rows);
-          if(first||newDay||atTop||STALE){STALE=false;applyRows(rows);}
-          else{PENDING=rows;freshPill.hidden=false;}
-        })
-        .catch(function(){});
-    }catch(e){}
+    fetch("data/digests.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(list){
+      var rows=(list||[]).map(function(d){return {date:d.date,markdown:d.markdown,brief:d.brief,ai:d.ai,ipos:d.ipos};});
+      if(!rows.length)throw 0;
+      var sig=sigOf(rows);if(sig===SIG){STALE=false;return;}
+      var now=!EDITIONS.length||rows[0].date!==EDITIONS[0].date||AT<=0||STALE;
+      SIG=sig;lsSet("md_editions",rows);if(now){STALE=false;applyRows(rows);}else{PENDING=rows;freshPill.hidden=false;}
+    }).catch(failed);
   }
   freshPill.addEventListener("click",function(){if(PENDING)applyRows(PENDING);});
   document.addEventListener("visibilitychange",function(){
     if(document.hidden){HIDDEN_AT=Date.now();return;}
     if(HIDDEN_AT&&Date.now()-HIDDEN_AT>20*60*1000)STALE=true;
-    if(Date.now()-LAST_FETCH>30*1000)refresh();
-  });
+    if(Date.now()-LAST_FETCH>30*1000)refresh();});
   window.addEventListener("pageshow",function(e){if(e.persisted)refresh();});
   setInterval(function(){if(!document.hidden)refresh();},10*60*1000);
   refresh();

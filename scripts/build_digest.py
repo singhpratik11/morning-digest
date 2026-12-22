@@ -19,14 +19,11 @@ from datetime import datetime, timezone, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from feeds import (FEEDS, BUCKET_ORDER, LLM_ORDER, AI_ORDER, AI_FEEDS, AI_RSS_ORDER,  # noqa: E402
-                   MIN_ITEMS, CURATED, IPO_LIST_URL, IPO_GMP_URL, IPO_ORDER)
+                   MIN_ITEMS, BRIEF_QUOTA, IPO_LIST_URL, IPO_GMP_URL, IPO_ORDER)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "digests.json")
 DECK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "deck_worth_knowing.json")
-CASES = os.path.join(ROOT, "data", "case_briefs.json")
-GUESSES = os.path.join(ROOT, "data", "guesstimates.json")
-FRAMES = os.path.join(ROOT, "data", "frameworks.json")
 NEWS_LLM = os.path.join(ROOT, "data", "news_llm.json")   # written by the 07:00 IST cloud routine
 AI_LLM = os.path.join(ROOT, "data", "ai_llm.json")       # written by the 07:30 IST AI routine
 POOL = os.path.join(ROOT, "data", "pool.json")            # article text for the morning summary run
@@ -146,6 +143,8 @@ def item_image(node):
                     break
     best = re.sub(r"^http://", "https://", best.strip())
     best = re.sub(r"(ichef\.bbci\.co\.uk/(?:ace/)?(?:standard|branded_news)/)\d{2,3}/", r"\g<1>800/", best)
+    # Economic Times serves its originals (some are 6000px, 2 MB): ask for a phone-sized copy.
+    best = re.sub(r"^https://img\.etimg\.com/photo/(msid-\d+)[^/]*$", r"https://img.etimg.com/thumb/\1,width-960,resizemode-4/photo.jpg", best)
     return safe_url(best)
 
 
@@ -260,49 +259,6 @@ def brief_text(s):
     # Like clean_text but keeps the **bold** labels and the ¶ line-break marker the app renders.
     s = html.unescape(str(s or "")).replace("[", "").replace("]", "").replace("*", "")
     return RANGE_RE.sub("\\1\u2013\\2", WS_RE.sub(" ", s).strip())
-
-
-def pick(path, doy, label):
-    # One entry a day from a curated deck, rotating by day of year.
-    try:
-        deck = json.load(open(path, encoding="utf-8"))
-    except Exception as e:  # noqa: BLE001
-        log("  ! %s unavailable:" % label, e)
-        return None
-    return deck[doy % len(deck)] if deck else None
-
-
-def curated_card(headline, body, source, url):
-    return {"headline": brief_text(headline), "body": body,
-            "source": source or "Reference", "url": safe_url(url)}
-
-
-def add_curated(buckets, doy):
-    # Body labels are bold; "¶" is a line break and "‖" splits what's shown from what's
-    # behind the app's "try it first, then reveal" control.
-    b = pick(CASES, doy, "case briefs")
-    if b:
-        facts = " ".join("(%d) %s" % (i + 1, brief_text(f)) for i, f in enumerate(b.get("facts", [])[:3]))
-        body = ("**For:** %s ¶**The gist:** %s ¶**Know these:** %s ¶**Likely question:** %s "
-                "‖**How to structure it:** %s"
-                % (brief_text(b["roles"]), brief_text(b["gist"]), facts,
-                   brief_text(b["question"]), brief_text(b["structure"])))
-        buckets["Case brief"] = [curated_card(b["topic"], body, b.get("source"), b.get("url"))]
-
-    g = pick(GUESSES, doy, "guesstimates")
-    if g:
-        body = ("**For:** Consulting · PM ¶**Hint:** %s ‖**Approach:** %s ¶**Ballpark:** %s "
-                "¶**Interviewer tip:** %s"
-                % (brief_text(g["hint"]), brief_text(g["approach"]),
-                   brief_text(g["ballpark"]), brief_text(g["tip"])))
-        buckets["Guesstimate"] = [curated_card(g["prompt"], body, "Practice", "")]
-
-    f = pick(FRAMES, doy, "frameworks")
-    if f:
-        body = ("**For:** %s ¶**What it is:** %s ¶**Use it when:** %s ¶**Example:** %s"
-                % (brief_text(f["roles"]), brief_text(f["what"]),
-                   brief_text(f["when"]), brief_text(f["example"])))
-        buckets["Framework"] = [curated_card(f["name"], body, f.get("source"), f.get("url"))]
 
 
 # --- IPOs: open + upcoming mainboard issues -------------------------------------------
@@ -618,7 +574,7 @@ def build_ai_rss():
 
 def latest_headlines(rss):
     # Interleave the RSS lanes into one short, intra-day "Latest headlines" section.
-    lanes = [rss.get(b, []) for b, _ in BUCKET_ORDER if b not in CURATED]
+    lanes = [rss.get(b, []) for b, _ in BUCKET_ORDER]
     out, i = [], 0
     while any(i < len(l) for l in lanes):
         out.extend(l[i] for l in lanes if i < len(l))
@@ -626,8 +582,7 @@ def latest_headlines(rss):
     return out
 
 
-NEWS_MIX = ("**The mix:** world, India, business, tech and sport, plus a case to crack, "
-            "a guesstimate to try and a framework to keep.")
+NEWS_MIX = "**The mix:** world, India, business, tech and sport."
 AI_MIX = "**The mix:** chips, labs, China, what the CEOs said and what Washington is doing."
 AI_RSS_MIX = "**The mix:** labs, chips, China, policy, money and India AI, straight from the outlets."
 
@@ -681,7 +636,7 @@ def article_text(url, words=180):
 
 def deck_items(buckets, order):
     # The stories that actually make a deck (caps applied); curated cards excluded.
-    return [(b, it) for b, cap in order if b not in CURATED
+    return [(b, it) for b, cap in order
             for it in buckets.get(b, [])[:cap] if it.get("url")]
 
 
@@ -697,14 +652,67 @@ def write_pool(now, news, ai):
             if text is None:
                 time.sleep(0.4)
                 text, fetched = article_text(it["url"]), fetched + 1
+            # Some pages (Economic Times) yield only teasers for other stories: text that never
+            # mentions this headline's own words is not this story.
+            if len(title_words(it["headline"]) & title_words(text)) < 2:
+                text = ""
             items.append({"url": it["url"], "deck": deck, "section": section, "headline": it["headline"],
-                          "source": it.get("source", ""), "blurb": it.get("body", ""), "text": text})
+                          "source": it.get("source", ""), "img": it.get("img", ""),
+                          "blurb": it.get("body", ""), "text": text})
     with open(POOL, "w", encoding="utf-8") as f:
         json.dump({"date": now.strftime("%Y-%m-%d"), "builtAt": now.strftime("%Y-%m-%d %H:%M IST"),
                    "items": items}, f, ensure_ascii=False, indent=1)
         f.write("\n")
     log("Pool:", len(items), "stories,", fetched, "articles fetched,",
         sum(1 for x in items if x["text"]), "with text.")
+
+
+STOP = set("the and for with from that this into over after says will have been their amid what about more than "
+           "your new how why who are was were its his her not but can may out all india indian".split())
+
+
+def title_words(s):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", s.lower()) if w not in STOP}
+
+
+def build_brief(now, prev):
+    # "Today's 10": BRIEF_QUOTA stories from the pool that the morning run summarised. Stories that
+    # several outlets are covering rank first, then ones with a photo. Once today's brief exists it is
+    # kept as it is, so finishing it means you are finished. Returns markdown, or None before the run.
+    if prev:
+        return prev
+    try:
+        d = json.load(open(SUMMARIES, encoding="utf-8"))
+        made = datetime.strptime(str(d.get("generatedAt", ""))[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+        pool = [x for x in json.load(open(POOL, encoding="utf-8"))["items"] if x["deck"] == "news"]
+    except Exception:  # noqa: BLE001
+        return None
+    if made.astimezone(IST).date() != now.date():
+        return None
+    summ = d.get("items") or {}
+    words = {x["url"]: title_words(x["headline"]) for x in pool}
+
+    def score(x):
+        others = {y["source"] for y in pool if y["source"] != x["source"]
+                  and len(words[x["url"]] & words[y["url"]]) >= 3}
+        return (len(others), bool(x.get("img")))
+    buckets, total = {}, 0
+    for section, quota in BRIEF_QUOTA:
+        ready = [x for x in pool if x["section"] == section and len(summ.get(x["url"], "").split()) >= 30]
+        ready.sort(key=score, reverse=True)          # stable: feed order breaks ties
+        chosen, used = [], set()
+        for x in ready:                              # one per outlet first, so one paper can't fill a section
+            if len(chosen) < quota and x["source"] not in used:
+                chosen.append(x)
+                used.add(x["source"])
+        chosen += [x for x in ready if x not in chosen][:quota - len(chosen)]
+        buckets[section] = [{"headline": x["headline"], "body": clean_text(summ[x["url"]], 700),
+                             "source": x["source"], "url": x["url"], "img": x.get("img", "")} for x in chosen]
+        total += len(chosen)
+    if total < 6:
+        return None
+    log("Today's brief:", total, "stories chosen.")
+    return build_markdown(buckets, now, BRIEF_QUOTA)[0]
 
 
 def load_summaries(now):
@@ -732,7 +740,6 @@ def apply_summaries(summ, *bucket_sets):
 def main():
     now = datetime.now(IST)
     date = now.strftime("%Y-%m-%d")
-    doy = int(now.strftime("%j"))
     log("Building edition for", date)
 
     rss = collect()
@@ -746,30 +753,33 @@ def main():
         buckets, overview, order = rss, None, BUCKET_ORDER
     ai = load_llm(AI_LLM, AI_ORDER, date)
     ai_buckets, ai_order = (ai[0], AI_ORDER) if ai else (build_ai_rss(), AI_RSS_ORDER)
-    # Morning builds (and BUILD_POOL=1) save article text for the 07:15 summary run.
-    if 4 <= now.hour < 9 or os.environ.get("BUILD_POOL"):
-        write_pool(now, deck_items(buckets, order), deck_items(ai_buckets, ai_order))
-    log("Summaries used:", apply_summaries(load_summaries(now), buckets, ai_buckets))
-    add_curated(buckets, doy)
-    markdown, total = build_markdown(buckets, now, order, overview)
-
-    story_count = sum(min(len(buckets.get(b, [])), cap)
-                      for b, cap in order if b not in CURATED)
-    log("News stories (excl. curated):", story_count, "| total:", total)
-    if story_count < MIN_ITEMS:
-        log("Too few stories (%d < %d) - keeping yesterday's edition." % (story_count, MIN_ITEMS))
-        return 0
-
     try:
         editions = json.load(open(DATA, encoding="utf-8"))
         if not isinstance(editions, list):
             editions = []
     except Exception:  # noqa: BLE001
         editions = []
+    # Choose the brief before the pool is rewritten: the summaries belong to the pool as it stands.
+    brief = build_brief(now, next((e.get("brief") for e in editions if e.get("date") == date), None))
+    # Every build saves article text for the 07:15 summary run. (It used to be only 04:00-09:00, but
+    # GitHub delays scheduled runs, so the summaries were often written for the day before.)
+    write_pool(now, deck_items(buckets, order), deck_items(ai_buckets, ai_order))
+    log("Summaries used:", apply_summaries(load_summaries(now), buckets, ai_buckets))
+    markdown, total = build_markdown(buckets, now, order, overview)
+
+    story_count = sum(min(len(buckets.get(b, [])), cap)
+                      for b, cap in order)
+    log("News stories:", story_count, "| total:", total)
+    if story_count < MIN_ITEMS:
+        log("Too few stories (%d < %d) - keeping yesterday's edition." % (story_count, MIN_ITEMS))
+        return 0
+
     editions = [e for e in editions if e.get("date") != date]
     edition = {"date": date, "displayDate":
                "%s, %d %s %d" % (WEEKDAYS[now.weekday()], now.day, MONTHS[now.month], now.year),
                "markdown": markdown}
+    if brief:
+        edition["brief"] = brief
     if ai:
         edition["ai"], ai_total = build_markdown(ai_buckets, now, AI_ORDER, ai[1], AI_MIX)
     else:

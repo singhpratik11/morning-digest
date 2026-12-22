@@ -3,7 +3,6 @@
 # Each feed: (bucket, source_name, url, max_items)
 # Fetched server-side by the Action (Indian feeds block browser/CORS access); failures
 # are skipped, items are de-duplicated and sources interleaved within a bucket.
-# "Case brief", "Guesstimate" and "Framework" are curated lanes added by build_digest.py.
 
 FEEDS = [
     # --- World ---
@@ -36,18 +35,18 @@ FEEDS = [
     ("Sports", "The Hindu",    "https://www.thehindu.com/sport/feeder/default.rss", 2),
 ]
 
-# Section render order and per-bucket caps. Curated cards are interleaved with the news
-# so the deck alternates reading with practice, and it ends on a framework to keep.
+# Section render order and per-bucket caps.
 BUCKET_ORDER = [
     ("World", 10),
     ("India", 10),
-    ("Case brief", 1),          # curated: data/case_briefs.json
     ("Business & markets", 10),
-    ("Guesstimate", 1),         # curated: data/guesstimates.json
     ("Startups & tech", 6),
     ("Sports", 6),
-    ("Framework", 1),           # curated: data/frameworks.json
 ]
+
+# "Today's 10": the short edition that opens the News tab (build_digest.build_brief). It is chosen
+# once a day, from the morning stories that have full summaries, and then stays put.
+BRIEF_QUOTA = [("World", 2), ("India", 3), ("Business & markets", 3), ("Startups & tech", 1), ("Sports", 1)]
 
 # The parallel AI deck, also free RSS. "AI" items are routed into sections by keyword
 # (build_digest.ai_section); "India AI" feeds are general tech feeds kept only when the
@@ -78,8 +77,6 @@ IPO_GMP_URL = "https://www.ipomarket.in/gmp"
 # The IPOs deck (its own tab in the app, stored as `ipos` on the day's edition).
 IPO_ORDER = [("Open now", 10), ("Upcoming", 10)]
 
-# Curated lanes (not counted toward MIN_ITEMS).
-CURATED = {"Case brief", "Guesstimate", "Framework"}
 
 # If the run assembles fewer than this many news stories, keep the previous edition.
 MIN_ITEMS = 7
@@ -90,14 +87,11 @@ LLM_ORDER = [
     ("Top stories", 5),
     ("World", 12),
     ("India", 12),
-    ("Case brief", 1),
     ("Business & markets", 12),
-    ("Guesstimate", 1),
     ("Tech & AI", 8),
     ("Science & health", 4),
     ("Sports", 7),
     ("Latest headlines", 8),    # RSS, refreshed through the day
-    ("Framework", 1),
 ]
 
 # AI-deck layout for a cloud-routine data/ai_llm.json (paused); otherwise AI_RSS_ORDER.

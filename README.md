@@ -6,7 +6,7 @@ per full screen, swipe up for the next, save the ones worth keeping — with a h
 
 - **Live app:** https://morning-digest-sigma.vercel.app (public, no login)
 - **Source of the app:** [`index.html`](index.html) — a single, dependency-free HTML
-  file (vanilla JS/CSS, Newsreader + Manrope, light/dark aware).
+  file (vanilla JS/CSS, Schibsted Grotesk + Newsreader, light/dark aware).
 
 ## How it works (self-sustaining, zero cost, zero manual steps)
 
@@ -14,7 +14,6 @@ per full screen, swipe up for the next, save the ones worth keeping — with a h
 GitHub Actions cron (a few times a day)
    │  scripts/build_digest.py
    │    • pulls ~25 RSS feeds (world, India, business, tech, sport, AI)
-   │    • rotates in one case brief, guesstimate and framework
    │    • writes data/digests.json  (stdlib only — no API key, no LLM)
    ▼
 git commit + push  ──►  Vercel auto-deploys  ──►  the swipe app fetches digests.json
@@ -24,27 +23,26 @@ No API keys, no paid services, no daily approvals, no manual push. Everything ru
 GitHub Actions' free tier + Vercel's free tier.
 
 ## The content lanes
-Each edition is a finite deck (~45 cards) for consulting, PM and operations job interviews -
-news interleaved with practice, ending on a framework:
+The News tab opens with **Today's 10**, a short edition that ends with a finish card; everything
+else follows for anyone who wants more.
 1. **World** - BBC World, Al Jazeera, Guardian
 2. **India** - The Hindu, Indian Express, NDTV, Hindustan Times
-3. **Case brief** - an Indian company or industry case ([`data/case_briefs.json`](data/case_briefs.json))
-4. **Business & markets** - ET, Business Standard, Mint, BBC Business
-5. **Guesstimate** - ([`data/guesstimates.json`](data/guesstimates.json)), answer behind "try it first, then reveal"
-6. **Startups & tech** - Inc42, Entrackr, ET Tech
-7. **Sports** - ESPNcricinfo, BBC Sport, The Hindu
-8. **Framework** - ([`data/frameworks.json`](data/frameworks.json))
+3. **Business & markets** - ET, Business Standard, Mint, BBC Business
+4. **Startups & tech** - Inc42, Entrackr, ET Tech
+5. **Sports** - ESPNcricinfo, BBC Sport, The Hindu
 
-Curated decks rotate one entry a day. In curated bodies, `¶` is a line break and `‖` splits
-what's shown from what the reveal hides. Live blogs are skipped. Indian news feeds block
-browser (CORS) access, so everything is fetched server-side by the Action.
+Today's 10 (`build_brief`, quotas in `BRIEF_QUOTA`) is picked once a day from the stories the morning
+run summarised, favouring ones several outlets cover, and stays fixed so finishing it means finished.
+Stored as `brief` on the day's edition. Case briefs, guesstimates and frameworks were removed in
+December 2026; their JSON files are still in `data/` but unused. Live blogs are skipped. Indian news
+feeds block browser (CORS) access, so everything is fetched server-side by the Action.
 
 ## The app: three decks behind a bottom tab bar
 **News · AI · IPOs · Saved.** Tap the active tab again to jump back to the first card; the top row
 is just the edition date and a section picker.
 
 ## Story summaries (one small morning run)
-Feeds mostly carry a one-sentence blurb, so the morning builds (04:00–08:59 IST) also save each
+Feeds mostly carry a one-sentence blurb, so every build also saves each
 story's article text to `data/pool.json` (free; NDTV, ESPNcricinfo and Ars block it). A Claude
 cloud routine, "Story summaries (7:15 AM IST)", with no web access, reads that file once and writes
 `data/summaries.json`: 45–60 words per story (what happened, context, why it matters), using only
@@ -52,11 +50,12 @@ the article text. Every build uses those summaries instead of the blurbs; if the
 older than 36 hours, cards fall back to the blurbs.
 
 ## Look and feel
-Apple-style: SF for text and New York for headlines on Apple devices (Manrope / Newsreader
-elsewhere), a colour per section (World blue, India saffron, Business green, Startups purple,
-Sports red, AI teal, IPOs green), frosted top bar and tab bar, and each story's own photo from its
-feed (`item_image` in the build; ~85% of News cards). Content settles in as each card arrives;
-switched off under Reduce Motion. The opening card is a "Today" cover with three photo stories.
+Built from the app icon: night indigo, dawn amber, white. The sun on the cover rises as you read
+Today's 10. Schibsted Grotesk for headlines and controls, Newsreader for summaries, a 4px spacing
+scale, 44px minimum tap targets, WCAG AA text contrast. Photos run edge to edge at one fixed position;
+stories without one get a colour panel. Underlined terms explain themselves on tap (`TERMS` in
+`index.html`) and feed the three-question quiz. Reading progress, finished days and saves live in the
+browser's localStorage, on that phone only.
 
 ## IPOs deck
 Open and upcoming mainboard IPOs, one card each: status, industry, GMP (with the implied listing

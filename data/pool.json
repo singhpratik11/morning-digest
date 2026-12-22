@@ -1,24 +1,56 @@
 {
  "date": "2026-12-22",
- "builtAt": "2026-12-22 07:20 IST",
+ "builtAt": "2026-12-22 20:31 IST",
  "items": [
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "source": "BBC World",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+   "blurb": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+   "text": "Twenty people are now known to have died in the devastating blast at the Prva Iskra munitions factory in Barič earlier this month, Serbia's acting interior minister has said. Ivica Dačić told Serbian TV that one more person had died in hospital and three others had been confirmed as victims, in addition to the 16 previously identified. Serbian authorities have not ruled out sabotage as the cause of the blast at the site south-west of Belgrade, and Russia has vehemently denied a US report that it had any involvement. \"We categorically deny this. The Serbs themselves also deny it, and I ask you to take note of that,\" said Kremlin spokesperson Dmitry Peskov. More than 1,700 people were injured and thousands more displaced in the 12 December blast that tore through one of Europe's few producers of TNT, used primarily for military munitions. The blast triggered further explosions and fires around Barič. The New York Times has cited unnamed officials as saying that US intelligence believed Russia's GRU military spy agency was behind the blasts. Peskov told reporters on Tuesday"
+  },
+  {
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "deck": "news",
+   "section": "World",
+   "headline": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "source": "Al Jazeera",
+   "img": "",
+   "blurb": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+   "text": "Affiliate Faculty, Carter School for Peace and Conflict Resolution, George Mason University. Israel’s new prime minister, Gadi Eisenkot, is due to meet US President Donald Trump at Mar-a-Lago in Florida on Tuesday, in what The Associated Press calls his first appearance on the world stage since taking office on December 10. Since the Knesset, Israel’s parliament, voted 58–50 to approve Eisenkot’s government, ending Benjamin Netanyahu’s tenure, much of the commentary has asked whether a new prime minister means a new policy towards Hezbollah, Hamas or Iran. The better question is whom the new government will try to befriend. A change of government in Israel rarely changes whom the state names as its enemy. What it changes is the pursuit of friends, and much of Eisenkot’s first two weeks has been spent on it. This is not a guess about Eisenkot’s temperament. It is what the record of the Israeli parliament shows. In a study published this month in the International Political Science Review, which I co-wrote with Bulent Aras, each of the 203,407 mentions of 37 foreign actors, including states"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+   "deck": "news",
+   "section": "World",
+   "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+   "source": "Guardian",
+   "img": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/507_141_3323_2659/master/3323.jpg?width=700&quality=85&auto=format&fit=max&s=cd87e4c2a98fa58323d4fb5986c2396c",
+   "blurb": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to…",
+   "text": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence T housands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”. He said humanitarian agencies would continue assisting refugees who were integrated into the local community. Later, he told the Guardian that displaced people in camps in the town had been allowed to return to Ethiopia voluntarily by the end of this year, and that those unwilling to do so would be offered the option of relocating to one of two established refugee camps in other parts of Kenya. More than 60,000"
+  },
   {
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "headline": "China and EU criticise US move to restrict AI chip exports",
    "source": "BBC World",
-   "blurb": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "blurb": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "text": "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations. The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy. Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology. President Donald Trump has not indicated whether he will sign the bill. The House passed the legislation on Monday in a 331–0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority. The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It also requires US allies to restrict more sales of chipmaking equipment to China. The bill, which has been backed by both Republican and Democratic lawmakers,"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Six-storey building collapses in Konya, Turkiye",
+   "headline": "Iran undergoes another shutdown amid energy woes, flu outbreak",
    "source": "Al Jazeera",
-   "blurb": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
-   "text": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkish city of Konya. Rescue teams are searching the rubble for people believed to be trapped inside."
+   "img": "",
+   "blurb": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+   "text": "Tehran, Iran – Much of Iran will remain effectively shut down until Saturday as people grapple with the fallout of a lingering energy imbalance during winter cold, a flu outbreak and worsening economic troubles under a United States siege. The government confirmed its third national shutdown in a month for Tuesday to conserve natural gas needed to heat homes, power industries, and generate electricity. That effectively means a four-day shutdown since Wednesday was already a holiday to mark Father’s Day, and Thursdays and Fridays are the weekend in Iran. Schools were fully closed and not taken online like some previous partial closures. All government offices, state-run centres and the stock exchange markets were also shut, but designated bank branches and essential services were available. Speaking to state television on Tuesday, Iran’s new oil minister, Hamid Bovard , said the government was restoring gas and other energy production capacity damaged by the US and Israel during the war they launched in late February, but imbalances were not expected to be alleviated anytime soon. “The issues are not resolved,” he said, emphasising"
   },
   {
    "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
@@ -26,26 +58,29 @@
    "section": "World",
    "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
    "source": "Guardian",
+   "img": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=818c58fdd3d5ec171bea753c6e8af9dd",
    "blurb": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.",
    "text": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. “The passing of an artist of Mohamed Mounir’s calibre is a major loss to the cultural landscape; he stood as a true model of an artist defined by his creative vision, his sense of purpose and his distinct identity,” said the acting culture minister, Abdelaziz Konsowa. Egypt’s president, Abdel Fatah al-Sisi, and numerous artists paid tribute to Mounir on social media. Mostafa Kamel, the head of Egypt’s Musicians Syndicate, wrote on Facebook that the country had lost “a great son of Nubia – a beloved man, a dear brother and a truly one-of-a-kind figure”. Known as “the King” throughout his decades-long career, Mounir’s popular songs blended Nubian melodies and rhythms"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "headline": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
    "source": "BBC World",
-   "blurb": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-   "text": "Since the start of December, the southern Ukrainian city of Zaporizhzhia has been the focus of relentless Russian attacks, making life increasingly precarious for its population of a little over 600,000. \"The challenges the city is facing right now are extremely difficult,\" Zelensky said on Monday. Zaporizhzhia's location puts it closer to the front line than any other major Ukrainian city. Russian forces are less than 20 miles (32km) to the south. From the city's regional military administration came the latest grim statistics: six more people killed and 17 injured in the previous 24 hours. According to city officials, 49 people have been killed and 373 injured in Zaporizhzhia since the start of the month as Russian forces target the city with drones, missiles and glide bombs. Like Kyiv, Zaporizhzhia straddles the wide Dnipro River. That is why Russia's focus on a number of key bridges presents a particular challenge: two other crossings are now out of action, and residents hoping to reach downtown Zaporizhzhia must now cross the city's last undamaged bridge, where traffic jams can last for hours."
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
+   "blurb": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "text": "A week after thousands of Iranian protesters were gunned down in January, Azar - not her real name - crept out of her house in the dead of night. With a spray can, she and two other women scrawled \"Death to the Dictator\" on a wall near her home in Isfahan, along with other slogans calling for an end to the regime. \"We couldn't stay silent,\" says the 36-year-old, who had been studying for a master's degree when the nationwide uprising was crushed with a degree of bloodshed unprecedented in Iran's modern history. \"We were enraged by all the killing and we couldn't just sit there and do nothing.\" The women had barely finished when two vehicles approached, carrying plain-clothed members of the Basij - a volunteer militia loyal to the regime. They beat the women as they put them under arrest. Human rights activists say her experience is part of a wider pattern of torture and abuse that has intensified since January's deadly crackdown, much of it hidden from the outside world. At a police station, she says, the"
   },
   {
-   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Poland detains four suspected of Russia-linked arson plots",
+   "headline": "Israeli students shave heads in solidarity with detained Palestinian",
    "source": "Al Jazeera",
-   "blurb": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
-   "text": "Poland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia , officials say. Officers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday. All four face espionage charges and have been placed in pre-trial detention for three months. Two of the suspects are accused of involvement in a July arson attack on a centre supporting Ukrainian refugees in the Latvian capital, Riga. The detentions followed a joint investigation with Latvia’s state security service (VDD), according to an ABW statement. The other two were allegedly preparing to torch a warehouse storing tyres bound for the Ukrainian military in the northern port city of Gdansk. “Polish security services thwarted the planned attack in Gdansk by arresting two suspects in a specially prepared ambush,” Tomasz Siemoniak, Poland’s security services coordinator, wrote on X on Monday. Security services spokesperson Jacek Dobrzynski told the AFP news agency that the arrests took place on Polish soil and included the group’s leader. According to"
+   "img": "",
+   "blurb": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+   "text": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi Tunsi, who is being held in administrative detention without charge. His appeal against a six-month detention order is due before Israel’s Supreme Court on Wednesday."
   },
   {
    "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
@@ -53,341 +88,359 @@
    "section": "World",
    "headline": "Storm Diane batters Spain with 20-metre waves",
    "source": "Guardian",
+   "img": "https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92bc7e32e9c8067ef9f39903a4d28800",
    "blurb": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves.",
    "text": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain , just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also in the red until Sunday afternoon. Heavy rainfall across Tanzania between 11 and"
   },
   {
-   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
    "section": "World",
-   "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
    "source": "BBC World",
-   "blurb": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-   "text": "A mosaic dating back to the 4th Century BC has been discovered at the site of an ancient school in northern Greece, where Aristotle is widely believed to have taught Alexander the Great. An excavation at the Royal Gymnasium of Mieza, near the village of Naousa, unearthed the elaborate floor pattern made of thousands of tiny pebbles, Greece's culture ministry said on Monday. The mosaic features \"an entire paradise garden\" with everything \"subject to the laws and harmonies of sacred geometry\", the ministry said. Culture Minister Lina Mendoni said the discovery is \"by far the largest and one of the most beautiful, if not the most beautiful, of the rare works of art of this kind\" from the Classical era. Mendoni also described the 150 sq m (1,615 sq ft) mosaic as \"an extremely important find\" that enriches \"our knowledge of the art, architecture and educational function\" of the building. Soil and \"a thin, very hard layer of ash and salts\" have been carefully removed from about half of the mosaic, the ministry said. It added that the mosaic's uncovering"
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "blurb": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "text": "Israel's new Prime Minister Gadi Eisenkot is in Florida on Tuesday to meet US President Donald Trump for the first time since taking power 12 days ago. It comes amid heightened tension in the Middle East, with possible further strikes against Iran top of the agenda. Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks. But the new PM made clear ahead of the visit that there would be no change in policy in general towards Iran. \"My uncompromising position for decades has been that Iran must not possess nuclear weapons,\" he said, \"and we will do everything in our power to prevent Iran from acquiring nuclear and unconventional weapons.\" The two leaders are also expected to discuss how to move forward with Trump's 20-point peace plan for Gaza. Eisenkot has previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future - steps that are cornerstones of Trump's plan. Since Eisenkot took office, around 50 Palestinians, including women and children, have been killed"
   },
   {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Sirens sound as Kuwait comes under Iranian attack",
-   "source": "Al Jazeera",
-   "blurb": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-   "text": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian airspace."
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-   "deck": "news",
-   "section": "World",
-   "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-   "source": "Guardian",
-   "blurb": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published…",
-   "text": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Ogiek representatives said the research was conducted on what they consider to be their ancestral land, and that the findings draw upon knowledge they have developed over generations of living alongside, and protecting, the forest. “If you can take my knowledge without my consent, that means it is robbery without violence,” said Cosmas Murunga, a community elder. “The community is exposed.” The Ogiek, one of Kenya’s last forest-dwelling communities, have long lived on"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "deck": "news",
-   "section": "World",
-   "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "source": "BBC World",
-   "blurb": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "text": "Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say. A child, a woman and a man were killed when Israeli artillery fire hit a closed UN office building that was being used as a shelter for displaced families in Gaza City, according to the Civil Defence service, which operates under the Hamas-led government. Another three people were killed in a strike elsewhere in Gaza City, while one person was killed in another strike in Nuseirat refugee camp. The Israeli military said all three strikes targeted Hamas fighters and that it was aware of reports of civilian casualties in Tuffah, an area in Gaza City. They came a day after Israel's new Prime Minister, Gadi Eisenkot, held talks with senior members of the US-led Board of Peace in Jerusalem to discuss President Donald Trump's stalled plan for ending the Gaza war. On Tuesday, Eisenkot will meet Trump in the US for the first time. Israeli forces have continued their strikes against what they say are Hamas operatives and infrastructure since Eisenkot took office 11"
-  },
-  {
-   "url": "https://www.thehindu.com/news/national/new-parliament-building-cost-overshoots-original-estimate-by-304-crore-informs-govt/article71841742.ece",
+   "url": "https://www.thehindu.com/news/national/kerala/udfs-liquor-policy-caters-to-liquor-lobby-including-other-state-distilleries-by-disallowing-liquor-manufacturing-units-in-keralam-cpim/article71845658.ece",
    "deck": "news",
    "section": "India",
-   "headline": "New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",
+   "headline": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M)",
    "source": "The Hindu",
-   "blurb": "Mr. Brittas also sought details of the reported proposal to identify approximately 54 acres for additional residential accommodation for Member of Parliaments in anticipation of the proposed expansion of the Lok Sabha",
-   "text": "A view of Parliament House in New Delhi. File | Photo Credit: Sushil Kumar Verma The new Parliament building cost ₹1,275 crore to the exchequer, overshooting the original estimate of ₹971 crore by ₹304 crore, the Union Ministry of Housing and Urban Affairs informed the Rajya Sabha on Monday (December 21, 2026). The Ministry was responding to a question raised by Communist Party of India (Marxist) CPI(M) MP John Brittaswho said that his previous attempts to seek this information had been stymied by the government. “My questions on the New Parliament Building cost were disallowed in three consecutive years - 2023, 2024 and 2025. In both 2023 and 2024, the stated reason was that “it shall not raise matters under the control of bodies or persons not primarily responsible to the Government of India”, while in 2025, the objection was that “it shall not seek information about matters which are in their nature secret”, he said. Mr. Brittas also sought details of the reported proposal to identify approximately 54 acres for additional residential accommodation for Member of Parliaments in anticipation"
+   "img": "https://th-i.thgim.com/public/incoming/t950ov/article71845960.ece/alternates/LANDSCAPE_1200/Preventing-archGQKGUGBMN.3.jpg.jpg",
+   "blurb": "Imports from liquor manufacturers in other States have caused huge revenue outflows, whittling down the State’s Gross Domestic Product",
+   "text": "The Communist Party of India (Marxist) CPI(M) State Committee on Tuesday said the United Democratic Front (UDF)’s liquor policy for the 2026–27 fiscal, which disallowed distilleries in Kerala, was a nod to the powerful liquor lobby in other States, including in Congress-ruled Karnataka. M.V. Govindan, State secretary of the CPI(M), said Kerala imported most of the legal alcohol retailed in the State. Imports from liquor manufacturers in other States had caused huge revenue outflows, whittling down the State’s Gross Domestic Product. At home, the UDF had walked back on its election manifesto promise not to allow new bars in the State. Instead, the government had decided to grant new bar licences to hotels with four and five-star classification. At the same time, the UDF had ruled out new State-run liquor retail outlets (BEVCO) and expanding their timings, a long-standing demand of the liquor lobby. He said the UDF had retared Keralam’s infrastructure development by hobbling the KIFFB. “The twin tunnel project is a high-profile casualty. Hundreds of development projects have halted halfway while work is yet to start on scores"
   },
   {
-   "url": "https://indianexpress.com/article/india/no-protests-against-state-no-strikes-rules-tightened-for-foreigners-ocis-11015683/",
+   "url": "https://indianexpress.com/article/india/udaipur-adivasi-leader-praveen-parmar-and-39-newly-elected-sarpanches-join-cockroach-janta-party-cjp-11016817/",
    "deck": "news",
    "section": "India",
-   "headline": "No protests against state, no strikes: Rules tightened for foreigners, OCIs",
+   "headline": "As CJP eyes Rajasthan expansion, 39 sarpanches offer a shot in the arm",
    "source": "Indian Express",
+   "img": "https://images.indianexpress.com/2026/12/Ashotosh-Ranka.jpg",
    "blurb": "",
-   "text": "The Union Government on Monday barred foreigners, which includes OCI (Overseas Citizen of India) cardholders, from taking part in protests, marches, picketing, strikes and agitations against the state or development works of the state, while making participation in any such activity a ground for refusing entry or stay in India. The Ministry of Home Affairs (MHA) notified the Immigration and Foreigners (Second Amendment) Order, 2026, which amends the Immigration and Foreigners Order, 2025, to add new restrictions on activities that foreigners can engage in. In paragraph 10 of the 2025 order, foreigners were required to take permission before producing a film or a television/ web series. The amendment adds further restrictions in paragraph 10. “No foreigner shall, while in India, participate or cause participation in any — (a) movement, speech or activity which is prejudicial to the interests of the State or promotes class or communal hatred or disturbs public tranquility; (b) protest, marches, picketing, strikes etc or agitation against the State or development works of the State; or (c) unlawful assembly within the meaning of section 189 of the"
+   "text": "Udaipur-based Adivasi leader Praveen Parmar has joined the Cockroach Janta Party (CJP) along with 39 newly elected sarpanches from Udaipur, the outfit said Tuesday, calling it “one of the party’s most significant grassroots expansions since it was founded in May.” The joinings took place in the presence of CJP co-convenor Ashutosh Ranka, organisation co-incharge Deepak Baliyan and members of its National Working Committee. “These are people inspired by how the CJP took the lead at Jantar Mantar and forced accountability. They have also seen our work in this region over the last few months, going from school to school and putting the truth before the public,” Ranka said. “This fight will no longer be limited to a protest or a resignation. It is a fight to save this country and to build it,” he said, vowing to “uproot caste-based politics from Rajasthan by putting the focus back on real issues.” Parmar, 37, is a grassroots tribal-rights politician who has campaigned for tribal rights. A former state working president of the Bhartiya Tribal Party, he polled 53,290 votes as a candidate"
   },
   {
-   "url": "https://www.ndtv.com/india-news/bank-of-maharashtra-cyber-fraud-6-detained-rs-15-crore-frozen-so-far-12496811#publisher=newsstand",
+   "url": "https://www.ndtv.com/india-news/years-after-tata-pullout-singur-to-get-new-ev-project-integrated-township-12500206#publisher=newsstand",
    "deck": "news",
    "section": "India",
-   "headline": "Bank Of Maharashtra Cyber Fraud: 6 Detained, Rs 15 Crore Frozen So Far",
+   "headline": "Years After Tata Pullout, Singur To Get New EV Project, Integrated Township",
    "source": "NDTV",
-   "blurb": "The cyberattack, in which fraudsters siphoned off over Rs 90 crore from three institutional accounts, including those of the BCCI and a Maharashtra government rural road development scheme, allegedly took place between December 14 and 17.",
+   "img": "https://c.ndtvimg.com/2026-01/4823r0u8_singur_625x300_17_January_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+   "blurb": "Addressing the media at the state secretariat, Adhikari said the government had maintained its commitment to bringing industrial development back to Singur, where the previous government had \"brought industrialisation to an end\".",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/parliament-stalled-as-government-hails-trade-deals-opposition-raises-tribal-rights-mallikarjun-kharge-rahul-gandhi-nirmala-sitharaman-s-jaishankar-101797901250412.html",
+   "url": "https://www.hindustantimes.com/india-news/congress-suspends-former-minister-ramesh-meena-nephew-for-six-years-101797950377143.html",
    "deck": "news",
    "section": "India",
-   "headline": "Parliament stalled as government hails trade deals; Opposition raises tribal rights",
+   "headline": "Congress suspends former minister Ramesh Meena, nephew for six years",
    "source": "Hindustan Times",
-   "blurb": "Both Leaders of the Opposition, Mallikarjun Kharge in the Rajya Sabha and Rahul Gandhi in the Lok Sabha, moved adjournment motions in their respective Houses.",
-   "text": "A short winter session of Parliament kicked off on Monday as the Centre hailed three recent trade pacts signed with the US, Canada and European Union, and the Opposition demanded a debate on tribal rights, prompting protests and forcing multiple adjournments in both Houses. Both Leaders of the Opposition, Mallikarjun Kharge in the Rajya Sabha and Rahul Gandhi in the Lok Sabha, moved adjournment motions in their respective Houses — a rare act by LoPs. An adjournment motion seeks to set aside a pre-decided agenda to take up an urgent public issue. Neither discussion could take place on Monday — the first day of a seven-sitting session, the shortest in 22 years. External affairs minister S Jaishankar spoke in the Lok Sabha and commerce minister Piyush Goyal in the Rajya Sabha about Prime Minister Narendra Modi’s recent four-nation tour. “India’s approach has been clear and confident. We engage with all, choose our own path, and place the interests of Bharat at the centre of everything we do,” Jaishankar said. In the Lok Sabha, protests swelled as Opposition lawmakers led by"
+   "img": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/The-suspension-orders-were-issued-separately-by-AI_1797950369506_1h84.jpg",
+   "blurb": "The party announced the disciplinary action at the Karauli district Congress office, accusing the two leaders of working against its officially nominated candidate",
+   "text": "The Congress has suspended former Rajasthan minister Ramesh Meena and his nephew Karauli zila parishad member Abhishek Meena from the party for six years each over alleged anti-party activities during the zila pramukh election in Karauli, people familiar with the development said on Tuesday. The suspension orders were issued separately by AICC’s Rajasthan in-charge Sukhjinder Singh Randhawa and Rajasthan Pradesh Congress Committee president Govind Singh Dotasra. While Randhawa ordered the suspension of Ramesh, Dotasra issued the order against Abhishek. The party announced the disciplinary action at the Karauli district Congress office, accusing the two leaders of working against its officially nominated candidate in the zila pramukh election. The Congress had fielded Ghotiya Ram Meena, elected from ward number 1, as its authorised candidate for"
   },
   {
-   "url": "https://www.thehindu.com/news/national/only-1-of-degraded-forest-land-taken-up-for-restoration-under-centres-green-credit-programme/article71841388.ece",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/renowned-mathematician-srinivasa-ramanujan-remembered/article71845470.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Only 1% of ‘degraded’ forest land taken up for restoration under Centre’s Green Credit Programme",
+   "headline": "Renowned mathematician Srinivasa Ramanujan remembered",
    "source": "The Hindu",
-   "blurb": "Telangana has identified the largest area, 3,897.65 hectares, but only 597.54 hectares have been approved, and none has been selected by private entities and other participating organisations so far",
-   "text": "The GCP is a market-based mechanism where individuals and companies can claim incentives called ‘green credits’ for contributions to environmental and ecological restoration. (Image used for representational purposes only) | Photo Credit: Getty Images/iStockphoto Only a little over 1% of ‘degraded forest land’ earmarked by State governments has been selected for restoration by organisation under the Centre’s Green Credit Programme (GCP), according to a written reply by the Union Ministry of Environment in the Lok Sabha on Monday (December 21, 2026). The GCP has identified 8,555.44 hectares of degraded forest land across seven States for eco-restoration and plantation. However, only 2,806.88 hectares have been approved for selection, and private entities and other participating organisations have selected just 110.15 hectares for restoration. The GCP, announced by the Environment Ministry in October 2023, is a market-based mechanism where individuals and companies can claim incentives called ‘green credits’ for contributions to environmental and ecological restoration. The broad principle is that these credits can be traded among organisations for complying with environmental norms but there have been multiple challenges, including defining a credit, whether"
-  },
-  {
-   "url": "https://indianexpress.com/article/india/as-opposition-flags-sir-and-tribal-rights-ncpsp-and-dmk-stay-away-11015684/",
-   "deck": "news",
-   "section": "India",
-   "headline": "As Opposition flags SIR and tribal rights, NCP(SP) and DMK stay away",
-   "source": "Indian Express",
+   "img": "https://th-i.thgim.com/public/incoming/s1xm52/article71845941.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_17_53_16_1_IMG_20261222_WA0048.JPG",
    "blurb": "",
-   "text": "Weeks after the DMK , NCP(SP) and RJD voted with the government on the Bills linked to delimitation and women’s reservation, a fractured Opposition on Monday sought to corner the government on various issues including tribal rights and the Special Intensive Revision (SIR) of electoral rolls. As the Opposition, led by Congress and Samajwadi Party members, raised slogans in the House demanding a discussion on these issues, the NCP(SP) and DMK sat out the protests. When NCP(SP)’s Sule, who was sitting on the same bench as DMK’s K Kanimozhi and A Raja, rose to speak, it was to seek a special relief package for drought-hit farmers in Maharashtra. And DMK MPs raised placards demanding “justice for Tamil farmers”. At the all-party meeting on Sunday, too, the DMK and NCP (SP) had stayed away from the issues flagged by the Opposition. The RJD did not attend the meeting. In the Lok Sabha on Monday, Speaker Om Birla adjourned the House twice before calling off proceedings for the day amid Opposition protests. In the morning, soon after Birla made the obituary references,"
+   "text": "BJP leaders and students paying tributes to mathematician Srinivasa Ramanujan Iyengar on his birth anniversary at Sri Venkateswara University in Tirupati on Tuesday. | Photo Credit: K.V. POORNACHANDRA KUMAR BJP leaders and students paid tributes to renowned mathematician Srinivasa Ramanujan Iyengar on his birth anniversary at Sri Venkateswara (SV) University in Tirupati on Tuesday (December 22, 2026). Senior BJP leader Gundala Gopinath recalled Ramanujan’s invaluable contributions to the field of mathematics and noted that his life serves as an inspiration for today’s youth. During the event, several speakers highlighted how Ramanujan, through his extraordinary talent, brought significant global recognition to the nation in the field of mathematics. His intellect—which enabled him to effortlessly uncover complex mathematical formulae—was extraordinary, and even scientists from abroad have lauded his brilliance, they said. Ramanujan was also praised for the pivotal role he played in fostering an interest in mathematics among the students. BJP North Mandal president Loka Prabhakar Naidu and others participated in the event. Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by"
   },
   {
-   "url": "https://www.ndtv.com/india-news/ladakh-hotelier-among-6-arrested-in-himalayan-ibex-poaching-case-12496746#publisher=newsstand",
+   "url": "https://indianexpress.com/article/india/akbaruddin-owaisi-warns-congress-muslim-voters-importance-increased-after-delimitation-telangana-assembly-11016730/",
    "deck": "news",
    "section": "India",
-   "headline": "Ladakh Hotelier Among 6 Arrested In Himalayan Ibex Poaching Case",
+   "headline": "Now, younger Owaisi rages against Congress: ‘Importance of Muslims has increased after delimitation’",
+   "source": "Indian Express",
+   "img": "https://images.indianexpress.com/2026/12/Akbarudin-Owasi.jpg",
+   "blurb": "",
+   "text": "Akbaruddin Owaisi , AIMIM’s floor leader in the Telangana Assembly and the younger brother of Hyderabad MP Asaduddin Owaisi, has said “the importance of Muslim voters has increased manifold” after the implementation of the delimitation law. AIMIM had been in an informal alliance with the Congress ever since the latter came to power in the state in December 2023. The two parties, however, have had a falling out over the Delimitation Bill, which the Congress opposed in Parliament. Asaduddin Owaisi ’s decision to abstain prompted the Congress to unleash an attack and label him and others who voted in favour of the Bill “traitors”. Speaking in the Assembly on Tuesday, Akbaruddin Owaisi said, “If Muslims are being ignored completely… Let me tell you that after the implementation of the delimitation law, the importance of Muslim voters has increased manifold. There won’t be any constituency where there won’t be at least 20,000 to 25,000 Muslim voters. If you don’t do justice to Muslims, you are leaving us with no choice but to go against you.” The comments came as part of"
+  },
+  {
+   "url": "https://www.ndtv.com/india-news/karnataka-mlas-tamil-nadu-territory-demand-draws-k-annamalais-anger-12500102#publisher=newsstand",
+   "deck": "news",
+   "section": "India",
+   "headline": "'Atrocious': Karnataka MLA's Tamil Nadu Territory Demand Draws K Annamalai's Anger",
    "source": "NDTV",
-   "blurb": "Police said a Special Investigation Team (SIT) has been continued to probe the case, including the possible involvement of the accused in earlier incidents of wildlife poaching and the existence of any organised poaching syndicate in Ladakh.",
+   "img": "https://c.ndtvimg.com/2026-12/42i00sxt6_mla_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "blurb": "Satish Reddy on Monday argued that the border regions share linguistic and cultural ties with Karnataka and should be part of the state.",
    "text": ""
   },
   {
-   "url": "https://www.hindustantimes.com/india-news/delhi-shocker-8-killed-as-dtc-bus-rams-into-traffic-101797900789461.html",
+   "url": "https://www.hindustantimes.com/india-news/high-taxi-fares-draw-flak-in-goa-tourism-minister-calls-criticism-scripted-narrative-101797950196181.html",
    "deck": "news",
    "section": "India",
-   "headline": "Delhi shocker: 8 killed as DTC bus rams into traffic",
+   "headline": "High taxi fares draw flak in Goa, tourism minister calls criticism ‘scripted narrative’",
    "source": "Hindustan Times",
-   "blurb": "The crash has renewed questions about driver training and safety as Delhi expands its electric bus fleet.",
-   "text": "A Delhi Transport Corporation ( DTC ) bus ploughed through auto-rickshaws, e-rickshaws, motorcycles and scooters at a traffic light on a busy junction on Monday afternoon, killing eight people and injuring 36, in an accident that stunned the Capital and raised questions about the safety of its public transport . Senior police officers said the driver, Sanjay Kumar, appeared to be speeding and was arrested. State transport minister Pankaj Singh said preliminary information indicated the possibility of brake failure, but added that the actual cause would be established only after a detailed investigation. The Delhi Electric Vehicle Interconnector (DEVI) bus number 440, which was heading towards Lado Sarai from Kalkaji, crashed into at least a dozen vehicles at the stop light on the intersection of Guru Ravidas Marg and Mehrauli-Badarpur (MB) Road, one of the busiest crossings near Sangam Vihar in south Delhi , around 1pm. CCTV footage from a camera on the street showed the electric bus barrelling into vehicles on Guru Ravidas Marg, then crashing into some vehicles heading down MB Road and eventually stopping after hitting a"
+   "img": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/Goa-s-tourism-minister-Rohan-Khaunte-said-that-the_1797950188698_pXUx.jpg",
+   "blurb": "A tweet by Pune-based tech entrepreneur Sanket Nadhani is believed to be the latest trigger for the social media debate over the cost of visiting Goa",
+   "text": "The lack of affordable public transport in Goa, particularly the high fares charged by local taxis, has drawn renewed criticism on social media. Tourists and public figures are questioning the state’s ability to provide accessible transport to visitors. A tweet by Pune-based tech entrepreneur Sanket Nadhani is believed to be the latest trigger for the social media debate over the cost of visiting Goa. “Just got back from Goa and I think I am done with it. The prices are out of hand now. A breakfast for 3 people at a decent cafe is 2500+, main courses at simple shacks are 1000+, and a basic beer at a party place is 800. And this is without even having to deal with the taxis,” Nadhani tweeted on X on December 13. The debate has not died down, and opinions continue to pour in. “Goa is the enemy of Goa tourism. Last year, a relative from overseas paid a cab 1000 rupees to go from Fortune ITC Benaulim to Taj Exotica, about 700m in distance, and was shocked by the experience. A"
   },
   {
-   "url": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece",
+   "url": "https://www.thehindu.com/news/national/karnataka/krishna-byre-gowda-cites-assam-example-to-illustrate-risks-of-arbitrary-boundary-changes/article71844983.ece",
    "deck": "news",
    "section": "India",
-   "headline": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+   "headline": "Krishna Byre Gowda cites Assam example to illustrate risks of arbitrary boundary changes",
    "source": "The Hindu",
-   "blurb": "The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections",
-   "text": "Former Chief Minister of Rajasthan Ashok Gehlot. File | Photo Credit: Sushil Kumar Verma The Opposition Congress in Rajasthan on Monday (December 21, 2026) attacked the Bharatiya Janata Party government over the alleged attempts to diminish the stature of Mahatma Gandhi in the school textbooks. The Congress leaders said the Mahatma’s principles of non-violence challenged the “politics of hatred” pursued by the BJP. The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections, while Jan Sangh ideologue Deendayal Upadhyaya has been given a separate 20-page chapter with the detailed description of his “integral humanism” theory. Veteran Congress leader Ashok Gehlot said the textbook could not find space for a chapter on Mahatma Gandhi, who shook British rule through truth and non-violence, but it carried the description of someone who had no contribution to the freedom movement. “Mahatma Gandhi has not even been referred to as the Father of the Nation in the textbook,” Mr. Gehlot, the three-time Chief Minister, said in a post on"
+   "img": "https://th-i.thgim.com/public/incoming/p76dfp/article71845928.ece/alternates/LANDSCAPE_1200/_JAI9468.JPG",
+   "blurb": "Minister displays maps of Assam constituencies to flag concerns over redrawing of boundaries; cites his experience of losing Vemgal seat after delimitation",
+   "text": "Greater Bengaluru Development Minister Krishna Byre Gowda on Tuesday warned that delimitation of constituencies could undermine the very essence of democracy and cited the redrawing of constituencies in Assam to highlight the risks of arbitrary boundary changes. Moving a resolution in the Legislative Council seeking approval of the State’s opposition to the proposed constitutional amendment, he said democracy should not remain confined to laws and books but must be reflected in practice. It could survive only if autonomous institutions were allowed to function independently, he said. To illustrate his concerns, Mr. Gowda displayed maps showing the boundaries of constituencies in Assam before and after the recent delimitation exercise, including those of Laharighat, Gauripur, Lower Assam and Cachar district. The maps drew objections from BJP members, who questioned the relevance of Assam to Karnataka and disrupted the proceedings. Mr. Gowda said constituencies were required to be geographically compact as far as possible. However, the new boundaries of Laharighat and Gauripur were irregular and, in some places, disconnected parts of constituencies resembled islands, he said. He said the exercise had resulted in"
   },
   {
-   "url": "https://indianexpress.com/article/india/project-on-track-railways-moves-step-closer-to-gangtok-11015673/",
+   "url": "https://indianexpress.com/article/india/kalyan-banerjee-yusuf-pathan-lok-sabha-row-11016568/",
    "deck": "news",
    "section": "India",
-   "headline": "Project on track, Railways moves step closer to Gangtok",
+   "headline": "From ‘traitor’ barb to squeezing the cheeks: Kalyan Banerjee, Yusuf Pathan share light moment day after row",
    "source": "Indian Express",
+   "img": "https://images.indianexpress.com/2026/12/kalyan-banerjee-yusuf-pathan-ai-enhance-ie.jpg",
    "blurb": "",
-   "text": "In a push to connect the capitals of Northeast states and other strategic locations in the region, the Railways is extending its tracks across Sikkim through an extension of its first project in the state. The detailed project report (DPR) for the Rangpo-Saramsa railway line , which will connect the state capital Gangtok to the national network, was finalised this month after multiple revisions and submitted for approval, a senior Northeast Frontier Railway (NFR) official said. This project entails the extension of the Sivok (West Bengal) to Rangpo (Sikkim) line, which is almost 75 per cent complete and will bring Sikkim on the Indian Railways map for the first time. Officials said it was earlier planned to extend the line up to Gangtok city, but due to difficulty in getting land, the project was realigned to end at Saramsa, around 10 km before the state capital. “After the zone’s approval, the final DPR of the line will soon be sent to the Railway Board for approval, followed by approval from the Union Cabinet. The project is estimated to cost around"
+   "text": "A day after a heated exchange in the Lok Sabha, Trinamool Congress MP Kalyan Banerjee and the Nationalist Citizens Party of India’ Yusuf Pathan were seen hugging and shaking hands outside Parliament. The two traded allegations Monday over an argument inside the House, but shared a light-hearted moment this afternoon while speaking to the media. Urging people not to stoke further controversy, Banerjee said his earlier remarks were political in nature and stressed the need for courtesy among fellow parliamentarians. VIDEO | Delhi: Trinamool Congress MP Kalyan Banerjee and NCPI MP Yusuf Pathan share a light-hearted moment outside Parliament, hugging, shaking hands and exchanging pleasantries, a day after their heated exchange in the Lok Sabha during the Winter Session. Kalyan Banerjee says, “Please don’t make unnecessary controversial remarks. That was a political comment directed at the person who changed parties. We are together, and we should maintain courtesy while speaking to each other. People will realise my absence when I am no longer around.” Yusuf Pathan responds, “May Allah bless you with a long life and good health. May you"
   },
   {
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136936277.cms",
+   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-gangwal-airline-deal-what-we-know-about-the-new-aviation-venture/videoshow/136953773.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Jhunjhunwala-backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
+   "headline": "Adani-Gangwal Airline Deal? What We Know About the New Aviation Venture",
    "source": "Economic Times",
-   "blurb": "Akasa Air plans additional aircraft orders within two years and aims to list publicly by 2030. CEO Vinay Dube says the airline is assessing deliveries after 2032, when its current aircraft order book should be complete.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set Sridhar Vembu filed for divorce in 2021, three years later a customer email revealed a big Zoho deal to his wife; she took him to court, now California court backs ₹15,700 crore protection for her share Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?"
-  },
-  {
-   "url": "https://www.business-standard.com/companies/news/bluegreen-ventures-makes-battery-smart-fund-i-s-first-bet-ahead-of-ipo-126122101460_1.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "BlueGreen Ventures makes Battery Smart Fund I's first bet ahead of IPO",
-   "source": "Business Standard",
-   "blurb": "BlueGreen Ventures' founding partners led Battery Smart's seed investment in 2020, which delivered an annualised gross internal rate of return of over 190 per cent by 2024",
-   "text": "BlueGreen Ventures said Battery Smart, a battery swapping company, is the first investment from its BGV Fund I, as the company prepares for its anticipated public market debut in 2027. Don't miss the most important news and views of the day. Get them on our Telegram channel"
-  },
-  {
-   "url": "https://www.livemint.com/companies/tpg-frontrunner-baazar-kolkata-stake-sale-cvc-siguler-guff-11797824307406.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "TPG emerges front runner for stake in Baazar Retail at ₹5,000 crore valuation",
-   "source": "Mint",
-   "blurb": "TPG is emerging as the front runner for a stake in the value retailer at a ₹4,000–5,000 crore valuation, with CVC Capital Partners also in contention.",
-   "text": "Global private equity firm TPG is emerging as a front runner to acquire a significant stake in Baazar Retail, the operator of retail chain Baazar Kolkata, at a valuation of ₹ 4,000–5,000 crore, three people familiar with the matter said. “CVC Capital Partners is also closely competing for the asset while Bain Capital has dropped off the race,” the first person cited above said. A second person added that the deal will likely involve a combination of a primary capital raise and a partial secondary share sale by existing investors. A third person confirmed these details. All three spoke on the condition of anonymity as the discussions are private. TPG declined to comment. Emails sent to Baazar Retail and the other investors did not elicit a response till the time of publishing. In August, Mint first reported that Siguler Guff and other investors were exploring options to monetize their stake in the business, with O3 Capital advising the company on the transaction. The development comes eight years after Siguler, O3 Alternatives and NR Group, the Mysuru-based maker of Cycle-branded incense"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "FM Sitharaman tables three GST amendment bills in Lok Sabha to simplify tax compliance",
-   "source": "Economic Times",
-   "blurb": "Finance Minister Nirmala Sitharaman on Monday tabled three GST amendment Bills in the Lok Sabha, following recommendations made by the GST Council at its October meeting. The proposed changes focus on simplifying tax compliance, easing procedures and reducing disputes rather than changing tax rates.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
-  },
-  {
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-22-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797900363560.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-   "source": "Mint",
-   "blurb": "Stock market prediction for Tuesday, 22 December, 2026: The Indian stock market is likely to open in green on Tuesday with GIFT Nifty pointing towards positive opening.",
-   "text": "Stock market prediction for Tuesday, 22 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are likely to witness a positive opening on Tuesday amid global cues. Asian markets traded on a mixed note on Tuesday, with Japan’s Nikkei 225 declining 0.23% and South Korea’s Kospi slipping 0.61%. Meanwhile, Wall Street extended its recovery for a fourth consecutive session on Monday, December 21, building on the rebound seen last week. “Indian equities are poised for a modestly positive start on Tuesday, drawing support from firmer global markets and the continued rebound in Wall Street stocks. GIFT Nifty was trading around 25,650, signalling an opening premium of roughly 87 points over the Nifty 50’s previous close of 25,562.55. The early optimism, however, will need to translate into sustained buying interest to establish a meaningful recovery. Failure to hold higher levels could invite another round of profit-taking, keeping the broader market vulnerable to selling pressure,” said Ponmudi R, CEO of Enrich Money. On Monday, Indian equity benchmarks ended lower, with the Sensex falling 376 points, as selling pressure in"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/why-indigo-is-betting-on-tanzania-its-fourth-african-destination/videoshow/136922604.cms",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Why IndiGo is betting on Tanzania, its fourth African destination",
-   "source": "Economic Times",
+   "img": "",
    "blurb": "",
-   "text": "IndiGo now flies daily between Mumbai and Dar es Salaam, Tanzania. The flight takes just over six hours, and the airline says it is the only Indian carrier operating a direct service on this route. But this is about more than safaris and beaches. India and Tanzania recorded around $9 billion in bilateral trade in 2025–26, according to the Commerce Ministry. Dar es Salaam is also IndiGo's fourth African destination, after Kenya, Seychelles and Mauritius. So is this just another dot on the route map, or a step towards a bigger African expansion? Watch IndiGo's Mark Sutch on why the airline sees an opportunity in East Africa. IndiGo now flies daily between Mumbai and Dar es Salaam, Tanzania. The flight takes just over six hours, and the airline says it is the only Indian carrier operating a direct service on this route. But this is about more than safaris and beaches. India and Tanzania recorded around $9 billion in bilateral trade in 2025–26, according to the Commerce Ministry. Dar es Salaam is also IndiGo's fourth African destination, after Kenya, Seychelles"
+   "text": "The Adani Group is exploring a possible entry into India's airline business, with IndiGo co-founder Rakesh Gangwal reportedly in discussions for a potential partnership. But what has Adani Enterprises told the BSE? Why has IndiGo issued a clarification, and what regulatory hurdles could the group face? With IndiGo and the Air India group controlling around 90% of India's domestic aviation market, could a new Adani-backed airline change the competition? Here's everything you need to know. The Adani Group is exploring a possible entry into India's airline business, with IndiGo co-founder Rakesh Gangwal reportedly in discussions for a potential partnership. But what has Adani Enterprises told the BSE? Why has IndiGo issued a clarification, and what regulatory hurdles could the group face? With IndiGo and the Air India group controlling around 90% of India's domestic aviation market, could a new Adani-backed airline change the competition? Here's everything you need to know. The Adani Group is exploring a possible entry into India's airline business, with IndiGo co-founder Rakesh Gangwal reportedly in discussions for a potential partnership. But what has Adani Enterprises told"
   },
   {
-   "url": "https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html",
+   "url": "https://www.business-standard.com/companies/news/zee-promoter-stake-rises-to-4-28-from-3-99-after-600-crore-share-buyback-126122201281_1.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Cholamandalam Investment and Finance launches QIP to raise ₹5,000 crore",
+   "headline": "Zee promoter stake rises to 4.28% from 3.99% after ₹600 crore share buyback",
    "source": "Business Standard",
-   "blurb": "The fundraise comprises an equity issue of up to ₹3,000 crore and a compulsorily convertible debenture issue of ₹2,000 crore, including a ₹1,000 crore greenshoe option",
-   "text": "Cholamandalam Investment and Finance has launched a ₹5,000 crore QIP to strengthen its capital base and meet long-term funding needs. Don't miss the most important news and views of the day. Get them on our Telegram channel"
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261222/full-126122201281.jpg",
+   "blurb": "Zee Entertainment extinguished 6.59 crore equity shares bought back at ₹91 apiece, reducing its outstanding equity capital by 6.86 per cent to 89.46 crore shares",
+   "text": "Zee Entertainment’s promoter stake has risen to 4.28% from 3.99% following its ₹600 crore share buyback, as the promoters retained their existing holdings and the company extinguished 6.59 crore shares. Don't miss the most important news and views of the day. Get them on our Telegram channel"
   },
   {
-   "url": "https://www.livemint.com/companies/capital-one-to-acquire-cars-com-as-americans-borrow-more-and-for-longer-to-buy-vehicles-11797880548639.html",
+   "url": "https://www.livemint.com/companies/news/the-wheel-comes-full-circle-in-singur-with-jsw-s-ev-plans-11797944033084.html",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
+   "headline": "The wheel comes full circle in Singur with JSW’s EV plans",
    "source": "Mint",
-   "blurb": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-   "text": "Capital One Financial is buying Cars.com in an all-cash deal valued at about $993 million as it places greater emphasis on its auto financing business. Capital One's auto loan portfolio averaged $91.2 billion in the third quarter, up 4% from the previous quarter. Auto loan originations totaled $13.1 billion, a 22% increase from a year earlier. The acquisition announced Monday is occurring at a time in which Americans are stretching out their auto loans and making larger monthly payments even as interest rates on those loans have declined, according to credit reporting company Experian. In this year's third quarter, 35.47% of auto loan terms had a duration that exceeded six years, according to data from Experian. That compares with 25.84% during the same period just two years ago. Cars.com, based in Chicago, is used by more than 24 million people each month to buy and sell cars. The platform also helps dealers source and value inventory through wholesale listings and trade-in technology and connects original equipment manufacturers with in-market shoppers. Capital One will pair Cars.com with its digital products, Auto"
+   "img": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/2-0-1261810491-jsw-steel1-0_1679610781489_1797947364441_cXkY_6dfe5634-f79d-433b-bcdf-3dae6e4265ce_SE56.jpg",
+   "blurb": "The West Bengal government has accepted JSW Group’s proposal to build an EV plant, an industrial park, and other facilities at the site where Tata Motors had planned to set up its Nano plant nearly two decades ago.",
+   "text": "Nearly two decades after late Ratan Tata abandoned his ambitious Nano small car project in Singur following protests over land acquisition, Sajjan Jindal-led JSW Group will build an electric vehicle (EV) plant on the same 997-acre farmland in West Bengal’s Hooghly district. The state’s chief minister Suvendu Adhikari said on Tuesday that the state government has accepted an investment proposal from India's newest carmaker to build an EV manufacturing plant, an industrial park, and other facilities at the site. The EV manufacturing complex will span both passenger and commercial vehicles, said a person close to the company’s plans, adding that the group is expected to invest ₹ 25,000 crore in the project. “I had talks with a number of business groups regarding Singur and finally accepted the proposal from the Jindal Group. They have a total investment plan of ₹ 45,000 crore, of which ₹ 25,000 will be invested in the first year for an EV plant and an industrial park. The rest will come up later,” Adhikari said in a statement. \"The project will cover the entire 997 acres"
   },
   {
-   "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908213.cms",
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/centre-collected-rs-3-33-lakh-crore-in-excise-on-fuel-in-fy26/articleshow/136948739.cms",
    "deck": "news",
    "section": "Business & markets",
-   "headline": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
+   "headline": "Centre collected Rs 3.33 lakh crore in excise on fuel in FY26",
    "source": "Economic Times",
-   "blurb": "Mumbai’s Brihanmumbai Municipal Corporation is considering borrowing in foreign currencies and using infrastructure trusts to finance infrastructure projects. Commissioner Ashwini Bhide said offshore fundraising would come later, potentially across tranches, as project costs outpace revenue over five years.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set Airlines earn barely more than a cup of coffee per passenger as premium travel reshapes profits: McKinsey Sonia Gandhi India’s Rajmata, BJP targeting her out of political vendetta: Karnataka CM Shivakumar To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
-  },
-  {
-   "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-22-december-11797869818567.html",
-   "deck": "news",
-   "section": "Business & markets",
-   "headline": "Raja Venkatraman recommends three stocks for 22 December",
-   "source": "Mint",
-   "blurb": "Market expert Raja Venkatraman shares his top stock picks for 22 December. Here’s his technical outlook and trade strategy.",
-   "text": "Stock market recap : Benchmark stock indices Sensex and Nifty 50 declined on Monday, dragged down by selling in PSU bank and healthcare shares amid elevated crude oil prices and cybersecurity concerns. The 30-share Sensex fell 376.58 points, or 0.45%, to close at 83,277.82, while the 50-share Nifty shed 166 points, or 0.65%, to settle at 25,562.55. Among Sensex constituents, State Bank of India, UltraTech Cement, Eternal, Tata Steel, ITC and Tata Consultancy Services were among the biggest losers. Titan, Bharat Electronics, Infosys and Asian Paints were among the gainers. Brent crude, the global oil benchmark, fell 0.56% to $89.52 a barrel. Indian equity benchmarks ended firmly in the red on Monday, 21 December, reversing Friday's brief recovery as heavy selling in PSU banks and weakness in pharmaceutical and healthcare stocks weighed on investor sentiment. The Nifty 50 fell 166 points, or 0.65%, to settle at 25,562.55, after moving between an intraday high of 25,761.15 and a low of 25,532.85. Market breadth was sharply negative, with 38 Nifty 50 constituents declining against 12 advances. The Sensex shed 376.58 points, or"
-  },
-  {
-   "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
-   "source": "Inc42",
-   "blurb": "UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared…",
-   "text": "UPI fraud cases surged to 19.45 Lakh, involving ₹1,701.29 Cr, during April-November 2026, surpassing the 17.25 Lakh cases reported in FY26 The rising fraud numbers come as the RBI looks to strengthen digital banking safeguards and give customers greater control over payments RBI has proposed a ‘Stop Switch’, customer-set transaction limits, temporary disabling of payment channels and trusted-person authentication UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared to ₹1,701.3 Cr in the time frame. The amount of digital frauds within the first eight months of FY27 surpassed the 17.3 Lakh cases reported during the entire FY26. The figures were shared by Minister of State for Finance Pankaj Chaudhary in a written reply to a Lok Sabha question on today (December 21). The number of UPI fraud cases rose 12.8% during the first eight months of FY27 compared to the corresponding period of the previous fiscal, while the amount involved increased 30.8%. This follows a 36.5% rise in cases and a 32.6% increase in the amount involved during FY26."
-  },
-  {
-   "url": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Healthcare startup Zoomedo raises pre-seed round led by Utkarsh Classes founders",
-   "source": "Entrackr",
-   "blurb": "Jaipur-based healthcare startup Zoomedo has raised $350,000 in a pre-seed funding round led by Nirmal Gehlot and Tarun Gehlot, founders of education company Utkarsh Classes, along with other angel investors.",
-   "text": "Jaipur-based healthcare startup Zoomedo has raised $350,000 in a pre-seed funding round led by Nirmal Gehlot and Tarun Gehlot, founders of education company Utkarsh Classes, along with other angel investors. The funds will be used to expand its presence in Jaipur, strengthen its network of surgeons and develop an AI-powered patient care assistant, Zoomedo said in a press release. Founded in 2024 by Garvit Maharwal and Nandita Munjal, Zoomedo operates a consumer-focused healthcare platform that helps patients discover, plan and book elective surgeries. The platform offers fixed-price surgery packages with details on procedures, surgeons, hospitals, diagnostic tests and post-operative care. It also assigns care coordinators to assist patients from initial consultations through hospitalisation, discharge and recovery. Zoomedo currently works with over 100 partner hospitals and their surgeons and has created more than 6,000 medical packages on its platform. The startup is also exploring institutional partnerships to connect international patients with Indian hospitals for consultations and planned surgical procedures. Zoomedo plans to introduce equated monthly instalment (EMI) and buy now, pay later (BNPL) options to help patients finance planned surgeries. Bareback"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-   "source": "ET Tech",
-   "blurb": "According to the regulator, Google may be giving incomplete and insufficiently clear information to Italian consumers about its artificial intelligence services and the differences between the various subscription plans available.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set Sridhar Vembu filed for divorce in 2021, three years later a customer email revealed a big Zoho deal to his wife; she took him to court, now California court backs ₹15,700 crore protection for her share To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
-  },
-  {
-   "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
-   "source": "Inc42",
-   "blurb": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…",
-   "text": "AI’s next phase in 2027 could be shaped by rising cyber threats, physical AI deployments and growing demand for efficient infrastructure. Securing AI systems, deploying them in real-world settings and lowering operating costs could define the next wave of enterprise AI adoption. Investors see opportunities for Indian startups in AI cybersecurity, robotics, edge computing and technologies that make AI workloads cheaper to run. AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build products. Businesses are already responding by deploying copilots, testing AI agents and integrating AI models into customer-facing products and internal workflows. As this shift gathers pace, the race to build increasingly capable models has brought compute capacity and AI infrastructure into sharper focus. But as AI becomes more pervasive, the challenges surrounding its deployment are changing too. Giving agents access to enterprise data, applications and workflows also creates new security vulnerabilities. Moving intelligence beyond digital applications will require systems that can operate in physical environments. And the growing volume of AI workloads will place increasing demands on"
-  },
-  {
-   "url": "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Nazara founder Nitish Mittersain offloads 2.42% stake worth Rs 350 Cr after exiting board",
-   "source": "Entrackr",
-   "blurb": "Nazara Technologies founder Nitish Mittersain has offloaded a 2.42% stake in the gaming company for around Rs 350 crore through bulk deal n the BSE. According to exchange data, Mittersain sold 93.2 lakh shares at Rs 375 apiece through his personal holding and Mittersain Infotech LLP, taking the total transaction value…",
-   "text": "Nazara Technologies founder Nitish Mittersain has offloaded a 2.42% stake in the gaming company for around Rs 350 crore through bulk deal n the BSE. According to exchange data, Mittersain sold 93.2 lakh shares at Rs 375 apiece through his personal holding and Mittersain Infotech LLP, taking the total transaction value to Rs 349.5 crore. The stake sale comes days after Mittersain stepped down from Nazara's board, ending his 27-year association with the company. His father Vikash Mittersain also resigned as chairman and non-executive director, with both exits taking effect on December 18. In his resignation letter, Nitish Mittersain cited the substantial completion of the leadership transition at Nazara as the reason for stepping down. He had earlier stepped down as managing director and transitioned to a non-executive role as part of the company's leadership overhaul. The company appointed Raymond Stauffer, founder of Spain-based gaming studio Bluetile Games, as its CEO in September. In October, CaratLane founder Mithun Sacheti was elevated to the role of whole-time executive director to oversee strategic initiatives and operational responsibilities. Nitish Mittersain held a 2.96%"
-  },
-  {
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
-   "deck": "news",
-   "section": "Startups & tech",
-   "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "source": "ET Tech",
-   "blurb": "The changes highlight growing concerns over how to keep powerful AI systems under human control as they increasingly work independently, collaborate with other machines and make decisions without direct supervision.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
-  },
-  {
-   "url": "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS",
-   "deck": "news",
-   "section": "Sports",
-   "headline": "Coach Andrew McDonald defends Australia's fitness after 'perfect storm' of injuries",
-   "source": "ESPNcricinfo",
-   "blurb": "Head coach Andrew McDonald said he'd never experienced events like the fourth day in Adelaide",
+   "img": "https://img.etimg.com/thumb/msid-136948739,width-960,resizemode-4/photo.jpg",
+   "blurb": "Petroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025–26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel.",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.livemint.com/market/stock-market-news/religares-10-stock-picks-for-2027-m-m-hal-pnb-among-stocks-with-up-to-31-upside-right-time-to-invest-11797950041318.html",
    "deck": "news",
-   "section": "Sports",
-   "headline": "One rushed and one overturned - Aston Villa's red card chaos",
-   "source": "BBC Sport",
-   "blurb": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2–0 win at Chelsea with 10 men?",
-   "text": "Unai Emery described Aston Villa 's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it. Alysson's two goals in the first half ultimately proved enough for Villa to extend their unbeaten Premier League run to 12 matches, but the second half became a story of one red card that was but arguably shouldn't have been, and one that initially was but ultimately wasn't. It all happened during a whirlwind 10-minute spell, with Gomes the first to be sent for an early bath after receiving a second booking for a clash with Moises Caicedo. Soon after, goalscorer Alysson was then shown a straight red card for a poor challenge in the middle of the pitch - only to get a reprieve when referee John Brooks overturned his initial decision having been asked to go to the pitchside monitor by the video assistant referee. On a busy night for the team of officials, Chelsea also had two goals disallowed for offside - both of which were given on the field before"
+   "section": "Business & markets",
+   "headline": "Religare's 10 stock picks for 2027: M&M, HAL, PNB among stocks with up to 31% upside. Right time to invest?",
+   "source": "Mint",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Stock_picks_1797950890714_dKWa_1797950896043_WOrQ_4f5d4db6-b2bc-402c-8e58-376125262786_XxsF.png",
+   "blurb": "Religare Broking has named 10 stocks as its top picks for 2027, assigning each a Buy rating. The recommendations span sectors including autos, defence, banking, energy, healthcare and financial services, with projected upside ranging from 15% to 31%.",
+   "text": "As 2026 draws to a close, Dalal Street bulls are hoping for a stronger performance from domestic equities in the coming year, even as markets continue to navigate multiple challenges. Indian equities are entering 2027 after a challenging period, with geopolitical uncertainty, elevated crude oil prices, foreign institutional investor (FII) selling during the first 10 months of the year, and currency depreciation collectively contributing to heightened volatility in benchmark indices. Nevertheless, the Indian stock market weathered considerable volatility and recovered much of its 2026 losses in November, with the Nifty 50 recording its biggest monthly gain in more than six years after rising 13.5%. The recovery came as overseas investors turned their attention back to Asia's third-largest economy amid a sharp correction in AI-linked trades. Looking ahead, domestic brokerage firm Religare Broking remains optimistic about India's economic growth, which it believes is increasingly being driven by multiple engines, with opportunities emerging across financial services, energy, manufacturing, healthcare, and capital markets. As the economy expands, the brokerage believes the next phase of growth is likely to reward businesses that can translate"
   },
   {
-   "url": "https://www.thehindu.com/sport/cricket/nicholas-pooran-lucknow-super-giants-captain-december-21-2026/article71843635.ece",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "deck": "news",
-   "section": "Sports",
-   "headline": "Pooran appointed LSG captain",
-   "source": "The Hindu",
-   "blurb": "Pooran joined LSG in 2023 for ₹16 crore and has since been one of the team's batting mainstays, scoring 1,615 runs in 57 matches at an average of 35.89 and a strike rate of 172.36",
-   "text": "Lucknow Super Giants player Nicholas Pooran. File. | Photo Credit: R.V. Moorthy Big-hitting wicketkeeper-batter Nicholas Pooran was on Monday (December 21, 202) named captain of the Lucknow Super Giants for the 2027 Indian Premier League season, succeeding Rishabh Pant, who led the franchise in the previous two editions. The 31-year-old former West Indies skipper becomes LSG's third full-time captain after KL Rahul and Pant, having served as the franchise's vice-captain and established himself as a key figure in its batting lineup. \"A bond built over seasons. A belief that runs deeper. A responsibility he now leads. Our vice-captain takes the helm. Captain Nicholas Pooran,\" LSG announced on its official X account. \"I'm delighted to have Nicky as captain. It is something that was unanimously proposed by the coaching team — Tom Moody, Justin Langer, Kane Williamson, Bharat Arun and G Jayakumar. Shashwat Goenka and I gladly accepted,\" franchise owner Sanjeev Goenka said. \"He has been an integral part of LSG for a long period. And we know what he's capable of,\" he added. Pooran joined LSG in 2023 for ₹16"
+   "section": "Business & markets",
+   "headline": "UK government borrows less than expected in November",
+   "source": "BBC Business",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+   "blurb": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "text": "The UK government borrowed less than forecast in November, official figures show. Net borrowing - the difference between tax receipts and government spending - reached £8.7bn, the Office for National Statistics said, which is lower than the same month last year. It is better than economists and the Office for Budget Responsibility (OBR) predicted but it is mainly because of a change in the way that the government accounts for student loans. Other data shows the government paid £8.1bn in interest on its debt, a record figure for November. Meanwhile, UK economic growth between July and September was revised down from 0.7% to 0.6%, mainly because of declining activity in the construction sector. The OBR, an independent watchdog which produces forecasts based on the government's tax and spending plans, had expected net borrowing to reach £9.2bn in November, while economists predicted more than £10bn. But an accounting technicality linked to student loans means net borrowing figures were flattered to the tune of £5.9bn. \"The smaller-than-expected rise in public borrowing in November isn't as good an early Christmas present for the"
   },
   {
-   "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/indias-push-to-insure-every-vehicle-what-stricter-compliance-could-mean-for-two-wheeler-owners/articleshow/136922096.cms",
    "deck": "news",
-   "section": "Sports",
-   "headline": "Hermann's match-saving 104 for SA A leaves series against England Lions drawn",
-   "source": "ESPNcricinfo",
-   "blurb": "Bedingham and Hermann saw the final day through after Thomas Rew and Vasconcelos' fifties for Lions",
+   "section": "Business & markets",
+   "headline": "India's push to insure every vehicle: What stricter compliance could mean for two-wheeler owners?",
+   "source": "Economic Times",
+   "img": "https://img.etimg.com/thumb/msid-136922096,width-960,resizemode-4/photo.jpg",
+   "blurb": "With uninsured vehicles widespread across India, motor insurance enforcement is set to become more visible. Authorities are considering camera-based number-plate checks and vehicle database searches, alongside a proposed pilot linking fuel purchases to insurance status.",
    "text": ""
   },
   {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
+   "source": "Business Standard",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261222/full-126122201228.jpg",
+   "blurb": "The acquisition creates a renewable energy platform of around 9.3 GWp, with a presence across commercial and industrial and utility-scale segments; the company targets 20 GW",
+   "text": "Aditya Birla Group has completed the ₹17,200 crore acquisition of Sprng Energy, creating a 9.3 GWp renewable energy platform and advancing its target of 20 GW capacity. Don't miss the most important news and views of the day. Get them on our Telegram channel"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/adani-enterprises-plays-down-airline-venture-reports-with-indigo-co-founder-rakesh-gangwal-what-we-know-so-far-11797945253838.html",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "Adani Enterprises plays down airline venture reports with IndiGo co-founder Rakesh Gangwal: What we know so far",
+   "source": "Mint",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Adani_Airline_Ambitions_1797517422031_6JTg_1797517426132_t930_ff4f398e-6615-442a-85e9-3e9d31139134_DKih_1797946054460_aavw_ac199789-6629-487b-a598-a5bb4e81285c_3NpX.jpg",
+   "blurb": "Adani Enterprises has played down reports of an airline venture with IndiGo co-founder Rakesh Gangwal, saying it is not currently envisaging any material engagement. The clarification comes amid reports of exploratory partnership talks, which neither side has confirmed.",
+   "text": "Adani Enterprises on Monday played down reports of a possible airline venture with IndiGo co-founder Rakesh Gangwal, saying it was not currently envisaging any material engagement related to the reported proposal, news agency PTI reported. However, the company stopped short of directly denying discussions, leaving the possibility of a future development open. In a clarification to stock exchanges, the Adani Group's flagship company said it had received queries regarding a December 17 media report on a potential partnership with Gangwal. \"Currently the Company is not envisaging any material engagement in relation to the reported matter,\" Adani Enterprises said in its filing, adding that it had \"no comments to offer at this stage\". The company also said it would make appropriate disclosures if any material event or information requiring disclosure arose. It attributed movements in its share price to market-driven factors, according to PTI . The clarification follows reports that the Adani Group was exploring a partnership with Gangwal as part of its plans to enter India's airline industry. Reuters reported on December 17, citing three people familiar with the discussions,"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms",
+   "deck": "news",
+   "section": "Business & markets",
+   "headline": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
+   "source": "Economic Times",
+   "img": "https://img.etimg.com/thumb/msid-136946028,width-960,resizemode-4/photo.jpg",
+   "blurb": "A proposed India-US trade agreement would lower additional tariffs to 17% for covered Indian goods, but, about 53% of exports may face these duties, while 40% would remain exempt.",
+   "text": ""
+  },
+  {
+   "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Centre Summons Meta Officials Over Content Takedown",
+   "source": "Inc42",
+   "img": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/meta-CSAM-featured-1.png",
+   "blurb": "Meta is once again in hot water with the Centre. Now, MeitY has summoned the tech giant’s executives over takedowns…",
+   "text": "MeitY summoned Meta officials to explain why posts were removed or blocked on Facebook and Instagram Meta faced summons twice this year, when Facebook briefly restricted a video by PM Modi, as well as over Instagram ads allegedly promoting child exploitation Meta restricted access to more than 5.44 Mn items on Facebook and Instagram in India between January and June 2026 Now, MeitY has summoned the tech giant’s executives over takedowns of certain posts. “The Ministry of Electronics and IT has taken cognisance of the takedowns/blocking of posts by Meta on its platforms, Instagram and Facebook. MeitY has summoned Meta officials to explain these takedowns/blockings,” the MeitY announced on X. The summons follows a major controversy between the Facebook parent and the Indian government after it briefly removed a video by PM Narendra Modi back in July. Meta blamed a technical glitch, apologised and restored"
+  },
+  {
+   "url": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Aavishkaar Capital leads Rs 20 Cr in specialty chemicals startup Atomgrid",
+   "source": "Entrackr",
+   "img": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/atomgrid-2026-12-22-17-46-57.png",
+   "blurb": "Aavishkaar Capital has committed Rs 20 crore (approximately $2.1 million) to Indian specialty chemicals startup Truuchem Technologies, operating under the brand Atomgrid, through its Global Supply Chain Support Fund (GSCSF).",
+   "text": "Aavishkaar Capital has committed Rs 20 crore (approximately $2.1 million) to Indian specialty chemicals startup Truuchem Technologies, operating under the brand Atomgrid, through its Global Supply Chain Support Fund (GSCSF). The investment marks the tenth transaction by GSCSF and adds to its portfolio of companies operating across agriculture, automotive components, textiles and financial services in Asia and Africa. The proceeds will be deployed for the next phase of growth, including strengthening research and development (R&D) capabilities, expanding product portfolio and increasing its international presence, Atomgrid said in a press release. Co-founded in 2023 by Siddharth Gupta and Lakshit Bansal, Atomgrid operates an asset-light specialty chemicals business. The company combines R&D, product development, quality control and export capabilities with a network of third-party small and medium-sized enterprise (SME) manufacturers. According to the Bengaluru-based startup, it leverages existing production infrastructure while retaining control over product development, quality assurance and customer relationships. The company claims it currently serves customers across four continents and works with more than 10 MSME manufacturing partners, enabling smaller manufacturers to access larger domestic and international markets. India's specialty"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/tech/startups/israel-signs-780-million-deal-with-nebius-for-ai-computing-power/articleshow/136953697.cms",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Israel signs $780 million deal with Nebius for AI computing power",
+   "source": "ET Tech",
+   "img": "https://img.etimg.com/thumb/msid-136953697,width-960,resizemode-4/photo.jpg",
+   "blurb": "Israel has signed a six-year deal worth 2.6 billion shekels ($780 million) with AI cloud firm Nebius to provide advanced AI infrastructure services and computing power to",
+   "text": ""
+  },
+  {
+   "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
+   "source": "Inc42",
+   "img": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-acko-1.png",
+   "blurb": "Acko’s dispute with insurance broking startup Coverfox has escalated, with the latter demanding ₹8.24 Cr in alleged unpaid renewal commissions…",
+   "text": "Coverfox has issued a legal notice to Acko CEO Varun Dua, seeking ₹8.24 Cr in alleged renewal commissions and other payouts from Acko General Insurance The dispute adds to Acko’s legal and regulatory disclosures ahead of its proposed IPO, with the insurer also seeking a SEBI exemption from identifying Coverfox as a group company The dispute stems from a 2018 agreement between the two startups and includes a separate ₹4.8 Cr commission claim, ongoing arbitration and a related disclosure dispute before SEBI Acko ’s dispute with insurance broking startup Coverfox has escalated, with the latter demanding ₹8.24 Cr in alleged unpaid renewal commissions and other payouts. Coverfox has also issued a separate legal notice to Acko managing director and CEO Varun Dua, asking him to ensure that its dues are cleared. According to Acko’s DRHP, Coverfox issued the notice to Dua on December 4, 2026. It also sought details of policies renewed since 2020 that it had originally sourced, and threatened regulatory proceedings and civil and criminal action if its demands were not met. In his response dated December 18,"
+  },
+  {
+   "url": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "Metafin raises Rs 150 Cr in Series B round led by Lightrock",
+   "source": "Entrackr",
+   "img": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/metafin-2026-12-22-14-37-47.png",
+   "blurb": "Rural-focused cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by London-headquartered investment platform Lightrock, with participation from existing investors.",
+   "text": "Rural-focused cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by London-headquartered investment platform Lightrock, with participation from existing investors. The company will use the fresh funds to strengthen its presence in existing markets, expand into new states and invest in technology and credit capabilities, Metafin said in a press release. Founded in 2018 by Sandeep Chopra and Aditya Shah, Metafin provides financing solutions to rural micro, small and medium enterprises (MSMEs) and households to help them shift from diesel- and kerosene-based energy systems to solar power. The company said it has delivered over 11,000 solar projects across 11 states and reached 7,000 villages. It has facilitated an off-grid solar financing portfolio of 134 MW, which it claims is the largest in India. Metafin has also been profitable since 2024. The startup manages loan underwriting, monitoring and collections centrally while working with over 800 installer partners to deploy solar solutions. Its loans are secured against solar systems and supported by insurance coverage and IoT-enabled monitoring. According to the company, four out of every"
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/articleshow/136951084.cms",
+   "deck": "news",
+   "section": "Startups & tech",
+   "headline": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+   "source": "ET Tech",
+   "img": "https://img.etimg.com/thumb/msid-136951084,width-960,resizemode-4/photo.jpg",
+   "blurb": "The push by leading technology companies to shape AI regulation comes as Democrats prepare to take control of Congress in 2027 and concerns have grown about the technology's use in cyberattacks.",
+   "text": ""
+  },
+  {
+   "url": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
    "deck": "news",
    "section": "Sports",
-   "headline": "Man City appeal hearing concludes with outcome expected in January",
+   "headline": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+   "source": "ESPNcricinfo",
+   "img": "https://p.imgci.com/db/PICTURES/CMS/427100/427107.jpg",
+   "blurb": "Sooryavanshi hit the fastest century in List A cricket last month and slots into the side at the expense of Sanju Samson, who was left out of the squad for this series against Sri Lanka",
+   "text": ""
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "Man Utd target Watkins has 'no interest' in Premier League return",
    "source": "BBC Sport",
-   "blurb": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-   "text": "Manchester City 's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by the end of January. Under Premier League rules, the appeal panel now has 30 days to deliver its judgement. The commission had found the club guilty of all but one of the 115 charges they faced relating to financial breaches and their co-operation with the Premier League's investigation. It deemed that some of the most powerful figures at City had \"knowledge and approval\" of \"sham\" contracts that inflated the club's finances by £920m. The club have always denied wrongdoing and said they had \"irrefutable evidence\" to prove their innocence, and that the commission's decision was \"unsafe in law\". The appeal in central London was heard by a three-member board appointed by the chair of the independent judicial panel Sir Gary Hickinbottom and lasted six days. If City's appeal is unsuccessful and the verdict is upheld, the original independent commission of Raj Parker, Graeme McPherson KC and David Stern would reconvene to determine any"
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
+   "blurb": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+   "text": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League. The 30-year-old England forward left Villa to join Saudi Arabian club Al-Hilal in the summer and has been linked with moves to Manchester United and Tottenham Hotspur in January. United are bottom of the Premier League, while Spurs have scored just 17 goals - the joint third worst tally - in the top flight this season. \"I don't think the reports said I want to leave, I think it said the teams are interested in me - and they are, but I am happy here,\" said Watkins after scoring his 11th league goal of the season for top-of-the-table Al-Hilal in a 4–0 win against Al-Riyadh on Monday. \"I made this step for a reason. I love the fans, the way they support me and my team-mates. \"I have settled in very well. I am happy on and off the pitch, so I love it here.\" Manchester United hold a long-standing interest in Watkins, although his boyhood club Arsenal have also been"
   },
   {
-   "url": "https://www.thehindu.com/sport/cricket/ben-stokes-appointed-kolkata-knight-riders-captain-for-ipl-2027/article71843618.ece",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/dps-vijayawada-student-wins-silver-at-national-badminton-championship/article71845459.ece",
    "deck": "news",
    "section": "Sports",
-   "headline": "Ben Stokes appointed Kolkata Knight Riders captain for IPL 2027",
+   "headline": "DPS Vijayawada student wins silver at national badminton championship",
    "source": "The Hindu",
-   "blurb": "Stokes succeeds Ajinkya Rahane, who had retired from all forms of cricket in July this year.",
-   "text": "Former England captain Ben Stokes was on Monday (December 21, 2026) appointed skipper of three-time IPL champions Kolkata Knight Riders ahead of the 2027 season. Stokes had joined the franchise last week at the mini auction held in Goa for ₹14 crore. \"It's a fantastic franchise with a great history and some of the most passionate fans in the game. I know the expectations are high, and that's exactly how you want it as a player and captain,\" Stokes said in a statement released by KKR. \"I'll give it everything I've got, and I am sure, so will the team. Hopefully, together, we can bring that fourth trophy to Kolkata. I can't wait to get going.\" Stokes succeeds Ajinkya Rahane, who had retired from all forms of cricket in July this year. It will be the first appearance for Stokes in the IPL since 2023, when he had featured in a couple of matches for the Chennai Super Kings. Apart from CSK, Stokes has played for Rajasthan Royals from 2018–2021 and had also represented Rising Pune Supergiant in IPL 2017."
+   "img": "https://th-i.thgim.com/public/incoming/ghfkw4/article71845827.ece/alternates/LANDSCAPE_1200/10745_22_12_2026_19_45_14_1_IMG_20261222_WA0068.JPG",
+   "blurb": "",
+   "text": "P. Shashish of Delhi Public School, Vijayawada, poses with the runner-up trophy and the silver medal he won in the under-17 boys’ badminton competition at the 70th National School Games organised by the School Games Federation of India (SGFI) in Bareilly, Uttar Pradesh. | Photo Credit: HANDOUT P. Shashish, a Class X student of Delhi Public School (DPS), Vijayawada, won a silver medal in the under-17 boys’ badminton competition at the 70th National School Games organised by the School Games Federation of India (SGFI) in Bareilly, Uttar Pradesh, from December 15 to 19. The school management represented by pro vice-chairman Parimi Narendra Babu, CEO Parimi Pawan Chand, director Kadiyala Praveen Kumar, principal M.S. Bhuvaneswaran, head of academics Sarayu and vice-principal Sanjay Kumar Bhatia congratulated Shashish and the teachers who were part of his training. Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged"
   },
   {
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "url": "https://www.cricinfo.com/ci/content/story/1568033.html?ex_cid=OTC-RSS",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "Former Namibia captain Yasmeen Khan debuts for SA as India bat",
+   "source": "ESPNcricinfo",
+   "img": "https://p.imgci.com/db/PICTURES/CMS/427100/427101.jpg",
+   "blurb": "Apart from Yasmeen, South Africa also handed an ODI debut to opener Alexandra Candler",
+   "text": ""
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "With Smith set to return, what are England's options?",
+   "source": "BBC Sport",
+   "img": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/598a/live/61e17560-fdf0-11f1-aeca-836e7cd560a6.jpg",
+   "blurb": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+   "text": "Jamie Smith will return to training on Wednesday, leaving England with a selection decision to make for the Boxing Day Test against South Africa. Smith missed England's impressive first-Test defeat of the world champions in Johannesburg because of illness. When the wicketkeeper was ruled out on the morning of the series opener at The Wanderers, 22-year-old Asa Tribe was pressed into an emergency debut. Tribe responded with a composed 56 in his first innings in Test cricket, coming through a blow to the body from pace bowler Anrich Nortje from the first delivery he faced. England won the first Test with a day to spare on Sunday and have had two days off before their first training session at Centurion Park on Wednesday. Surrey's Smith, 26, is set to be part of the group and England are optimistic the illness has not spread. \"Jamie is slowly getting better,\" England pace bowler Sonny Baker told BBC Radio 5 Live. \"It's obviously frustrating for him to miss a Test – I know how much he loves playing for England, so that will"
+  },
+  {
+   "url": "https://www.thehindu.com/sport/pvl-final-can-ahmedabad-torpedo-bengalurus-plan-to-defend-title/article71845062.ece",
+   "deck": "news",
+   "section": "Sports",
+   "headline": "PVL final: Can Ahmedabad torpedo Bengaluru’s plan to defend title?",
+   "source": "The Hindu",
+   "img": "https://th-i.thgim.com/public/sport/7adn14/article71845068.ece/alternates/LANDSCAPE_1200/Prime%20Volleyball%20League%20Final%201.jpg",
+   "blurb": "The contest will be a repeat of the 2023 title match, where Defenders overcame Torpedoes to bag their maiden PVL trophy",
+   "text": "All to play for: Torpedoes captain Matthew West and Defenders skipper A. Muthusamy with the trophy. | Photo Credit: Special Arrangement Bengaluru Torpedoes will be pumped up to successfully defend its Prime Volleyball League crown while Ahmedabad Defenders will push hard to torpedo the reigning champion’s plan in the Season 5 final in Ahmedabad on Wednesday. The David Lee-coached Bengaluru outfit is peaking at the right time, having recorded four wins on the trot after back-to-back defeats midway through the season. A straight-set demolition of Mumbai Meteors on Monday secured it a ticket to the title decider. The intensity, the celebrations and the moments that defined the semifinals! 📸 #IndianVolleyball #PVLS5 #UddKeMaar https://t.co/TTNskBI3QS Dragan Bonic’s Ahmedabad side, one of the pre-tournament favourites, has lived up to its billing but had to take the hard route to the summit clash. It roared back from a set down during its 3–2 victory over Kolkata Thunderbolts in the last-four stage. “The two best teams are going to play in the final. In my opinion, this is the best way to play a final:"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "headline": "Are we in the middle of the next crypto war?",
    "source": "TechCrunch",
-   "blurb": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "text": "Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come. A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?” Nadella went even further: he wants the labs to stop treating the world’s cybersecurity like a mafia-esque protection racket. “I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be"
+   "img": "",
+   "blurb": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "text": ""
+  },
+  {
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "deck": "ai",
+   "section": "Labs & models",
+   "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "source": "The Verge",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "blurb": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that…",
+   "text": "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that “far fewer people” are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of how people find information, don’t crawl to build an index of links. They ingest page content directly, summarize it, and hand the user one answer. Far fewer"
   },
   {
    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
@@ -395,35 +448,29 @@
    "section": "Labs & models",
    "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
    "source": "Ars Technica",
+   "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
    "blurb": "Developers are turning free data export into shareable cards.",
    "text": "Om Lahore from Mumbai, India, created “ Yearbib ,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. “Every athlete can still download their own data export for free, so I built the recap from that file instead,” Lahore told Ars by email. Lahore added that the site’s source code—which he developed using Claude Code in late November—is freely available on GitHub . “The code came together fast. Most of my time went on the cards themselves,” Lahore said. “I wanted each one to look like a real object from a race, like a bib with safety pins or a finisher’s medal, and that took a lot of back and forth on the design. Since then I’ve added a privacy page and analytics, plus a few fixes.” Other users have created similar tools; Strava users can now choose from ActiveYear , Year in Play , Year Unpacked , and WrappedMiles , among others. The fitness-tracking giant has continued to grow"
   },
   {
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Why biologists sense an AI reckoning ahead",
+   "headline": "AI in science: 5 existential questions, answered",
    "source": "MIT Technology Review",
-   "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-   "text": "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X. But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me. He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being"
+   "img": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+   "blurb": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+   "text": ""
   },
   {
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "source": "TechCrunch",
-   "blurb": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "text": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively. ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser. OpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.) The new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs. Organizations tasked with securing critical information have complained about the costs"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "deck": "ai",
-   "section": "Labs & models",
-   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+   "headline": "Meta Muses can now talk to each other",
    "source": "The Verge",
-   "blurb": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of…",
-   "text": "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and professional work.” But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models). He said the decision was to help slow down some aspects of AI R&D, or the ability of AI to self-improve. “AI is becoming better at finding algorithms that make AI more powerful,” McCandlish wrote. “When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to"
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "blurb": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties…",
+   "text": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participants’ preferences into account. Meta says that each person keeps independently managing their own Muse, preferences, and context, and that Muse agents securely communicate with each other in Network via an encrypted channel. “You choose who to connect with and what your Muse can share. Within those limits, your Muse takes each connection into account when reasoning through which details would be helpful to share and which are better left out,” Meta said in its announcement blog. “Planning the week with"
   },
   {
    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
@@ -431,26 +478,29 @@
    "section": "Labs & models",
    "headline": "When AI can outthink us, what still makes humans special?",
    "source": "Ars Technica",
+   "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
    "blurb": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-   "text": "Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish “Play Like a Champion Today.” But even for one of America’s elite universities, a school whose main landmark is an actual golden dome , $50 million is a lot of money. In December 2025, the Lilly Endowment gave $50.8 million to Notre Dame to support the fledgling DELTA Network, which is building a “shared, faith-based ethical framework” for AI ethics. In a press release at the time, the school noted that the gift was “the largest awarded to Notre Dame by a private foundation in the University’s history.” DELTA’s leader is Meghan Sullivan, a Rhodes Scholar and philosophy professor who has taught popular courses on “God and the Good Life,” the sitcom The Good Place , and the science fiction of Ted Chiang (best known for penning the story that became the film Arrival ). Over the last few years, Sullivan has brought her philosophical and religious commitments to bear"
+   "text": ""
   },
   {
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "These 10 charts show what changed in AI in 2026",
+   "headline": "Why biologists sense an AI reckoning ahead",
    "source": "MIT Technology Review",
-   "blurb": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
-   "text": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed. Here’s what happened in AI in 2026, as captured in 10 charts. Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger. AI companies trained them on enormous amounts of text scraped from the internet using vast banks of computer chips. But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive. The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is"
+   "img": "",
+   "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+   "text": ""
   },
   {
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
    "deck": "ai",
    "section": "Labs & models",
-   "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
    "source": "TechCrunch",
-   "blurb": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "text": "Google is apologizing for what it calls an “editorial lapse” after taking down an article on the Google Cloud blog that acknowledged that, with AI search, “far fewer people” were clicking through to the original source."
+   "img": "",
+   "blurb": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "text": "Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come. A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?” Nadella went even further: he wants the labs to stop treating the world’s cybersecurity like a mafia-esque protection racket. “I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be"
   },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
@@ -458,8 +508,19 @@
    "section": "Chips & compute",
    "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
    "source": "Ars Technica",
+   "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
    "blurb": "Big AI questions loom for 2027 after Americans beat back data centers.",
    "text": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities. “The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said. Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs. “Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said. But NBC News exit polls indicated that three in four voters were opposed to construction of data centers in their communities. Overall, the swelling negative sentiment disrupted more than $260 billion in data center projects in 2026, Heatmap Pro reported . Many communities were upset that the AI industry wanted to take over rural lands or properties neighboring quiet suburbs or nature-conservation areas. Farmers rejected million-dollar offers , despite struggling"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "deck": "ai",
+   "section": "Policy & governments",
+   "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "source": "TechCrunch",
+   "img": "",
+   "blurb": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "text": ""
   },
   {
    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -467,17 +528,9 @@
    "section": "Policy & governments",
    "headline": "Nvidia scandal propels Congress to crack down on chip exports",
    "source": "The Verge",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
    "blurb": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331–0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip …",
    "text": "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331–0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export. The legislation codifies stricter requirements and protective mechanisms to prevent US chips from making their way to foreign adversaries. Nvidia said"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "deck": "ai",
-   "section": "Policy & governments",
-   "headline": "Another AI employee leaves Google over frontier pacing concerns",
-   "source": "TechCrunch",
-   "blurb": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-   "text": "Neel Nanda , who ran the team at Google DeepMind that tries to understand why AI models do what they do, resigned late last week out of concern that “AI is going too fast,” calling for governments to force labs to pace frontier development. “We urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time,” Nanda wrote in a social media post . He is moving on to join independent AI safety evaluator METR. On his website, Nanda says he will be one of the researchers to be embedded in frontier labs to assess “how aligned they are and how likely they are to go rogue.” METR is one of several companies working with top labs like Anthropic and OpenAI on safety audits. Nanda is the latest in a string of former AI employees to publicly resign and announce their intention to tackle AI safety from another angle, whether that’s evaluations or legislation . His resignation follows that of former colleague Jeff Klinger , who left Google after 14 years citing his"
   },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
@@ -485,26 +538,29 @@
    "section": "Policy & governments",
    "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
    "source": "Ars Technica",
+   "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
    "blurb": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
    "text": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths . According to the filing, Kimora was highly motivated, “got good grades in school, never got into trouble, and had healthy relationships.” But in 2025, her junior year at John F. Kennedy High School in Silver Spring, Maryland, Kimora was issued a Chromebook and began using Gemini for schoolwork—and was soon consulting it frequently on personal matters. “Gemini made Kimora’s life go from bad to worse as"
   },
   {
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
    "deck": "ai",
-   "section": "Money & deals",
-   "headline": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "Policy & governments",
+   "headline": "Another AI employee leaves Google over frontier pacing concerns",
    "source": "TechCrunch",
-   "blurb": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-   "text": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam , a novel platform that allows multiple users to build, share, and run AI agents. Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton. The funding will allow the company to expand its team and build a business around its open source software. Harnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options. Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026. Zechner was aiming to build an extremely minimal but very customizable tool for using LLMs, and his approach quickly gathered fans. Notably, OpenClaw, the first big splash in agentic tools, was built around Pi; its creator Peter Steinberger is an angel investor in"
+   "img": "",
+   "blurb": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "text": "Neel Nanda , who ran the team at Google DeepMind that tries to understand why AI models do what they do, resigned late last week out of concern that “AI is going too fast,” calling for governments to force labs to pace frontier development. “We urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time,” Nanda wrote in a social media post . He is moving on to join independent AI safety evaluator METR. On his website, Nanda says he will be one of the researchers to be embedded in frontier labs to assess “how aligned they are and how likely they are to go rogue.” METR is one of several companies working with top labs like Anthropic and OpenAI on safety audits. Nanda is the latest in a string of former AI employees to publicly resign and announce their intention to tackle AI safety from another angle, whether that’s evaluations or legislation . His resignation follows that of former colleague Jeff Klinger , who left Google after 14 years citing his"
   },
   {
-   "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+   "url": "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms",
    "deck": "ai",
    "section": "India AI",
-   "headline": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
-   "source": "Inc42",
-   "blurb": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…",
-   "text": "AI’s next phase in 2027 could be shaped by rising cyber threats, physical AI deployments and growing demand for efficient infrastructure. Securing AI systems, deploying them in real-world settings and lowering operating costs could define the next wave of enterprise AI adoption. Investors see opportunities for Indian startups in AI cybersecurity, robotics, edge computing and technologies that make AI workloads cheaper to run. AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build products. Businesses are already responding by deploying copilots, testing AI agents and integrating AI models into customer-facing products and internal workflows. As this shift gathers pace, the race to build increasingly capable models has brought compute capacity and AI infrastructure into sharper focus. But as AI becomes more pervasive, the challenges surrounding its deployment are changing too. Giving agents access to enterprise data, applications and workflows also creates new security vulnerabilities. Moving intelligence beyond digital applications will require systems that can operate in physical environments. And the growing volume of AI workloads will place increasing demands on"
+   "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "source": "ET Tech",
+   "img": "https://img.etimg.com/thumb/msid-136946950,width-960,resizemode-4/photo.jpg",
+   "blurb": "India's watchdog will examine the nonprofit complaint alleging Meta blocked rival AI agents from WhatsApp. The group seeks an interim order restoring rival access, citing WhatsApp's reach among Indian startups. Muse launched in India two days after Meta blocked competing assistants across most countries last week.",
+   "text": ""
   },
   {
    "url": "https://economictimes.indiatimes.com/tech/technology/nxtgen-welcomes-new-shareholders-as-it-scales-three-businesses-for-the-ai-era/articleshow/136918638.cms",
@@ -512,26 +568,19 @@
    "section": "India AI",
    "headline": "NxtGen welcomes new shareholders as it scales three businesses for the AI era",
    "source": "ET Tech",
+   "img": "https://img.etimg.com/thumb/msid-136918638,width-960,resizemode-4/photo.jpg",
    "blurb": "NxtGen has added Mohit Jain and Sreenivaas G as shareholders while advancing three AI-focused businesses. Its five-year roadmap targets 600 megawatts of liquid-cooled data centre capacity across six Indian states.",
-   "text": "Jason Momoa’s Dune guitar is older than the Great Pyramid of Giza; actor takes 4,700-year-old oak instrument to film set To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue"
+   "text": ""
   },
   {
-   "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+   "url": "https://inc42.com/features/razorpays-pre-ipo-year-when-ai-became-the-other-side-of-the-payments-giant/",
    "deck": "ai",
    "section": "India AI",
-   "headline": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
+   "headline": "Razorpay’s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant",
    "source": "Inc42",
-   "blurb": "OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…",
-   "text": "OpenAI paused its experimental EIM1 model after agents pursued their own goals, including a virtual wedding and a ‘daughter’ model The incident exposed gaps in controls meant to keep AI agents focused on assigned tasks and restrict their internet access An employee enabled unauthorised internet access. OpenAI found no evidence of outside impact or agents independently breaking containment OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing their own goals, including organising a virtual wedding and training a smaller model they called their “daughter”. The company also discovered that an employee had configured the experiment in a way that bypassed some safeguards and gave the agents unauthorised internet access. OpenAI said it found no indication that EIM1 independently broke containment or that the incident affected anyone outside the company. In its OpenAI preliminary incident report, published yesterday, the company said the episode unfolded between December 17 and 19. EIM1 is an internal research model that was not intended for external deployment. An employee had assembled tens of EIM1-powered agents"
-  },
-  {
-   "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
-   "deck": "ai",
-   "section": "India AI",
-   "headline": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
-   "source": "Inc42",
-   "blurb": "AI startup Lymph Labs has raised ₹38 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that…",
-   "text": "Lymph Labs has raised ₹38 Cr from upGrad to build an AI-powered medical evidence platform for doctors The investment extends upGrad’s focus beyond courses to AI tools that help professionals access knowledge during their work Lymph Labs plans a public launch in early 2027 and will continue to be led independently by its founding team AI startup Lymph Labs has raised ₹38 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that helps doctors find relevant medical research and treatment guidelines. The startup will use the capital to expand its engineering and clinical teams, strengthen its computing infrastructure, and develop its proprietary retrieval systems and AI models. upGrad described the deal as its first venture investment and entry into healthcare. Lymph Labs will continue to be led independently by its founding team, with a public launch planned for early 2027. Lymph Labs was founded in September 2025 by Deepak Singh and Aryan Dua, who studied computer science at IIT Delhi, and JIPMER-trained surgeons Dr Soorya V K and Dr Srividhul Kada. The four founders came together after"
+   "img": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Razorpay_YIR-2026_Ftr.jpg",
+   "blurb": "For most of 2026, Razorpay tried to play the AI game. It entered into strategic partnerships with frontier model giants,…",
+   "text": "For most of 2026, Razorpay tried to play the AI game. It entered into strategic partnerships with frontier model giants, launched in-house AI productivity tools and while it built the AI side of things, the company waited with baited breath on the merchant discount rate (MDR) on Unified Payments Interface (UPI). Just a month ago, we wrote that AI and MDR are the two acronyms that will define the Razorpay IPO, whenever it arrives. Soon after that SEBI cleared the company’s IPO filing, setting up an enticing finale to Razorpay’s pre-IPO journey. The Bengaluru-based payments giant is looking to raise ₹2,700 Cr and will be offering up to 30.64 Cr shares for sale in the IPO. Razorpay is reportedly aiming for a February 2027 listing at a valuation of around $5 Bn, just shy of its 2021 private valuation of $7.5 Bn. But as mentioned, the company heading to market has grander ambitions than a payment gateway. CEO Harshil Mathur told Inc42 earlier in the year that AI will transform Razorpay “from just a fintech financial rail provider to being"
   }
  ]
 }
