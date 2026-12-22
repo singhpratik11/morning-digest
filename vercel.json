@@ -10,5 +10,19 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/li",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/wa",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/poster",
+      "destination": "/index.html"
+    }
   ]
 }
