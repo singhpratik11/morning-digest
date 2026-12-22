@@ -55,6 +55,20 @@
      "e": "Paint shop is the drum, half a day of work waits before it, and new bodies enter only as it finishes."
     },
     {
+     "t": "Tail rotation",
+     "q": "A piece has sat unsold in one store for months, but the same piece sells in another. What do you do?",
+     "m": "Moving slow-selling stock (the tail) from a store where it sits to a store where it sells. It frees cash and display space without a discount. It works only if the receiving store has real demand now; otherwise you just move the problem.",
+     "f": "",
+     "e": "A necklace design unsold for months in Nagpur goes to Kochi, where that design keeps selling out. Nagpur gets space for a design its customers want."
+    },
+    {
+     "t": "Dynamic buffer management",
+     "q": "How do you keep changing the stock target for each item as real sales change?",
+     "m": "A theory of constraints method. Split the target stock into green, yellow and red thirds. If stock stays in red too long, raise the target. If it stays in green too long, lower it. Actual sales set the level, not a forecast.",
+     "f": "Buffer penetration = (target stock − stock on hand and on order) ÷ target stock",
+     "e": "Target 9 rings, 2 on hand and on the way: 78 percent used, so it is in red. Speed up supply, and raise the target if it stays there."
+    },
+    {
      "t": "Little's Law",
      "q": "The link between inventory, flow rate and time in the system.",
      "m": "In a steady system, average work in process equals the arrival rate times the average time each unit spends inside.",
