@@ -51,6 +51,11 @@
   .i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
   :focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
 
+  /* iOS 26+ lays a dark blur over the top of a home-screen app unless it finds a fixed, full-width, solid-coloured
+     element there. This strip is that element: its colour tints the status bar, and clipping to text keeps it unseen. */
+  .statusbar{position:fixed;top:0;left:0;right:0;z-index:2147483647;height:max(11px,var(--safe-t));pointer-events:none;
+    background-color:var(--night);-webkit-background-clip:text;background-clip:text}
+  @media (max-width:519px){html,body{background:var(--night)}}
   .app{position:relative;width:100%;max-width:480px;margin:0 auto;height:100vh;height:100dvh;background:var(--ground);
     overflow:hidden;overflow:clip}
   @media (min-width:520px){
@@ -345,6 +350,7 @@
   @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
 </style>
 
+<div class="statusbar" aria-hidden="true"></div>
 <div class="app" id="app">
   <header class="hud off" id="hud">
     <button class="sec-trigger" id="secTrigger" aria-haspopup="true" aria-expanded="false"><span id="secCurrent"></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
