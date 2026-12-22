@@ -315,13 +315,33 @@ def page_text(x):
 
 
 def table_fields(page):
-    # First two cells of every table row -> {label: value}.
+    # {label: value} from an IPO page: two-cell table rows (the old layout), then the stat tiles,
+    # detail lists and timeline of the December 2026 layout.
+    page = page.replace("<!-- -->", "")
     out = {}
+
+    def put(k, v):
+        k, v = page_text(k), page_text(v)
+        if k and v and k not in out:
+            out[k] = v
+    for k, v in re.findall(r'<span class="ipo-stat__label">(.*?)<span class="ipo-stat__value">(.*?)</span>', page, re.S):
+        put(k, v)
+    for k, v in re.findall(r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", page, re.S):
+        put(k, v)
+    for key, day in re.findall(r'<li class="ipo-tl__item[^>]*data-key="(\w+)".*?<time[^>]*dateTime="(\d{4}-\d\d-\d\d)"', page, re.S):
+        out.setdefault("@" + key, day)
     for row in re.findall(r"<tr.*?</tr>", page, re.S):
-        cells = [page_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
-        if len(cells) >= 2 and cells[0] and cells[0] not in out:
-            out[cells[0]] = cells[1]
+        cells = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)
+        if len(cells) >= 2:
+            put(cells[0], cells[1])
     return out
+
+
+def iso_day(text):
+    try:
+        return datetime.strptime(text or "", "%Y-%m-%d").date()
+    except ValueError:
+        return None
 
 
 def inr(n):
@@ -361,23 +381,44 @@ def short_date(d):
     return "%d %s" % (d.day, MONTHS[d.month][:3])
 
 
-def ipo_gmp():
-    # ipowatch's first table is mainboard: Company | GMP | Trend | Price | Est. gain | Date
+def ipo_gmp(today):
+    # {ipo_key: (rupees, percent)} from ipomarket's GMP tables. Columns are found by their HEADING, so a
+    # layout change gives "not quoted yet" instead of another column's number shown as the GMP.
     raw = fetch(IPO_GMP_URL)
-    if not raw:
-        return {}
-    page = raw.decode("utf-8", "ignore")
-    tables = re.findall(r"<table.*?</table>", page, re.S)
+    page = raw.decode("utf-8", "ignore").replace("<!-- -->", "") if raw else ""
     out = {}
-    for row in re.findall(r"<tr.*?</tr>", tables[0] if tables else "", re.S):
-        name = re.search(r"<a[^>]*>(.*?)</a>", row, re.S)
-        cells = [page_text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
-        if not name or len(cells) < 2:
+    for table in re.findall(r"<table.*?</table>", page, re.S):
+        rows = [[page_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)]
+                for r in re.findall(r"<tr.*?</tr>", table, re.S)]
+        head = [h.lower() for h in rows[0]] if rows else []
+
+        def col(start):
+            return next((i for i, h in enumerate(head) if h.startswith(start)), None)
+        c_name, c_gmp, c_pct, c_upd = col("company"), col("gmp (\u20b9)"), col("gmp %"), col("updated")
+        if None in (c_name, c_gmp, c_pct):
             continue
-        g = re.search(r"(-?)\s*₹?\s*(-?\d[\d,]*)", cells[1])
-        if g:
-            val = int(g.group(2).replace(",", ""))
-            out[ipo_key(page_text(name.group(1)))] = -abs(val) if g.group(1) else val
+        for cells in rows[1:]:
+            if len(cells) != len(head):
+                continue
+            g = re.fullmatch(r"([+\u2212-]?)\s*\u20b9\s*([+\u2212-]?)([\d,]+(?:\.\d+)?)", cells[c_gmp])
+            p = re.fullmatch(r"([+\u2212-]?)([\d.]+)\s*%", cells[c_pct])
+            if not g or not p:
+                continue
+            upd = re.match(r"(\d{1,2}) ([A-Za-z]{3})", cells[c_upd]) if c_upd is not None else None
+            if upd and MON.get(upd.group(2).lower()):      # skip quotes nobody has refreshed for 3+ days
+                try:
+                    day = datetime(today.year, MON[upd.group(2).lower()], int(upd.group(1))).date()
+                    if day > today:
+                        day = day.replace(year=today.year - 1)
+                    if (today - day).days > 3:
+                        continue
+                except ValueError:
+                    pass
+            neg = (g.group(1) or g.group(2)) in ("-", "\u2212")
+            val, pct = float(g.group(3).replace(",", "")), float(p.group(2))
+            out[ipo_key(cells[c_name])] = (-val, -pct) if neg else (val, pct)
+    if not out:
+        log("  ! GMP: no quotes read - has the page moved or changed?", IPO_GMP_URL)
     return out
 
 
@@ -387,16 +428,19 @@ def ipo_card(url, name, status, today, gmps):
         return None
     page = re.sub(r"<script.*?</script>|<style.*?</style>", "", raw.decode("utf-8", "ignore"), flags=re.S)
     f = table_fields(page)
-    open_, close = ipo_dates(f.get("IPO Date", ""), today.year)
+    open_, close = iso_day(f.get("@open")), iso_day(f.get("@close"))
+    if not (open_ and close):
+        open_, close = ipo_dates(f.get("IPO Date", ""), today.year)
     band = [int(x.replace(",", "")) for x in re.findall(r"₹\s*([\d,]+)", f.get("Price Band", ""))]
     top = band[-1] if band else None
-    lot = re.search(r"([\d,]+)\s*Shares", f.get("Lot Size", ""))
+    lot = re.search(r"([\d,]+)\s*(?:Shares|Units)", f.get("Lot Size", ""))
     lot = int(lot.group(1).replace(",", "")) if lot else None
 
     def crore(label):
         m = re.search(r"₹\s*([\d,.]+)\s*Cr", f.get(label, ""))
         return "₹%s Cr" % m.group(1) if m else ""
-    size, fresh, ofs = crore("Total Issue Size"), crore("Fresh Issue"), crore("Offer for Sale")
+    size, fresh, ofs = (crore("Total Issue Size") or crore("Issue Size"), crore("Fresh Issue"),
+                        crore("Offer for Sale"))
     sale = f.get("Sale Type", "")
     if fresh and ofs:
         kind = "fresh %s + OFS %s" % (fresh, ofs)
@@ -440,10 +484,14 @@ def ipo_card(url, name, status, today, gmps):
                                                      ipo_key(name).startswith(k[:8]))), None)
     if gmp is None:
         parts.append("**GMP:** not quoted yet")
-    elif top:
-        parts.append("**GMP:** ₹%d (%s%.0f%% est. listing, unofficial)" % (gmp, "+" if gmp >= 0 else "", 100.0 * gmp / top))
     else:
-        parts.append("**GMP:** ₹%d (unofficial)" % gmp)
+        parts.append("**GMP:** %s₹%s (%+.1f%% est. listing, unofficial)"
+                     % ("-" if gmp[0] < 0 else "", ("%.1f" % abs(gmp[0])).replace(".0", ""), gmp[1]))
+    subs = re.search(r"subscribed\s+([\d,.]+)\s+times"
+                     r"(?:\s+on\s+([A-Za-z]{3})\w*\s+(\d{1,2}),\s*\d{4}\s+(\d{1,2}:\d\d)(?::\d\d)?\s*([AP]M))?", page_text(page.replace("<!-- -->", "")))
+    if subs and status == "open":
+        at = " (as of %s %s, %s %s)" % (subs.group(3), subs.group(2), subs.group(4), subs.group(5)) if subs.group(2) else ""
+        parts.append("**Subscribed:** %sx%s" % (subs.group(1), at))
     lists = re.search(r"([A-Za-z]{3})\w*\s+(\d{1,2}),\s*(\d{4})", f.get("Listing Date", ""))
     if open_ and close:
         dates = ("%d–%s" % (open_.day, short_date(close)) if open_.month == close.month
@@ -452,7 +500,10 @@ def ipo_card(url, name, status, today, gmps):
         dates = f.get("IPO Date", "")
     if dates:
         parts.append("**Dates:** " + dates)
-    if lists and MON.get(lists.group(1).lower()):
+    listing = iso_day(f.get("@listing"))
+    if listing:
+        parts.append("**Listing:** " + short_date(listing))
+    elif lists and MON.get(lists.group(1).lower()):
         parts.append("**Listing:** %s %s" % (lists.group(2), MONTHS[MON[lists.group(1).lower()]][:3]))
     card = {"headline": brief_text(name), "body": " ¶".join(parts),
             "source": "Chittorgarh", "url": safe_url(url)}
@@ -475,7 +526,7 @@ def build_ipos(now):
         if not listed:
             log("  ! IPOs: no open or upcoming mainboard issues found")
             return {}
-        gmps = ipo_gmp()
+        gmps = ipo_gmp(now.date())
         cards = []
         for url, name, status in listed[:12]:
             time.sleep(1)

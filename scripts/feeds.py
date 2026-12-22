@@ -72,9 +72,9 @@ AI_RSS_ORDER = [
 ]
 
 # IPOs: Chittorgarh's mainboard list (which issues are open / upcoming) and each IPO's page
-# (dates, price band, lot, sale type, size, business), plus ipowatch's grey-market premium table.
+# (dates, price band, lot, sale type, size, business), plus ipomarket's grey-market premium table.
 IPO_LIST_URL = "https://www.chittorgarh.com/report/ipo-in-india-list-main-board-sme/82/mainboard/"
-IPO_GMP_URL = "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+IPO_GMP_URL = "https://www.ipomarket.in/gmp"
 # The IPOs deck (its own tab in the app, stored as `ipos` on the day's edition).
 IPO_ORDER = [("Open now", 10), ("Upcoming", 10)]
 

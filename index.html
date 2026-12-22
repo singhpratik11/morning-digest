@@ -537,7 +537,7 @@
     var m=seg.match(/^\*\*([^*:]+):\*\*\s*(.*)$/);if(m)f[m[1].trim()]=m[2].trim();});return f;}
   function ipoBodyHTML(c){
     var f=ipoFields(c.why),st=f["Status"]||"",cls=/today/i.test(st)?"today":/^open /i.test(st)?"open":/^opens/i.test(st)?"soon":"";
-    var g=f["GMP"]||"",gv=(g.match(/^(-?\s*₹\s*-?[\d,]+)/)||[])[1],gp=(g.match(/([+−-]\d[\d.]*\s?%)/)||[])[1];
+    var g=f["GMP"]||"",gv=(g.match(/^(-?\s*₹\s*-?[\d,.]+)/)||[])[1],gp=(g.match(/([+−-]\d[\d.]*\s?%)/)||[])[1];
     var gmp=gv?'<div class="ipo-gmp"><span class="k">GMP</span><span class="v">'+esc(gv.replace(/\s+/g,""))+'</span>'+
         (gp?renderSum(gp):"")+'<span class="note">Grey-market premium · est. listing gain over the top of the band · unofficial</span></div>'
       :'<div class="ipo-gmp none"><span class="k">GMP</span><span class="v">Not quoted yet</span></div>';
@@ -551,7 +551,7 @@
       (f["Industry"]?'<p class="ipo-ind">'+esc(f["Industry"])+'</p>':'')+gmp+
       '<dl class="ipo-grid">'+cell("Issue size",f["Size"],split)+cell("Type",type)+
         cell("Price band",f["Price band"])+cell("Lot",lm?lm[1]:lot,lm?lm[2]+" for one lot":"")+
-        cell("Bidding",f["Dates"])+cell("Listing",f["Listing"])+'</dl></div>';
+        cell("Bidding",f["Dates"])+cell("Listing",f["Listing"])+cell("Subscribed",(f["Subscribed"]||"").replace(/\s*\(.*$/,""),((f["Subscribed"]||"").match(/\((.*)\)/)||[])[1],true)+'</dl></div>';
   }
   function cardHTML(c,idx){
     if(c.kind==="intro"){

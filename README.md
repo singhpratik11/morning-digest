@@ -62,7 +62,7 @@ switched off under Reduce Motion. The opening card is a "Today" cover with three
 Open and upcoming mainboard IPOs, one card each: status, industry, GMP (with the implied listing
 gain, unofficial), issue size, fresh issue vs OFS (with the split), price band, lot size and the
 cost of one lot, bidding and listing dates. Free: Chittorgarh's mainboard list and each IPO's page,
-plus ipowatch's GMP table (`build_ipos` in `scripts/build_digest.py`); stored as `ipos` on the
+plus ipomarket.in's GMP table (`build_ipos` in `scripts/build_digest.py`); stored as `ipos` on the
 day's edition. A scrape failure just hides the tab.
 
 ## AI deck
