@@ -1,0 +1,844 @@
+{
+ "sets": [
+  {
+   "id": "ops",
+   "name": "Operations",
+   "tint": "biz",
+   "terms": [
+    {
+     "t": "Takt time",
+     "q": "Demand sets this pace. How often must a finished unit come out?",
+     "m": "The pace of production needed to match customer demand. It comes from demand, not from how fast your machines run.",
+     "f": "Available working time ÷ customer demand",
+     "e": "480 minutes a day, 240 units needed: takt is 2 minutes per unit."
+    },
+    {
+     "t": "Cycle time",
+     "q": "How long between one finished unit and the next at a station?",
+     "m": "The time a process actually takes to complete one unit. If it is longer than takt time, you will miss demand.",
+     "f": "Operating time ÷ units produced",
+     "e": "A station makes 30 units an hour: cycle time is 2 minutes."
+    },
+    {
+     "t": "Lead time",
+     "q": "The customer orders. How long until they have it?",
+     "m": "Total time from order to delivery, including all the waiting. Usually most of it is waiting, not work.",
+     "f": "Processing + waiting + moving time",
+     "e": "Two hours of work can sit inside a ten-day lead time."
+    },
+    {
+     "t": "Throughput",
+     "q": "How many units leave the system per hour?",
+     "m": "The rate at which a system finishes good output. It is limited by the bottleneck.",
+     "f": "Units completed ÷ time",
+     "e": "400 good parts in an 8-hour shift: 50 an hour."
+    },
+    {
+     "t": "Bottleneck",
+     "q": "The one step that decides how fast everything can go.",
+     "m": "The resource with the least capacity compared with the demand on it. An hour lost here is an hour lost for the whole system.",
+     "f": "System capacity = capacity of the slowest step",
+     "e": "Steps of 60, 40 and 55 an hour: the line does 40."
+    },
+    {
+     "t": "Theory of constraints",
+     "q": "Goldratt's idea: a chain is only as strong as its weakest link.",
+     "m": "Improve a system by working on its constraint, since improving anything else gives little. Five steps: identify it, exploit it, subordinate everything to it, elevate it, repeat.",
+     "f": "",
+     "e": "Before buying a new machine, stop the bottleneck from standing idle at lunch."
+    },
+    {
+     "t": "Drum-buffer-rope",
+     "q": "How do you schedule a plant around its constraint?",
+     "m": "The bottleneck sets the beat (drum), a time buffer protects it from delays, and the rope releases material only at the pace it can handle.",
+     "f": "",
+     "e": "Paint shop is the drum, half a day of work waits before it, and new bodies enter only as it finishes."
+    },
+    {
+     "t": "Little's Law",
+     "q": "The link between inventory, flow rate and time in the system.",
+     "m": "In a steady system, average work in process equals the arrival rate times the average time each unit spends inside.",
+     "f": "WIP = throughput × flow time",
+     "e": "20 orders a day, each takes 3 days: 60 orders are always in the system."
+    },
+    {
+     "t": "Utilisation",
+     "q": "How busy is the resource, compared with what it could do?",
+     "m": "The share of capacity in use. Close to 100 percent sounds good, but queues grow very fast there.",
+     "f": "Demand rate ÷ capacity (ρ = λ ÷ μ)",
+     "e": "45 customers arrive an hour, 60 can be served: 75 percent."
+    },
+    {
+     "t": "M/M/1 queue",
+     "q": "One server, random arrivals, random service times. How long is the wait?",
+     "m": "The simplest queue model: Poisson arrivals, exponential service, one server. It shows how waiting explodes as utilisation nears 100 percent.",
+     "f": "Average wait in queue = ρ ÷ (μ − λ)",
+     "e": "λ = 8 and μ = 10 an hour: ρ is 0.8 and the wait is 0.4 hours, or 24 minutes."
+    },
+    {
+     "t": "G/G/1 queue (VUT)",
+     "q": "Any arrival pattern, any service pattern, one server.",
+     "m": "Kingman's approximation. Waiting depends on three things: variability, utilisation and service time. Cut any one and the queue shrinks.",
+     "f": "Wait ≈ (Ca² + Cs²)/2 × ρ/(1 − ρ) × service time",
+     "e": "Ca = Cs = 1, ρ = 0.8, service 6 minutes: about 24 minutes."
+    },
+    {
+     "t": "Coefficient of variation",
+     "q": "How do you compare variability when the averages differ?",
+     "m": "Standard deviation as a share of the mean. Below about 0.75 is low variability, above about 1.33 is high.",
+     "f": "CV = standard deviation ÷ mean",
+     "e": "Mean 10 minutes, deviation 5: CV is 0.5."
+    },
+    {
+     "t": "EOQ",
+     "q": "How much should I order each time to keep total cost lowest?",
+     "m": "Economic order quantity. The order size where yearly ordering cost and yearly holding cost are equal, so their sum is lowest.",
+     "f": "√(2DS ÷ H)",
+     "e": "D = 12,000 a year, S = ₹500 an order, H = ₹30 a unit a year: about 632 units."
+    },
+    {
+     "t": "Reorder point",
+     "q": "At what stock level do I place the next order?",
+     "m": "The stock that covers demand while you wait for delivery, plus safety stock.",
+     "f": "Daily demand × lead time + safety stock",
+     "e": "100 a day, 5 days, 150 safety: reorder at 650."
+    },
+    {
+     "t": "Safety stock",
+     "q": "Extra stock held only because the future is uncertain.",
+     "m": "A cushion against variation in demand and supply. It grows with uncertainty, lead time and the service level you promise.",
+     "f": "z × σ of daily demand × √lead time",
+     "e": "z = 1.65, σ = 20 a day, 9 days: 99 units."
+    },
+    {
+     "t": "Newsvendor model",
+     "q": "One chance to order, uncertain demand, leftovers lose value. How many?",
+     "m": "Balances the cost of ordering too few (lost profit) against too many (loss on leftovers). Order up to the point where the chance of enough stock equals the critical ratio.",
+     "f": "Critical ratio = Cu ÷ (Cu + Co)",
+     "e": "Lose ₹60 per missed sale, ₹20 per leftover: aim for a 75 percent chance of covering demand."
+    },
+    {
+     "t": "Service level",
+     "q": "How often do we avoid running out?",
+     "m": "Cycle service level is the chance of no stockout in an order cycle. Fill rate is the share of demand met straight from stock. People mix them up.",
+     "f": "Fill rate = demand met from stock ÷ total demand",
+     "e": "980 of 1,000 units shipped at once: 98 percent fill rate."
+    },
+    {
+     "t": "Inventory turnover",
+     "q": "How many times a year do we sell through our stock?",
+     "m": "How hard inventory is working. Higher means less cash tied up, though too high risks stockouts.",
+     "f": "Cost of goods sold ÷ average inventory",
+     "e": "COGS ₹120 crore, stock ₹20 crore: 6 turns."
+    },
+    {
+     "t": "Days of supply",
+     "q": "If no more stock came in, how long could we last?",
+     "m": "Stock cover, or inventory cover: how many days current stock will support demand.",
+     "f": "Stock on hand ÷ average daily demand",
+     "e": "3,000 units, 150 a day: 20 days."
+    },
+    {
+     "t": "ABC analysis",
+     "q": "Not all items deserve the same attention.",
+     "m": "Ranks items by yearly value. A few A items hold most of the value and get tight control. Many C items hold little and get simple rules.",
+     "f": "",
+     "e": "Often about 20 percent of items make up 80 percent of value."
+    },
+    {
+     "t": "Bullwhip effect",
+     "q": "Small changes in shops become wild swings at the factory.",
+     "m": "Demand swings get larger as you move up the supply chain. Causes: forecasting from orders, batching, promotions and panic ordering. Sharing real sales data calms it.",
+     "f": "",
+     "e": "Shop sales rise 5 percent, the distributor orders 15 percent more, the plant plans for 40."
+    },
+    {
+     "t": "Push vs pull",
+     "q": "Do we make it because of a forecast, or because someone took one?",
+     "m": "Push makes to a forecast. Pull makes only when the next step uses something. Many chains push up to a point, then pull.",
+     "f": "",
+     "e": "Dell held parts on forecast but built PCs only after an order."
+    },
+    {
+     "t": "Kanban",
+     "q": "A card that says: I used one, make one.",
+     "m": "A visual signal that authorises production or movement. The number of cards caps the work in process.",
+     "f": "Cards = demand × lead time × (1 + safety) ÷ container size",
+     "e": "50 an hour, 2 hours, 20 percent safety, bins of 20: 6 cards."
+    },
+    {
+     "t": "Just-in-time",
+     "q": "The right part, the right amount, right when it is needed.",
+     "m": "Producing with very little stock so problems show up and get fixed. It needs steady demand and reliable suppliers.",
+     "f": "",
+     "e": "Seats reach the car line in the same order as the cars, hours before fitting."
+    },
+    {
+     "t": "Heijunka",
+     "q": "Level the load instead of making big batches.",
+     "m": "Smoothing volume and mix over time so that people, machines and suppliers see steady demand.",
+     "f": "",
+     "e": "Make A-B-A-C all day, not all the As on Monday."
+    },
+    {
+     "t": "Jidoka",
+     "q": "The machine stops itself when something goes wrong.",
+     "m": "Automation with a human touch: detect a defect, stop, fix, and find the cause. With just-in-time, it is a pillar of the Toyota system.",
+     "f": "",
+     "e": "A loom that stops the moment a thread breaks."
+    },
+    {
+     "t": "Poka-yoke",
+     "q": "Make the mistake impossible.",
+     "m": "Mistake-proofing. A design that prevents an error or makes it obvious at once.",
+     "f": "",
+     "e": "A SIM tray that fits only one way round."
+    },
+    {
+     "t": "SMED",
+     "q": "How do you change a die in minutes, not hours?",
+     "m": "Single-minute exchange of die. Cut changeovers to under ten minutes by moving work outside the stoppage. Short changeovers make small batches affordable.",
+     "f": "",
+     "e": "Bring the next die and tools to the press before it stops."
+    },
+    {
+     "t": "Seven wastes (muda)",
+     "q": "TIMWOOD.",
+     "m": "Transport, inventory, motion, waiting, overproduction, overprocessing, defects. Overproduction is the worst, because it creates the others.",
+     "f": "",
+     "e": "A report nobody reads is overprocessing."
+    },
+    {
+     "t": "Kaizen",
+     "q": "Small improvements, all the time, by everyone.",
+     "m": "Continuous improvement led by the people doing the work, not a one-time project.",
+     "f": "",
+     "e": "An operator moves a parts bin and saves 3 seconds on every unit."
+    },
+    {
+     "t": "Gemba",
+     "q": "Where the work really happens.",
+     "m": "The actual place. Going there shows you what a report hides.",
+     "f": "",
+     "e": "Watch the packing line for an hour before proposing a fix."
+    },
+    {
+     "t": "5S",
+     "q": "Sort, set in order, shine, standardise, sustain.",
+     "m": "A method for organising a workplace so that anything out of place is visible.",
+     "f": "",
+     "e": "Tool outlines on a board: a gap shows what is missing."
+    },
+    {
+     "t": "OEE",
+     "q": "One number for how well a machine is really used.",
+     "m": "Overall equipment effectiveness: the share of planned time that produces good parts at full speed. About 85 percent is often called world class.",
+     "f": "Availability × performance × quality",
+     "e": "90% × 95% × 98%: about 84 percent."
+    },
+    {
+     "t": "MTBF and MTTR",
+     "q": "How long between breakdowns, and how long to fix one?",
+     "m": "Mean time between failures measures reliability. Mean time to repair measures how fast you recover. Together they give availability.",
+     "f": "Availability = MTBF ÷ (MTBF + MTTR)",
+     "e": "95 hours running, 5 hours to repair: 95 percent."
+    },
+    {
+     "t": "Cp",
+     "q": "Could this process meet the specification if it were centred?",
+     "m": "Process capability. Compares the width of the specification with the natural spread. It ignores where the average sits.",
+     "f": "(USL − LSL) ÷ 6σ",
+     "e": "Limits 94 and 106, σ = 1.5: Cp is 1.33."
+    },
+    {
+     "t": "Cpk",
+     "q": "Is the process meeting the specification where it sits now?",
+     "m": "Capability including centring. If Cpk is lower than Cp, the process is off centre. A usual target is 1.33 or more.",
+     "f": "min(USL − μ, μ − LSL) ÷ 3σ",
+     "e": "Same limits, mean 102, σ = 1.5: Cpk is 0.89."
+    },
+    {
+     "t": "Six Sigma",
+     "q": "A target of 3.4 defects per million.",
+     "m": "A data-based method to cut variation, run through DMAIC: define, measure, analyse, improve, control.",
+     "f": "DPMO = defects ÷ (units × opportunities) × 1,000,000",
+     "e": "15 defects, 1,000 units, 5 chances each: 3,000 DPMO."
+    },
+    {
+     "t": "Control chart",
+     "q": "Is this normal variation, or has something changed?",
+     "m": "Plots a process over time with limits at three standard deviations. Inside is common cause. Outside, or an odd pattern, is a special cause to investigate.",
+     "f": "Limits = mean ± 3σ",
+     "e": "Control limits come from the process. Specification limits come from the customer."
+    },
+    {
+     "t": "FMEA",
+     "q": "List what could go wrong, then rank it.",
+     "m": "Failure mode and effects analysis. Scores each failure for severity, occurrence and detection, so you act on the worst first.",
+     "f": "RPN = severity × occurrence × detection",
+     "e": "8 × 5 × 4: an RPN of 160."
+    },
+    {
+     "t": "Line balancing",
+     "q": "Share the work so no station waits for another.",
+     "m": "Assigning tasks to stations so each stays within takt time, with the fewest stations.",
+     "f": "Minimum stations = total work time ÷ takt time",
+     "e": "10 minutes of work, takt 2 minutes: at least 5 stations."
+    },
+    {
+     "t": "MRP",
+     "q": "We need 100 cars on Friday. What parts, how many, and when to order?",
+     "m": "Material requirements planning. Works backwards from the production plan through the bill of materials, stock and lead times.",
+     "f": "Net need = gross need − stock − already on order",
+     "e": "400 wheels needed, 120 in stock, 80 coming: order 200."
+    },
+    {
+     "t": "S&OP",
+     "q": "The monthly meeting where sales and operations agree on one plan.",
+     "m": "Sales and operations planning. Balances demand, supply and money into one agreed plan.",
+     "f": "",
+     "e": "Sales wants 10,000, the plant can do 8,500: decide on overtime, stock or saying no."
+    },
+    {
+     "t": "Postponement",
+     "q": "Wait until the last moment to make it specific.",
+     "m": "Keep a product generic for as long as possible and finish it once demand is known. Fewer forecasts go wrong.",
+     "f": "",
+     "e": "Benetton knitted sweaters first and dyed them once colours were selling."
+    },
+    {
+     "t": "Risk pooling",
+     "q": "Why one central warehouse can hold less than four small ones.",
+     "m": "Combining demand from several places smooths the swings, so total safety stock falls.",
+     "f": "With independent, equal demand, safety stock scales with √n",
+     "e": "Four warehouses into one: about half the safety stock."
+    },
+    {
+     "t": "Bill of materials",
+     "q": "The recipe for a product.",
+     "m": "The full list of parts and quantities needed to build one unit, arranged in levels.",
+     "f": "",
+     "e": "One bicycle: 1 frame, 2 wheels. One wheel: 1 rim, 32 spokes."
+    },
+    {
+     "t": "Total cost of ownership",
+     "q": "The cheapest quote may not be the cheapest option.",
+     "m": "Every cost of buying and using something: price, freight, quality problems, stock, downtime and disposal.",
+     "f": "Price + all other lifetime costs",
+     "e": "A supplier 5 percent cheaper but 6 weeks slower may cost more."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "name": "Finance",
+   "tint": "world",
+   "terms": [
+    {
+     "t": "Enterprise value",
+     "q": "What would it cost to buy the whole business, debts included?",
+     "m": "The value of the operations to everyone who funds them, both lenders and shareholders. Cash is taken off because the buyer gets it.",
+     "f": "Equity value + debt − cash",
+     "e": "Equity ₹800 crore, debt ₹300 crore, cash ₹100 crore: EV is ₹1,000 crore."
+    },
+    {
+     "t": "Equity value",
+     "q": "What is the shareholders' part worth?",
+     "m": "What belongs to shareholders after debt. For a listed company it is the market capitalisation. A house is EV, your share after the home loan is equity.",
+     "f": "Share price × number of shares",
+     "e": "₹200 a share, 4 crore shares: ₹800 crore."
+    },
+    {
+     "t": "EV/EBITDA",
+     "q": "How many years of operating profit am I paying for the whole business?",
+     "m": "A valuation multiple that ignores how a company is funded, so it is fair for comparing firms with different debt.",
+     "f": "Enterprise value ÷ EBITDA",
+     "e": "EV ₹1,000 crore, EBITDA ₹125 crore: 8 times."
+    },
+    {
+     "t": "P/E ratio",
+     "q": "How much do investors pay for one rupee of profit?",
+     "m": "Share price against earnings per share. High can mean strong expected growth, or simply overpriced.",
+     "f": "Price per share ÷ earnings per share",
+     "e": "₹500 price, ₹20 EPS: 25 times."
+    },
+    {
+     "t": "EBITDA",
+     "q": "Profit from operations before funding, tax and wear-and-tear charges.",
+     "m": "Earnings before interest, tax, depreciation and amortisation. A rough guide to operating performance, but it is not cash flow.",
+     "f": "Operating profit + depreciation + amortisation",
+     "e": "EBIT ₹90 crore, D&A ₹35 crore: ₹125 crore."
+    },
+    {
+     "t": "Free cash flow",
+     "q": "Cash left after running the business and investing in it.",
+     "m": "Cash available for lenders and shareholders. Profit can be shaped by accounting, cash much less so.",
+     "f": "EBIT × (1 − tax) + D&A − capex − rise in working capital",
+     "e": "100 × 0.75 + 20 − 30 − 10: ₹55 crore."
+    },
+    {
+     "t": "WACC",
+     "q": "The average return everyone who funds us expects.",
+     "m": "Weighted average cost of capital. The blended cost of equity and debt, used as the discount rate for the whole business.",
+     "f": "E/V × Re + D/V × Rd × (1 − tax)",
+     "e": "60% equity at 14%, 40% debt at 9%, tax 25%: 11.1 percent."
+    },
+    {
+     "t": "CAPM",
+     "q": "What return should I demand for taking this much market risk?",
+     "m": "Capital asset pricing model. Cost of equity equals a safe return plus a reward for market risk, scaled by beta.",
+     "f": "Rf + β × market risk premium",
+     "e": "7% + 1.2 × 6%: 14.2 percent."
+    },
+    {
+     "t": "Beta",
+     "q": "If the market moves 1 percent, how much does this share tend to move?",
+     "m": "Sensitivity to the market. Above 1 swings more than the market, below 1 swings less.",
+     "f": "Covariance(stock, market) ÷ variance(market)",
+     "e": "Beta 1.5: market falls 10 percent, the share tends to fall about 15."
+    },
+    {
+     "t": "NPV",
+     "q": "Is this project worth more than it costs, in today's money?",
+     "m": "Net present value. Adds up future cash flows discounted to today, less the investment. Positive means it creates value.",
+     "f": "Σ cash flow ÷ (1 + r)ᵗ − investment",
+     "e": "Invest ₹100, get ₹60 for two years at 10%: NPV is about ₹4.1."
+    },
+    {
+     "t": "IRR",
+     "q": "The discount rate at which NPV becomes zero.",
+     "m": "Internal rate of return. Accept if it beats the cost of capital. It can mislead when comparing projects of different size or timing.",
+     "f": "Solve for r where NPV = 0",
+     "e": "₹100 becomes ₹121 in two years: 10 percent."
+    },
+    {
+     "t": "DCF",
+     "q": "Value a business from the cash it will produce.",
+     "m": "Discounted cash flow. Forecast free cash flows, add a terminal value, and discount it all to today.",
+     "f": "Σ FCF ÷ (1 + WACC)ᵗ + discounted terminal value",
+     "e": "Small changes in growth or WACC move the answer a lot, so show a range."
+    },
+    {
+     "t": "Terminal value",
+     "q": "What is the business worth after the forecast ends?",
+     "m": "The value of all cash flows beyond the forecast years. Often more than half of a DCF.",
+     "f": "FCF next year ÷ (WACC − g)",
+     "e": "₹110 crore, WACC 12%, growth 4%: ₹1,375 crore."
+    },
+    {
+     "t": "Payback period",
+     "q": "How long until I get my money back?",
+     "m": "Simple and popular, but it ignores the time value of money and everything after payback.",
+     "f": "Investment ÷ yearly cash inflow",
+     "e": "₹50 lakh in, ₹12.5 lakh a year: 4 years."
+    },
+    {
+     "t": "Merger",
+     "q": "Two companies become one.",
+     "m": "Two firms combine, usually by exchanging shares. At least one of them stops existing as a separate company.",
+     "f": "",
+     "e": "HDFC Ltd merged into HDFC Bank in 2023."
+    },
+    {
+     "t": "Acquisition",
+     "q": "One company buys control of another.",
+     "m": "The buyer takes control, and the target may continue as a subsidiary. It can be friendly or hostile, for cash or shares.",
+     "f": "",
+     "e": "Tata Motors bought Jaguar Land Rover in 2008."
+    },
+    {
+     "t": "Slump sale",
+     "q": "Sell a whole business unit for one lump sum.",
+     "m": "Transfer of an undertaking as a going concern for a single price, without putting a value on each asset. A term from Indian tax law.",
+     "f": "",
+     "e": "A group sells its paints division, with assets, liabilities and staff, for ₹900 crore."
+    },
+    {
+     "t": "Demerger",
+     "q": "Split one company into two.",
+     "m": "A business is moved into a new company, and existing shareholders receive shares in it. Nobody has to pay cash.",
+     "f": "",
+     "e": "Jio Financial Services was demerged from Reliance in 2023."
+    },
+    {
+     "t": "Synergy",
+     "q": "One plus one is worth more than two.",
+     "m": "Extra value from combining: cost savings are more certain, extra revenue is often overstated.",
+     "f": "Value combined − (value A + value B)",
+     "e": "500 + 200 becomes 760: synergy of ₹60 crore."
+    },
+    {
+     "t": "Control premium",
+     "q": "Why pay more than the market price?",
+     "m": "The amount above market price a buyer pays to gain control. Worth it only if synergies are larger.",
+     "f": "(Offer price − market price) ÷ market price",
+     "e": "Offer ₹260 for a ₹200 share: 30 percent."
+    },
+    {
+     "t": "Accretion and dilution",
+     "q": "Does this deal raise or lower our earnings per share?",
+     "m": "A deal is accretive if EPS goes up after it, dilutive if it goes down. Accretive does not automatically mean good.",
+     "f": "Combined profit ÷ new share count, against old EPS",
+     "e": "EPS from ₹10 to ₹10.40: 4 percent accretive."
+    },
+    {
+     "t": "Leveraged buyout",
+     "q": "Buy a company mostly with borrowed money.",
+     "m": "The target's own cash flow repays the debt. Returns come from paying down debt, growth and a higher exit price.",
+     "f": "",
+     "e": "Buy for ₹100 with ₹70 of debt, sell for ₹130 with ₹40 left: ₹30 becomes ₹90."
+    },
+    {
+     "t": "Goodwill",
+     "q": "We paid more than the assets are worth. Where does the extra go?",
+     "m": "The excess of the purchase price over the fair value of net assets bought. It stands for brand, people and expected synergies.",
+     "f": "Price paid − fair value of net assets",
+     "e": "Pay ₹900 crore for ₹650 crore of net assets: ₹250 crore."
+    },
+    {
+     "t": "Due diligence",
+     "q": "Check before you sign.",
+     "m": "A detailed look at a target's finances, law, tax and operations to confirm the price and find hidden problems.",
+     "f": "",
+     "e": "Finding that one customer brings 60 percent of sales can change the price."
+    },
+    {
+     "t": "Working capital",
+     "q": "Money tied up in running the business day to day.",
+     "m": "Funds needed to cover the gap between paying suppliers and getting paid. Growth usually eats cash here.",
+     "f": "Current assets − current liabilities",
+     "e": "₹80 crore − ₹55 crore: ₹25 crore."
+    },
+    {
+     "t": "Cash conversion cycle",
+     "q": "How many days between paying for stock and collecting from customers?",
+     "m": "Shorter is better. Negative means suppliers fund you.",
+     "f": "Inventory days + receivable days − payable days",
+     "e": "45 + 30 − 60: 15 days."
+    },
+    {
+     "t": "Current ratio",
+     "q": "Can we pay what is due within a year?",
+     "m": "Short-term assets against short-term dues. Around 1.5 to 2 is often seen as comfortable, but it depends on the industry.",
+     "f": "Current assets ÷ current liabilities",
+     "e": "80 ÷ 50: 1.6."
+    },
+    {
+     "t": "Interest coverage",
+     "q": "How easily can we pay interest from profit?",
+     "m": "Operating profit against interest. Lenders worry when it falls below about 1.5 to 2.",
+     "f": "EBIT ÷ interest expense",
+     "e": "₹90 crore ÷ ₹30 crore: 3 times."
+    },
+    {
+     "t": "DSCR",
+     "q": "Is there enough cash for interest and principal?",
+     "m": "Debt service coverage ratio. Stricter than interest coverage because it includes repayment. Lenders often want 1.2 or more.",
+     "f": "Cash available for debt service ÷ (interest + principal)",
+     "e": "₹60 crore ÷ ₹48 crore: 1.25."
+    },
+    {
+     "t": "Debt to equity",
+     "q": "How much is borrowed for every rupee of owners' money?",
+     "m": "A measure of financial risk. What is normal depends on the industry: high for power, low for software.",
+     "f": "Total debt ÷ shareholders' equity",
+     "e": "₹300 crore ÷ ₹400 crore: 0.75."
+    },
+    {
+     "t": "ROE",
+     "q": "What do shareholders earn on their money?",
+     "m": "Return on equity. Debt can push it up, so always look at how it was achieved.",
+     "f": "Net profit ÷ shareholders' equity",
+     "e": "₹60 crore ÷ ₹400 crore: 15 percent."
+    },
+    {
+     "t": "DuPont analysis",
+     "q": "Why is ROE high: margin, speed or debt?",
+     "m": "Breaks ROE into three parts: profit margin, asset turnover and leverage.",
+     "f": "Margin × asset turnover × equity multiplier",
+     "e": "10% × 1.0 × 1.5: 15 percent."
+    },
+    {
+     "t": "ROCE",
+     "q": "What does the business earn on all the money put into it?",
+     "m": "Return on capital employed. Compares operating profit with debt plus equity, so funding choices do not hide poor operations.",
+     "f": "EBIT ÷ capital employed",
+     "e": "₹90 crore ÷ ₹600 crore: 15 percent."
+    },
+    {
+     "t": "Contribution margin",
+     "q": "What does each extra unit add towards fixed costs?",
+     "m": "Selling price less variable cost. Once fixed costs are covered, it becomes profit.",
+     "f": "Price − variable cost per unit",
+     "e": "₹500 − ₹300: ₹200 a unit."
+    },
+    {
+     "t": "Break-even point",
+     "q": "How many must we sell to stop losing money?",
+     "m": "The volume where total contribution equals fixed cost.",
+     "f": "Fixed cost ÷ contribution per unit",
+     "e": "₹10 lakh ÷ ₹200: 5,000 units."
+    },
+    {
+     "t": "Operating leverage",
+     "q": "Why does a 10 percent rise in sales lift profit by 30?",
+     "m": "High fixed costs magnify profit changes in both directions.",
+     "f": "Contribution ÷ operating profit",
+     "e": "₹60 crore ÷ ₹20 crore: 3 times."
+    },
+    {
+     "t": "Yield to maturity",
+     "q": "What does this bond earn if I hold it to the end?",
+     "m": "The single rate that makes a bond's future payments equal its price today. Price and yield move in opposite directions.",
+     "f": "Solve for r where the present value of payments = price",
+     "e": "Pay less than face value and YTM is above the coupon."
+    },
+    {
+     "t": "Duration",
+     "q": "How much does a bond's price move when rates change?",
+     "m": "A measure of interest rate sensitivity. Longer bonds usually have higher duration.",
+     "f": "Price change ≈ −modified duration × change in yield",
+     "e": "Duration 7, rates up 1 percent: price falls about 7 percent."
+    },
+    {
+     "t": "Hedging",
+     "q": "Give up some gain to avoid a painful loss.",
+     "m": "Taking a position that offsets a risk you already have. It reduces uncertainty, not cost.",
+     "f": "",
+     "e": "An exporter sells dollars forward to fix its rupee income."
+    },
+    {
+     "t": "Call and put options",
+     "q": "The right to buy, and the right to sell.",
+     "m": "A call gives the right to buy at a fixed price, a put the right to sell. The buyer can lose only the premium.",
+     "f": "Call payoff = max(S − K, 0). Put payoff = max(K − S, 0)",
+     "e": "Call at ₹100, share at ₹120, premium ₹8: profit ₹12."
+    },
+    {
+     "t": "Value at risk",
+     "q": "On a bad day, how much might we lose?",
+     "m": "The loss that should not be exceeded at a given confidence over a given time. It says nothing about how bad the worst cases are.",
+     "f": "Portfolio × z × σ (normal case)",
+     "e": "₹100 crore, daily σ 1%, 95% confidence: about ₹1.65 crore."
+    },
+    {
+     "t": "Tail risk",
+     "q": "The rare event the model calls almost impossible.",
+     "m": "The chance of extreme losses at the far end of the distribution. Real markets have fatter tails than the normal curve.",
+     "f": "",
+     "e": "March 2020, when markets fell in weeks by what models treat as very rare."
+    },
+    {
+     "t": "Microfinance",
+     "q": "Small loans to people banks usually ignore.",
+     "m": "Small loans without collateral, often to groups of women who meet and repay regularly. Group pressure takes the place of security.",
+     "f": "",
+     "e": "Grameen Bank in Bangladesh made the group model famous."
+    },
+    {
+     "t": "Asset-liability mismatch",
+     "q": "Borrow short, lend long, and hope.",
+     "m": "When a lender's borrowings fall due before its loans are repaid. If it cannot refinance, it runs out of cash.",
+     "f": "",
+     "e": "IL&FS in 2018: long projects funded with short borrowings."
+    }
+   ]
+  },
+  {
+   "id": "mkt",
+   "name": "Marketing and sales",
+   "tint": "mkt",
+   "terms": [
+    {
+     "t": "STP",
+     "q": "Three steps before you design any campaign.",
+     "m": "Segmentation, targeting, positioning. Divide the market, choose who to serve, and decide what you want to mean to them.",
+     "f": "",
+     "e": "Royal Enfield does not chase every biker. It owns the relaxed long ride."
+    },
+    {
+     "t": "Positioning",
+     "q": "What should come to mind when they hear your name?",
+     "m": "The place a brand holds in the customer's mind compared with rivals.",
+     "f": "For [target], [brand] is the [category] that [benefit], because [reason]",
+     "e": "Volvo and safety."
+    },
+    {
+     "t": "4 Ps",
+     "q": "The four levers of a marketing plan.",
+     "m": "Product, price, place, promotion. For services add people, process and physical evidence.",
+     "f": "",
+     "e": "If the price is premium, a messy shop breaks the promise."
+    },
+    {
+     "t": "Value proposition",
+     "q": "Why should I buy this from you?",
+     "m": "A clear statement of the benefit, for whom, and why it is better than the alternative.",
+     "f": "",
+     "e": "Groceries in minutes, without leaving the house."
+    },
+    {
+     "t": "Go-to-market strategy",
+     "q": "We have built it. How do we get it to customers?",
+     "m": "The plan for a launch: target customer, message, price, channel and sales approach.",
+     "f": "",
+     "e": "Start with one city and one channel, prove it, then expand."
+    },
+    {
+     "t": "TAM, SAM, SOM",
+     "q": "How big is the market, really?",
+     "m": "Total market, the part your product can serve, and the part you can realistically win.",
+     "f": "SOM ⊂ SAM ⊂ TAM",
+     "e": "₹10,000 crore total, ₹2,000 crore reachable, ₹100 crore in three years."
+    },
+    {
+     "t": "CAC",
+     "q": "What does it cost to win one new customer?",
+     "m": "Customer acquisition cost. Include salaries and tools, not only ads.",
+     "f": "Sales and marketing spend ÷ new customers",
+     "e": "₹50 lakh ÷ 2,500: ₹2,000."
+    },
+    {
+     "t": "LTV",
+     "q": "What is a customer worth over the whole relationship?",
+     "m": "Lifetime value. Use profit margin, not revenue, or it will look too good.",
+     "f": "Order value × orders a year × margin × years",
+     "e": "₹1,000 × 6 × 40% × 3: ₹7,200."
+    },
+    {
+     "t": "LTV to CAC ratio",
+     "q": "Are we earning enough from each customer we buy?",
+     "m": "Below 1 you lose money on every customer. About 3 is a common healthy target.",
+     "f": "LTV ÷ CAC",
+     "e": "₹7,200 ÷ ₹2,000: 3.6."
+    },
+    {
+     "t": "Churn rate",
+     "q": "How fast are customers leaving?",
+     "m": "The share of customers lost in a period. Small monthly churn becomes large over a year.",
+     "f": "Customers lost ÷ customers at start",
+     "e": "5 percent a month is about 46 percent a year."
+    },
+    {
+     "t": "Marketing funnel",
+     "q": "Many hear of you. Few buy.",
+     "m": "The stages from awareness to interest to purchase to loyalty. Find the stage that leaks most.",
+     "f": "Conversion = people at next stage ÷ people at this stage",
+     "e": "10,000 visits, 200 orders: 2 percent."
+    },
+    {
+     "t": "ROAS",
+     "q": "Sales per rupee of advertising.",
+     "m": "Return on ad spend. It counts revenue, not profit, so a high number can still lose money.",
+     "f": "Revenue from ads ÷ ad spend",
+     "e": "₹4 lakh ÷ ₹1 lakh: 4 times. At a 20 percent margin you still lose."
+    },
+    {
+     "t": "Brand equity",
+     "q": "Why does the same product sell for more with a logo on it?",
+     "m": "The extra value a brand name adds, from awareness, associations and loyalty.",
+     "f": "",
+     "e": "People pay more for Tylenol than for the same generic paracetamol."
+    },
+    {
+     "t": "Share of voice",
+     "q": "How loud are we compared with rivals?",
+     "m": "Your part of all advertising or conversation in the category. Brands above their market share tend to grow.",
+     "f": "Our ad spend ÷ category ad spend",
+     "e": "₹20 crore of ₹100 crore: 20 percent."
+    },
+    {
+     "t": "Penetration pricing",
+     "q": "Start low to win many customers fast.",
+     "m": "A low launch price to gain share quickly. The risk is that raising it later is hard.",
+     "f": "",
+     "e": "Jio's free launch offers in 2016."
+    },
+    {
+     "t": "Price skimming",
+     "q": "Start high, then come down.",
+     "m": "Charge early buyers more, then lower the price to reach others. Works when the product is new and hard to copy.",
+     "f": "",
+     "e": "Game consoles and phones get cheaper over time."
+    },
+    {
+     "t": "Price elasticity",
+     "q": "If I raise the price, how many customers will I lose?",
+     "m": "How strongly demand reacts to price. Above 1 in size is elastic: a price rise cuts revenue.",
+     "f": "% change in quantity ÷ % change in price",
+     "e": "Price up 10 percent, volume down 5: −0.5, inelastic."
+    },
+    {
+     "t": "Decoy effect",
+     "q": "Why does the popcorn menu have a strange medium size?",
+     "m": "An option added to make another one look like a better deal.",
+     "f": "",
+     "e": "Small ₹150, medium ₹280, large ₹300. Most pick the large."
+    },
+    {
+     "t": "Cannibalisation",
+     "q": "Our new product is eating our old one.",
+     "m": "Sales of a new product that come from your own existing range, not from rivals.",
+     "f": "Sales taken from own products ÷ new product sales",
+     "e": "40 of 100 units came from our older model: 40 percent."
+    },
+    {
+     "t": "Net promoter score",
+     "q": "Would you recommend us to a friend?",
+     "m": "From 0 to 10: 9-10 are promoters, 0-6 are detractors, 7-8 do not count.",
+     "f": "% promoters − % detractors",
+     "e": "55% − 20%: +35."
+    },
+    {
+     "t": "Numeric and weighted distribution",
+     "q": "We are in half the shops. Are they the right half?",
+     "m": "Numeric counts shops that stock you. Weighted counts their share of category sales. High weighted with low numeric means you are in the big shops.",
+     "f": "Category sales of shops stocking you ÷ total category sales",
+     "e": "In 30 percent of shops, which sell 70 percent of the category."
+    },
+    {
+     "t": "Trade marketing",
+     "q": "Selling to the shop, not the shopper.",
+     "m": "Work aimed at distributors and retailers: margins, schemes, displays and shelf space.",
+     "f": "",
+     "e": "Buy 10 cases, get 1 free, and a place by the counter."
+    },
+    {
+     "t": "Push vs pull marketing",
+     "q": "Do shops recommend it, or do customers ask for it?",
+     "m": "Push drives a product through the channel with trade incentives. Pull creates demand so customers ask for it.",
+     "f": "",
+     "e": "Doctor visits for a medicine are push. A TV ad for shampoo is pull."
+    },
+    {
+     "t": "Sales pipeline coverage",
+     "q": "Do we have enough deals open to hit the target?",
+     "m": "Value of open deals against the sales target. Many teams want about 3 times, because most deals fail.",
+     "f": "Pipeline value ÷ sales target",
+     "e": "₹9 crore open, ₹3 crore target: 3 times."
+    },
+    {
+     "t": "BANT",
+     "q": "Is this lead worth my time?",
+     "m": "A quick test for a sales lead: budget, authority, need, timeline.",
+     "f": "",
+     "e": "Real need but no budget until April: follow up in March."
+    },
+    {
+     "t": "Cross-sell and upsell",
+     "q": "\"Fries with that?\" and \"Make it large?\"",
+     "m": "Cross-selling adds a related product. Upselling moves the buyer to a better version.",
+     "f": "",
+     "e": "A phone case is a cross-sell. More storage is an upsell."
+    },
+    {
+     "t": "AIDA",
+     "q": "The path from noticing to buying.",
+     "m": "Attention, interest, desire, action. An old and still useful check for an ad or a sales email.",
+     "f": "",
+     "e": "Hook in line one, one clear button at the end."
+    }
+   ]
+  }
+ ]
+}

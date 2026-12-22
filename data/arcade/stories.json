@@ -1,0 +1,669 @@
+{
+ "stories": [
+  {
+   "id": "toyota",
+   "title": "How Toyota cracked America",
+   "sub": "From an embarrassing flop to the best-selling car in the country",
+   "tint": "biz",
+   "src": "Toyota company history; Toyota 75-year history; Lexus history",
+   "cards": [
+    {
+     "d": "August 1957",
+     "h": "Two cars on a ship",
+     "t": "Two Toyopet Crown sedans leave Yokohama for California. Japan is still rebuilding after the war, and few Americans have heard of Toyota. The plan is bold: sell cars in the home of Ford and General Motors."
+    },
+    {
+     "d": "October 1957",
+     "h": "A shop in Hollywood",
+     "t": "Toyota Motor Sales, U.S.A. opens in a former Rambler dealership in Hollywood. The Crown had proved itself on rough Japanese roads and was popular with taxi drivers. Surely it could handle smooth American highways. It could not."
+    },
+    {
+     "d": "1958",
+     "h": "288 vehicles",
+     "t": "That is the total for the first year: 287 Crowns and one Land Cruiser. The Crown was built for slow, bumpy roads. On fast American freeways it felt weak, it shook, and it cost too much for what it was."
+    },
+    {
+     "d": "1961",
+     "h": "Toyota pulls its cars out",
+     "t": "Sales stall and Toyota stops exporting passenger cars to the US. One vehicle keeps the brand alive there: the tough Land Cruiser. Most companies would have blamed the market. Toyota decided the product was wrong."
+    },
+    {
+     "d": "Early 1960s",
+     "h": "Go and see for yourself",
+     "t": "Instead of adjusting the old car, Toyota studied what American drivers needed: more power, easy long-distance cruising, comfort, and automatic gears. This habit of going to see the real situation has a name inside Toyota: genchi genbutsu."
+    },
+    {
+     "d": "1965",
+     "h": "The Corona",
+     "t": "The new car is designed with American drivers in mind. It becomes the first popular Toyota in America. A year later, US sales have tripled to more than 20,000. The failure of 1958 had paid for the lesson."
+    },
+    {
+     "d": "1968",
+     "h": "The Corolla arrives",
+     "t": "Small, cheap and hard to break, the Corolla suits first-time buyers and families wanting a second car. By now Toyota is one of the top import brands. But Detroit is relaxed. Americans, it believes, want big cars."
+    },
+    {
+     "d": "October 1973",
+     "h": "Then oil changes everything",
+     "t": "The Arab oil embargo sends fuel prices soaring and drivers queue for petrol. Suddenly a small car that sips fuel is not a compromise, it is the smart choice. Toyota did not cause the crisis, but it was ready with the right product."
+    },
+    {
+     "d": "1970s",
+     "h": "The factory was the real secret",
+     "t": "Toyota had been building a different way to make cars. Make only what is needed, when it is needed. Stop the line when something is wrong. Fix the cause, not the symptom. American rivals saw the cheap price. They missed the system behind it."
+    },
+    {
+     "d": "1984",
+     "h": "Teaching a rival",
+     "t": "Toyota and General Motors reopen a closed GM plant in Fremont, California, as a joint venture called NUMMI. The plant had one of GM's worst reputations. With many of the same workers and Toyota's methods, quality jumps. The people were never the problem."
+    },
+    {
+     "d": "1988",
+     "h": "Made in Kentucky",
+     "t": "Toyota's own US plant in Georgetown, Kentucky, starts building cars. That softens the anger over Japanese imports and cuts the risk from exchange rates. The outsider is now a local employer."
+    },
+    {
+     "d": "1989",
+     "h": "Going after luxury",
+     "t": "Toyota launches Lexus to take on Mercedes and BMW, under a separate name so the everyday brand would not hold it back. In time the Camry becomes America's best-selling car. It took about 40 years from those two sedans on a ship."
+    },
+    {
+     "d": "The lesson",
+     "h": "Why it worked",
+     "t": "Toyota failed first, listened, and came back with a product made for the customer in front of it. When luck arrived in 1973, its cars and factories were ready. If you ever get a market entry case, this is the story to remember."
+    }
+   ],
+   "year": "1957"
+  },
+  {
+   "id": "oil",
+   "title": "The 1973 oil embargo",
+   "sub": "How a war in the Middle East emptied petrol pumps in America",
+   "tint": "india",
+   "src": "US Office of the Historian; Federal Reserve History",
+   "cards": [
+    {
+     "d": "Before 1973",
+     "h": "The age of cheap oil",
+     "t": "For decades oil costs only about 2 to 3 dollars a barrel. America builds big cars, wide highways and distant suburbs on top of that price. Its own oil output has peaked in 1970, so it now imports more each year. Hardly anyone worries."
+    },
+    {
+     "d": "1960",
+     "h": "The sellers organise",
+     "t": "Oil companies, mostly Western, decide what producing countries are paid. In 1960 Iran, Iraq, Kuwait, Saudi Arabia and Venezuela form OPEC to get a better deal. For years it has little power. It is waiting for a tight market."
+    },
+    {
+     "d": "6 October 1973",
+     "h": "War on Yom Kippur",
+     "t": "Egypt and Syria attack Israel on the holiest day of the Jewish year, to win back land lost in 1967. Israel is caught off guard and loses heavily in the first days. Both sides burn through weapons at a frightening speed."
+    },
+    {
+     "d": "Mid-October 1973",
+     "h": "Two superpowers pick sides",
+     "t": "The Soviet Union resupplies Egypt and Syria. The United States begins a huge airlift of arms to Israel. Arab oil producers had warned they might use oil as a weapon. Now they do it."
+    },
+    {
+     "d": "17 October 1973",
+     "h": "The taps start to close",
+     "t": "Arab producers agree to cut output step by step, by 5 percent a month. Within days, after Washington proposes 2.2 billion dollars in military aid to Israel, they ban oil shipments to the United States. The Netherlands, Portugal and South Africa are targeted too."
+    },
+    {
+     "d": "January 1974",
+     "h": "The price quadruples",
+     "t": "Oil goes from about 3 dollars a barrel to nearly 12 in around three months. The missing supply is only a small share of world oil. But everyone panics and buys at once, and fear does the rest."
+    },
+    {
+     "d": "Winter 1973-74",
+     "h": "Queues around the block",
+     "t": "American petrol stations run dry. Some states let you fill up only on odd or even dates, depending on your number plate. Signs read \"Sorry, no gas\". Many stations close on Sundays at the government's request."
+    },
+    {
+     "d": "1974",
+     "h": "Slow down, America",
+     "t": "A national speed limit of 55 miles an hour, about 89 km an hour, is set to save fuel. Clocks are moved to daylight saving time in the middle of winter. Children go to school in the dark, and people hate it."
+    },
+    {
+     "d": "March 1974",
+     "h": "The embargo ends",
+     "t": "After American diplomacy helps separate the Egyptian and Israeli armies, most Arab producers lift the ban. But the price does not come back down. The world has learned who sets it now."
+    },
+    {
+     "d": "After 1974",
+     "h": "Prices up, jobs down",
+     "t": "Economists had believed high inflation and high unemployment would not arrive together. Now they do. The word for it is stagflation, and it shapes the whole decade. Expensive oil was not the only cause, but it made everything worse."
+    },
+    {
+     "d": "India",
+     "h": "A bill India could not afford",
+     "t": "India imports much of its oil, and the higher price hits its foreign exchange and pushes up prices at home. It gives fresh urgency to finding oil in its own waters. In February 1974, drilling at Bombay High strikes oil."
+    },
+    {
+     "d": "What it left behind",
+     "h": "The world we still live in",
+     "t": "Rich importers create the International Energy Agency. America builds an emergency oil reserve and sets fuel economy rules. France bets on nuclear power. And small Japanese cars suddenly look brilliant, which is where the Toyota story picks up."
+    }
+   ],
+   "year": "1973"
+  },
+  {
+   "id": "ww1",
+   "title": "How World War I started",
+   "sub": "One wrong turn, 37 days, and a continent at war",
+   "tint": "world",
+   "src": "Imperial War Museums; 1914-1918 Online encyclopedia",
+   "cards": [
+    {
+     "d": "Before 1914",
+     "h": "A continent of promises",
+     "t": "Europe has split into two camps. Germany, Austria-Hungary and Italy on one side. France and Russia on the other, with Britain leaning towards them. The idea is that nobody would dare start a war. It also means one fight can pull in everybody."
+    },
+    {
+     "d": "The Balkans",
+     "h": "The weak spot",
+     "t": "The old Ottoman Empire is shrinking and new nations are pushing into the gap. Serbia dreams of uniting the South Slavs. Millions of them live inside Austria-Hungary, which sees Serbia as a threat to its survival. Russia sees itself as Serbia's protector."
+    },
+    {
+     "d": "28 June 1914",
+     "h": "A visit to Sarajevo",
+     "t": "Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, visits Bosnia with his wife Sophie. Young Bosnian Serb plotters line the route. One throws a bomb. It misses the couple and injures others. The visit should have ended there."
+    },
+    {
+     "d": "Later that morning",
+     "h": "The wrong turn",
+     "t": "The Archduke decides to visit the wounded in hospital. His driver is not told of the new route and turns into the wrong street. As the car stops to reverse, 19-year-old Gavrilo Princip is standing a few steps away. He fires twice. Both die."
+    },
+    {
+     "d": "5-6 July 1914",
+     "h": "The blank cheque",
+     "t": "Austria-Hungary wants to crush Serbia but fears Russia. It asks Germany for backing. The Kaiser promises full support, whatever Austria decides. Historians call it the blank cheque. It turns a regional quarrel into something far bigger."
+    },
+    {
+     "d": "23 July 1914",
+     "h": "A letter written to be refused",
+     "t": "Austria-Hungary sends Serbia a harsh list of demands and gives it 48 hours. Serbia accepts nearly everything, but not Austrian officials running an inquiry on its soil. Austria-Hungary says that is not enough."
+    },
+    {
+     "d": "28 July 1914",
+     "h": "The first declaration",
+     "t": "Exactly one month after the shooting, Austria-Hungary declares war on Serbia. Next day its guns shell Belgrade. In Berlin and London, some leaders are still trying to arrange talks. The armies have started moving faster than the diplomats."
+    },
+    {
+     "d": "30-31 July 1914",
+     "h": "Trains nobody dares to stop",
+     "t": "Russia orders its army to mobilise. In 1914 that means millions of men moved by railway on fixed timetables. If your enemy starts and you wait, you may lose before you begin. So each country's safety move looks like an attack to the next."
+    },
+    {
+     "d": "1-3 August 1914",
+     "h": "Germany's plan",
+     "t": "Germany fears fighting France and Russia at once. Its plan is to beat France in weeks, then turn east before Russia is ready. So a crisis about Serbia begins with a German attack in the west. It declares war on Russia on 1 August, and on France on 3 August."
+    },
+    {
+     "d": "4 August 1914",
+     "h": "Belgium brings in Britain",
+     "t": "The quickest way into France is through neutral Belgium, whose neutrality the great powers had promised to respect in 1839. German troops cross the border. Britain demands they leave, gets no answer, and declares war. Its empire goes in too, including India."
+    },
+    {
+     "d": "Autumn 1914",
+     "h": "Home by Christmas",
+     "t": "Many soldiers expect a short war. Germany is stopped at the river Marne, close to Paris, in September. Both sides dig in. Soon trenches run from Switzerland to the sea, and the front hardly moves for years."
+    },
+    {
+     "d": "1914-1918",
+     "h": "The cost",
+     "t": "The war spreads to the Middle East, Africa and Asia. More than a million Indian soldiers serve overseas. Around 9 to 10 million soldiers die in all, and four empires collapse. The peace that follows leaves many Germans bitter. One of them is a corporal named Adolf Hitler."
+    }
+   ],
+   "year": "1914"
+  },
+  {
+   "id": "hitler",
+   "title": "How Hitler rose to power",
+   "sub": "He was not swept in by a coup. He was let in through the front door.",
+   "tint": "sport",
+   "src": "US Holocaust Memorial Museum Encyclopedia",
+   "cards": [
+    {
+     "d": "November 1918",
+     "h": "A defeat nobody expected",
+     "t": "Germany loses the First World War. Its army is still on foreign soil, and people had been told victory was near. A lie spreads that the army was stabbed in the back by politicians, socialists and Jews. It is false, and it is useful."
+    },
+    {
+     "d": "1919",
+     "h": "A harsh peace, a new republic",
+     "t": "The Treaty of Versailles takes land from Germany, limits its army to 100,000 men and makes it pay. Democratic politicians have to sign it. The new Weimar Republic is blamed for a war it did not start."
+    },
+    {
+     "d": "1919-1921",
+     "h": "A speaker finds his crowd",
+     "t": "Hitler, an Austrian-born former corporal, joins a tiny party in Munich. He turns out to be a gifted speaker. By 1921 he leads it. It is now the Nazi party, built on extreme nationalism and hatred of Jews, with its own uniformed street fighters."
+    },
+    {
+     "d": "1923",
+     "h": "Money becomes paper",
+     "t": "Prices rise so fast that a loaf of bread costs billions of marks. Savings built over a lifetime vanish in months. In November Hitler tries to seize power in Munich. The Beer Hall Putsch collapses in a day."
+    },
+    {
+     "d": "1924",
+     "h": "Prison helps him",
+     "t": "He is convicted of treason but gets a light sentence and serves under a year. The trial makes him famous. In his cell he works on Mein Kampf, which sets out his racist aims openly. He also changes his method: destroy democracy by using its elections."
+    },
+    {
+     "d": "May 1928",
+     "h": "Only 2.6 percent",
+     "t": "The economy has recovered and most Germans are not interested. The Nazis win 2.6 percent of the vote. If the story had stopped here, few people would know his name. He needed a disaster."
+    },
+    {
+     "d": "October 1929",
+     "h": "The disaster arrives",
+     "t": "Wall Street crashes and American loans to Germany dry up. Factories close. By early 1932 about 6 million Germans are out of work. The main parties argue and cannot agree on what to do. Hitler promises work, pride and someone to blame."
+    },
+    {
+     "d": "1930-1932",
+     "h": "From fringe to first",
+     "t": "The Nazi share jumps to 18.3 percent in September 1930, then about 37 percent in July 1932. It is now the biggest party, but it never wins a majority in a free election. In November 1932 its vote actually falls."
+    },
+    {
+     "d": "January 1933",
+     "h": "\"We have hired him\"",
+     "t": "Conservative politicians want Hitler's voters but not his ideas. Former chancellor Franz von Papen persuades President Hindenburg to make Hitler chancellor, surrounded by conservatives who will control him. On 30 January 1933 he gets the job. They have badly misjudged him."
+    },
+    {
+     "d": "27 February 1933",
+     "h": "The parliament burns",
+     "t": "The Reichstag building is set on fire and a Dutch communist is arrested. Next day an emergency decree suspends free speech, free press and protection from arrest. Thousands of opponents are locked up. The decree is never lifted."
+    },
+    {
+     "d": "23 March 1933",
+     "h": "Democracy votes itself out",
+     "t": "The Enabling Act lets Hitler's cabinet make laws without parliament. Armed stormtroopers fill the hall. Communist members are already banned or in custody. Only the Social Democrats vote against it, 94 of them. By July every other party is gone."
+    },
+    {
+     "d": "1934",
+     "h": "The last limits go",
+     "t": "In June 1934 Hitler has rivals inside his own movement murdered. In August President Hindenburg dies, and Hitler joins the two top offices and calls himself Führer. Soldiers now swear loyalty to him by name. It took 18 months."
+    },
+    {
+     "d": "The lesson",
+     "h": "It was not inevitable",
+     "t": "He needed a lost war, an economic collapse, a divided opposition and powerful men who thought they could use him. Remove one and history may look different. What came next was a world war and the murder of six million Jews."
+    }
+   ],
+   "year": "1933"
+  },
+  {
+   "id": "ww2",
+   "title": "How World War II started",
+   "sub": "Six years of tests that nobody stopped",
+   "tint": "tech",
+   "src": "University of Michigan WWII timeline; thesecondworldwar.org",
+   "cards": [
+    {
+     "d": "1933-1935",
+     "h": "Quietly tearing up the treaty",
+     "t": "Hitler wants to undo Versailles and win land in the east. Germany leaves the League of Nations, then in 1935 openly announces a new air force and conscription. The treaty bans both. Britain and France protest, and do little."
+    },
+    {
+     "d": "1931-1937",
+     "h": "Meanwhile, in Asia",
+     "t": "Japan takes Manchuria from China in 1931. In July 1937 it begins a full war against China, with terrible massacres such as Nanjing. Many historians see this as the true start of the world war. Europe is watching something else."
+    },
+    {
+     "d": "7 March 1936",
+     "h": "The first gamble",
+     "t": "German troops march into the Rhineland, a zone next to France that was meant to stay empty of soldiers. The force is small, with orders to pull back if France reacts. France does not. Hitler learns that boldness works."
+    },
+    {
+     "d": "March 1938",
+     "h": "Austria disappears",
+     "t": "German troops cross into Austria and are met by cheering crowds. The country becomes part of Germany. Versailles had banned that too. Attacks on Jewish people begin in Vienna almost at once. Again, no one steps in."
+    },
+    {
+     "d": "September 1938",
+     "h": "Peace for our time",
+     "t": "Hitler demands the Sudetenland, the German-speaking edge of Czechoslovakia. At Munich, Britain, France and Italy hand it to him. The Czechs are not even invited to the talks. Chamberlain flies home to cheers, saying it means peace for our time."
+    },
+    {
+     "d": "Why they gave in",
+     "h": "Appeasement made sense, then",
+     "t": "It looks weak today. But Britain and France remember the millions dead only 20 years earlier. They are not ready to fight, and some feel Germany has a fair complaint. The mistake was thinking that Hitler had a final demand."
+    },
+    {
+     "d": "15 March 1939",
+     "h": "The promise breaks",
+     "t": "German troops occupy Prague and the rest of the Czech lands. These people are not Germans, so the excuse of uniting Germans is gone. London and Paris finally draw a line. If Germany attacks Poland, they will fight."
+    },
+    {
+     "d": "23 August 1939",
+     "h": "The deal that shocked the world",
+     "t": "Nazi Germany and the communist Soviet Union, sworn enemies, sign a pact not to attack each other. A secret part divides Eastern Europe between them. Hitler can now invade Poland without fighting the Soviets. War is days away."
+    },
+    {
+     "d": "31 August 1939",
+     "h": "A fake attack",
+     "t": "SS men dressed as Poles seize a German radio station at Gleiwitz, near the border. They leave behind the body of a man they have murdered, as proof of Polish aggression. Hitler has his excuse."
+    },
+    {
+     "d": "1 September 1939",
+     "h": "Poland",
+     "t": "At dawn about 1.5 million German soldiers attack from three sides, with tanks and aircraft working together. Hitler still thinks Britain and France may back down, as they had before."
+    },
+    {
+     "d": "3 September 1939",
+     "h": "This time they do not",
+     "t": "Britain sends a final demand. The deadline passes at 11 in the morning, and Chamberlain tells the nation it is at war. France follows that afternoon. The Viceroy declares India at war as well, without asking Indian leaders."
+    },
+    {
+     "d": "17 September 1939",
+     "h": "Attacked from both sides",
+     "t": "The Soviet Union invades Poland from the east, as the secret deal had planned. Warsaw surrenders at the end of the month. Britain and France have declared war, but do little to help. Then comes a strange, quiet winter."
+    },
+    {
+     "d": "What came next",
+     "h": "A world war",
+     "t": "In spring 1940 Germany turns west, and France falls in six weeks. In 1941 Hitler attacks the Soviet Union and Japan bombs Pearl Harbor. By 1945 roughly 60 million people or more are dead. The fall of France has its own story here."
+    }
+   ],
+   "year": "1939"
+  },
+  {
+   "id": "france",
+   "title": "How Germany took France in six weeks",
+   "sub": "France had more tanks. It lost anyway.",
+   "tint": "ai",
+   "src": "English Heritage; Air & Space Forces Magazine; German Historical Museum",
+   "cards": [
+    {
+     "d": "Winter 1939-40",
+     "h": "The war where nothing happens",
+     "t": "Britain and France are at war with Germany, but the western front is silent. Soldiers play football and plant gardens. The British call it the Phoney War. France is waiting behind the strongest wall in Europe."
+    },
+    {
+     "d": "The wall",
+     "h": "The Maginot Line",
+     "t": "After the slaughter of the last war, France built deep forts along its German border. The line did its job: it made a direct attack foolish. But it did not cover the border with Belgium in the same strength. France expected to fight there with its best troops."
+    },
+    {
+     "d": "The gap",
+     "h": "The forest no one worried about",
+     "t": "Between the wall and the northern plains lies the Ardennes, a region of steep hills, woods and narrow roads. French commanders think a big tank force would need too long to cross it. They guard it with some of their weaker divisions."
+    },
+    {
+     "d": "February 1940",
+     "h": "A risky plan wins",
+     "t": "Germany's first plan was a repeat of 1914. General Erich von Manstein argues for a surprise instead: attack in the north as bait, and send the main tank force through the Ardennes. Many generals think it is reckless. Hitler likes it."
+    },
+    {
+     "d": "10 May 1940",
+     "h": "The bait is taken",
+     "t": "Germany attacks the Netherlands, Belgium and Luxembourg. The best French and British armies rush north into Belgium to meet them. It is just what Germany hoped for. The same day, Winston Churchill becomes British prime minister."
+    },
+    {
+     "d": "10-12 May 1940",
+     "h": "The world's worst traffic jam",
+     "t": "Far to the south, German columns crawl through the Ardennes, bumper to bumper for well over 100 kilometres. A heavy air attack could have wrecked them. Pilots report what they see. The warnings are not acted on in time."
+    },
+    {
+     "d": "13 May 1940",
+     "h": "Across the river at Sedan",
+     "t": "The Germans reach the river Meuse. Waves of aircraft bomb the French defenders for hours, and infantry cross in rubber boats. By night they hold the far bank. The French thought it would take them days to get ready."
+    },
+    {
+     "d": "14-20 May 1940",
+     "h": "A race to the sea",
+     "t": "The tanks do not wait for slower troops. They drive west across open country, sometimes against orders. In a week they reach the Channel coast. The armies in Belgium are now cut off from the rest of France."
+    },
+    {
+     "d": "Why it worked",
+     "h": "It was not about more tanks",
+     "t": "France and its allies had about as many men and more tanks, some of them better. But Germany packed its tanks together, put a radio in nearly every one and had aircraft supporting them. French orders could take many hours to arrive. Speed beat strength."
+    },
+    {
+     "d": "26 May - 4 June 1940",
+     "h": "Dunkirk",
+     "t": "The trapped Allies fall back to one port. German tanks are ordered to halt for almost three days, a decision still debated. Navy ships and hundreds of small civilian boats carry away 338,226 soldiers. Nearly all their heavy equipment stays on the beach."
+    },
+    {
+     "d": "5-14 June 1940",
+     "h": "Paris without a fight",
+     "t": "Germany turns south. French troops now fight hard, but they are badly outnumbered. Millions of civilians flee along the roads. The government leaves, Paris is declared an open city, and German troops enter it on 14 June."
+    },
+    {
+     "d": "22 June 1940",
+     "h": "The same railway carriage",
+     "t": "France signs an armistice at Compiègne. Hitler makes them do it in the very railway carriage where Germany had surrendered in 1918. The north and west are occupied. A French government at Vichy runs the rest and works with Germany."
+    },
+    {
+     "d": "The lesson",
+     "h": "Prepared for the last war",
+     "t": "France was not lazy or cowardly. Tens of thousands of its soldiers died in those weeks. It had built a superb answer to the war of 1914. Its rival changed the question. That happens to companies too."
+    }
+   ],
+   "year": "1940"
+  },
+  {
+   "id": "jamestown",
+   "title": "From Columbus to Jamestown",
+   "sub": "115 years, one vanished colony and a winter of hunger",
+   "tint": "world",
+   "src": "US National Park Service; Encyclopedia Virginia; World History Encyclopedia",
+   "cards": [
+    {
+     "d": "The problem",
+     "h": "Everyone wants the East",
+     "t": "In the 1400s Europe craves pepper, silk and gold from Asia. The land routes are long, costly and controlled by others. Portugal is feeling its way around Africa by sea. A sailor from Genoa has another idea: go west."
+    },
+    {
+     "d": "1480s",
+     "h": "Everyone says no",
+     "t": "Christopher Columbus asks Portugal for ships and is refused. Experts do know the Earth is round. Their objection is that Asia is much too far to reach by going west. They are right, and he is wrong. He has no idea there is a continent in between."
+    },
+    {
+     "d": "April 1492",
+     "h": "The Queen says yes",
+     "t": "Spain's rulers, Queen Isabella and King Ferdinand, have just won a ten-year war for Granada. After years of asking, Columbus finally gets their backing. If he succeeds, Spain gets a route to Asia before Portugal."
+    },
+    {
+     "d": "3 August 1492",
+     "h": "Three small ships",
+     "t": "The Niña, the Pinta and the Santa María leave Palos with about 90 men. After a stop in the Canary Islands they sail west into open ocean. Weeks pass with no land, and the crew grows restless."
+    },
+    {
+     "d": "12 October 1492",
+     "h": "Land, but not Asia",
+     "t": "They reach an island in the Bahamas where the Taíno people live. Columbus thinks he is near Asia and calls them Indians. He never set foot in what is now the mainland United States. And people had lived in the Americas for well over 10,000 years."
+    },
+    {
+     "d": "The 1500s",
+     "h": "A century for Spain",
+     "t": "Spain conquers the Aztec and Inca empires and ships home mountains of silver. European diseases such as smallpox kill huge numbers of native people. In 1565 Spain founds St Augustine in Florida, the oldest lasting European town in the mainland US. England is far behind."
+    },
+    {
+     "d": "1587",
+     "h": "The lost colony",
+     "t": "England plants a settlement on Roanoke Island, off today's North Carolina. The governor sails home for supplies and is delayed three years by the war with Spain. When he returns, everyone is gone. One word is carved on a post: CROATOAN. Nobody knows for sure what happened."
+    },
+    {
+     "d": "December 1606",
+     "h": "This time it is business",
+     "t": "A group of investors forms the Virginia Company, with permission from King James I. It is a start-up: people buy shares and hope for gold. Three ships leave London, the Susan Constant, the Godspeed and the Discovery."
+    },
+    {
+     "d": "May 1607",
+     "h": "Jamestown",
+     "t": "104 men and boys choose a spot on a river in Virginia and name it after the king. Ships can tie up close to shore and it is easy to defend. But the water is bad, the ground is swampy, and it lies in the land of the powerful Powhatan people."
+    },
+    {
+     "d": "1607-1609",
+     "h": "Gold fever, empty stomachs",
+     "t": "Many settlers are gentlemen not used to hard labour, and they look for gold instead of growing food. By January 1608 only 38 are alive. Captain John Smith trades with the Powhatan for corn and makes a rule: whoever does not work does not eat."
+    },
+    {
+     "d": "Winter 1609-10",
+     "h": "The starving time",
+     "t": "Smith has gone home hurt. Relations with the Powhatan have turned to war, and nobody can safely leave the fort. People eat horses, dogs and rats, and there is evidence of cannibalism. Of several hundred settlers, about 60 survive."
+    },
+    {
+     "d": "June 1610",
+     "h": "One day from failure",
+     "t": "The survivors give up, board their ships and sail down the river. The next day they meet a fleet arriving with a new governor, food and more settlers. They turn round. If they had left a little earlier, the English colony might have ended there."
+    },
+    {
+     "d": "1612-1619",
+     "h": "Saved by a weed",
+     "t": "John Rolfe grows a sweeter tobacco that London loves, and the colony finally makes money. He marries Pocahontas, daughter of the Powhatan leader. In 1619 Virginia holds its first elected assembly. In the same summer, the first enslaved Africans arrive. Both would shape America."
+    }
+   ],
+   "year": "1607"
+  },
+  {
+   "id": "colonies",
+   "title": "How 13 colonies beat an empire",
+   "sub": "It began with a tax bill",
+   "tint": "sport",
+   "src": "US National Park Service; World History Encyclopedia",
+   "cards": [
+    {
+     "d": "1607-1733",
+     "h": "Thirteen different places",
+     "t": "After Jamestown come more English colonies along the coast. Some are founded for religion, such as Plymouth in 1620, some for profit. By 1733, with Georgia, there are 13. They trade more with Britain than with each other, and most people feel British."
+    },
+    {
+     "d": "1763",
+     "h": "Victory with a bill",
+     "t": "Britain defeats France in the Seven Years War and gains Canada and the land up to the Mississippi. But its debt has nearly doubled. London thinks the colonies should help pay, since the war protected them too. It seems fair, from London."
+    },
+    {
+     "d": "1765",
+     "h": "A tax on paper",
+     "t": "The Stamp Act taxes newspapers, legal papers, even playing cards. The money is small. The principle is not. The colonies have no members in Parliament. \"No taxation without representation\" becomes the slogan. After a year of protest Britain cancels the tax."
+    },
+    {
+     "d": "5 March 1770",
+     "h": "Blood in Boston",
+     "t": "Britain tries new taxes and sends soldiers to keep order. In Boston a crowd throws snowballs and stones at a group of troops. They fire, and five people die. An engraving by Paul Revere makes it look like cold-blooded murder. It spreads everywhere."
+    },
+    {
+     "d": "16 December 1773",
+     "h": "The Tea Party",
+     "t": "A new law helps the struggling East India Company, the one that ruled Bengal, sell tea cheaply in America with a tax still on it. Protesters board three ships and tip 342 chests into Boston harbour. Britain closes the port and tightens its grip. That unites the colonies."
+    },
+    {
+     "d": "April 1775",
+     "h": "The first shots",
+     "t": "British troops march out of Boston to seize weapons. Riders warn the countryside. At Lexington and Concord local militia stand in their way. Nobody knows who fired first. By evening the British are retreating under fire. It is a war."
+    },
+    {
+     "d": "4 July 1776",
+     "h": "A break in writing",
+     "t": "Congress adopts the Declaration of Independence, mostly written by Thomas Jefferson. It says all men are created equal. Jefferson himself owned enslaved people, and that contradiction would haunt the country. For now, 13 colonies have told the strongest empire on Earth that they are leaving."
+    },
+    {
+     "d": "December 1776",
+     "h": "Almost over",
+     "t": "George Washington has lost New York and his army is melting away. On Christmas night he crosses the icy Delaware River and surprises the enemy at Trenton. It is a small battle. But it keeps the revolution alive."
+    },
+    {
+     "d": "October 1777",
+     "h": "Saratoga changes the odds",
+     "t": "A British army is surrounded in New York state and surrenders. France has been waiting for proof that the Americans can win. In 1778 it joins them with money, soldiers and, most important, a navy. Now Britain faces a world war."
+    },
+    {
+     "d": "1778-1781",
+     "h": "Washington's real strategy",
+     "t": "He loses more battles than he wins. He understands that he does not need to beat Britain, only to keep his army alive until Britain tires of paying. Every supply and every order from London has to cross an ocean."
+    },
+    {
+     "d": "October 1781",
+     "h": "Trapped at Yorktown",
+     "t": "A British army under Cornwallis camps on the Virginia coast, expecting help from the sea. The French fleet gets there first. Washington and the French close in by land. Cornwallis surrenders on 19 October, a short ride from Jamestown. He later governs India."
+    },
+    {
+     "d": "3 September 1783",
+     "h": "Independence",
+     "t": "In the Treaty of Paris, Britain accepts the United States as a country reaching to the Mississippi. France gets little except debt. That debt helps set off its own revolution six years later."
+    },
+    {
+     "d": "1803",
+     "h": "A postscript: Napoleon's big sale",
+     "t": "Napoleon plans an empire in America, but a revolt of enslaved people in Haiti destroys his army, and he needs money to fight Britain. He sells the vast Louisiana territory for 15 million dollars. The United States roughly doubles in size."
+    }
+   ],
+   "year": "1776"
+  },
+  {
+   "id": "eic",
+   "title": "How a company took over India",
+   "sub": "It came to buy spices. It stayed for 250 years.",
+   "tint": "india",
+   "src": "National Army Museum, London; World History Encyclopedia",
+   "cards": [
+    {
+     "d": "31 December 1600",
+     "h": "A start-up with a royal licence",
+     "t": "Queen Elizabeth I gives a group of London merchants the sole English right to trade with the East. They pool money and share the risk, one of the early joint stock companies. India is not the plan. They want spices from Indonesia."
+    },
+    {
+     "d": "1608-1619",
+     "h": "Asking permission",
+     "t": "The Dutch push the English out of the best spice islands, so they turn to India. Mughal emperor Jahangir rules one of the richest states in the world. The English are minor visitors who must ask for permission. They get leave to trade at Surat."
+    },
+    {
+     "d": "1639-1690",
+     "h": "Three small footholds",
+     "t": "The Company sets up at Madras, gets Bombay from the English king, who had it as part of a Portuguese wedding gift, and settles at Calcutta. It buys Indian cotton and silk, which Europe cannot get enough of. It earns money by trading, not ruling."
+    },
+    {
+     "d": "1707",
+     "h": "The empire cracks",
+     "t": "Emperor Aurangzeb dies and the Mughal empire begins to break apart. Governors become rulers in all but name, and the Marathas expand. For the Company this is dangerous, and it is an opening. It starts hiring more Indian soldiers."
+    },
+    {
+     "d": "1740s-1750s",
+     "h": "France shows the way",
+     "t": "The French company discovers a trick: train Indian soldiers in European style, back one side in a local succession fight, and collect the reward. A young English clerk named Robert Clive copies it, and does it better."
+    },
+    {
+     "d": "1756",
+     "h": "A quarrel in Bengal",
+     "t": "Bengal is the richest province in India. Its young ruler, Siraj ud-Daulah, is angry that the Company is strengthening its fort and abusing its trade rights. He captures Calcutta. Clive sails up from Madras and takes it back."
+    },
+    {
+     "d": "23 June 1757",
+     "h": "Plassey, a battle already bought",
+     "t": "Clive has about 3,000 men. Siraj has perhaps 50,000. But Clive has made a secret deal with bankers and with Siraj's own commander, Mir Jafar, who keeps his troops out of the fight. It is over in a day. Mir Jafar gets the throne and pays for it."
+    },
+    {
+     "d": "1764",
+     "h": "Buxar, the real test",
+     "t": "A later ruler, Mir Qasim, tries to stand up to the Company. He joins the ruler of Awadh and the Mughal emperor himself. The Company beats all three at Buxar. Plassey was a plot. This was a military victory, and it settles who is strongest."
+    },
+    {
+     "d": "1765",
+     "h": "The right to tax",
+     "t": "The emperor gives the Company the diwani, the right to collect taxes in Bengal, Bihar and Orissa. It is a turning point. Before, it brought silver to buy Indian goods. Now it can buy them with money taken from Indians."
+    },
+    {
+     "d": "1770",
+     "h": "Famine",
+     "t": "Rains fail in Bengal and the Company keeps collecting its taxes. Millions die. The usual estimate is up to 10 million people. In London, men who made fortunes in India buy country houses and seats in Parliament."
+    },
+    {
+     "d": "1772-1784",
+     "h": "Too big to fail",
+     "t": "The Company is close to bankruptcy and asks the British government for a rescue. It gets a loan, and government control with it. It also gets help selling its unsold tea in America. That tea ends up in Boston harbour."
+    },
+    {
+     "d": "1799-1849",
+     "h": "One state after another",
+     "t": "Tipu Sultan of Mysore is killed in 1799. The Marathas are beaten by 1818, and Punjab is taken in 1849. Other rulers keep their thrones but must pay for Company troops and accept its adviser. Most of its army is Indian."
+    },
+    {
+     "d": "1857-1858",
+     "h": "The end of the Company",
+     "t": "Indian soldiers rebel in Meerut and the uprising spreads across north India. It is crushed with great cruelty on both sides. In 1858 the British Crown takes over. A private company had ruled much of the subcontinent for about a century."
+    }
+   ],
+   "year": "1757"
+  }
+ ]
+}

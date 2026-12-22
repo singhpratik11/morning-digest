@@ -39,8 +39,8 @@ Stored as `brief` on the day's edition. Case briefs, guesstimates and frameworks
 December 2026; their JSON files are still in `data/` but unused. Live blogs are skipped. Indian news
 feeds block browser (CORS) access, so everything is fetched server-side by the Action.
 
-## The app: three decks behind a bottom tab bar
-**News · AI · IPOs · Saved.** Tap the active tab again to jump back to the first card; the top row
+## The app: news decks and an Arcade behind a bottom tab bar
+**News · AI · IPOs · Arcade · Saved.** Tap the active tab again to jump back to the first card; the top row
 is just the edition date and a section picker.
 
 ## Story summaries (one small morning run)
@@ -58,6 +58,17 @@ scale, 44px minimum tap targets, WCAG AA text contrast. Photos run edge to edge 
 stories without one get a colour panel. Underlined terms explain themselves on tap (`TERMS` in
 `index.html`) and feed the three-question quiz. Reading progress, finished days and saves live in the
 browser's localStorage, on that phone only.
+
+## Arcade
+For when the news is done. Static content, so it costs nothing to run.
+- **Stories** (`data/arcade/stories.json`): nine history stories of 12-13 swipe cards. Each has a small scene
+  (`ART` in `index.html`) that moves along with the story. The app remembers the card you stopped on.
+- **Glossary** (`data/arcade/glossary.json`): operations, finance, marketing and sales. Each term has a clue `q`,
+  meaning `m`, formula `f` and example `e`. Practice shows the clue first. A miss returns in the same round;
+  a hit returns after 1, 3, 7, 16, then 35 days.
+
+To add a story, append to `stories` (id, title, sub, tint, src, year, cards of `d` date, `h` heading, `t` text) and
+give its id a drawing in `ART`. Progress is in localStorage under `md_arc`, on that phone only.
 
 ## IPOs deck
 Open and upcoming mainboard IPOs, one card each: status, industry, GMP (with the implied listing

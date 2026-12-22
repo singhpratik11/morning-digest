@@ -243,6 +243,85 @@
     .big2{margin:var(--s3) 0 var(--s1)}.big2>div{padding:var(--s3)}.facts>div{padding:7px 0}
     .done .disc{width:110px;margin-bottom:var(--s4)}.done h2{font-size:28px}.week{margin:var(--s4) 0}
   }
+
+  /* ---------- Arcade: stories and recall cards ---------- */
+  .arcade{position:absolute;inset:0;z-index:14;background:var(--ground)}
+  .av{position:absolute;inset:0;display:flex;flex-direction:column;padding-bottom:calc(var(--safe-b) + var(--tab-h))}
+  .ascroll{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain}
+  .ascroll::-webkit-scrollbar{display:none}
+  .ahead{position:relative;overflow:hidden;color:#fff;background:linear-gradient(var(--night),var(--indigo));padding:calc(var(--safe-t) + var(--s8)) var(--s5) var(--s6)}
+  .ahead::after{content:"";position:absolute;right:-24px;bottom:-84px;width:168px;height:168px;border-radius:50%;background:var(--amber)}
+  .ahead h1{font-weight:800;font-size:40px;line-height:1;letter-spacing:-.03em}
+  .ahead p{margin-top:var(--s2);max-width:62%;font-size:16px;line-height:22px;color:#dfe4f6}
+  .asec{padding:var(--s6) var(--s5) 0}
+  .asec:last-child{padding-bottom:var(--s6)}
+  .asec h2{font-weight:800;font-size:22px;line-height:28px;letter-spacing:-.02em;margin-bottom:var(--s2)}
+  .cont{display:block;width:100%;text-align:left;border-radius:20px;padding:var(--s5);color:#fff;background:var(--panel)}
+  .cont small{display:block;font-size:14px;line-height:20px;color:rgba(255,255,255,.86)}
+  .cont b{display:block;font-weight:700;font-size:22px;line-height:27px;letter-spacing:-.015em;margin:2px 0 var(--s4)}
+  .meter{display:block;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+  .meter i{display:block;height:100%;background:var(--amber)}
+  .cont .meter{background:rgba(255,255,255,.3)}
+  .gtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+  .gtile{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);min-height:116px;text-align:left;border-radius:16px;padding:var(--s3);color:#fff;background:var(--panel)}
+  .gtile b{font-weight:700;font-size:16px;line-height:20px}
+  .gtile small{display:block;font-size:14px;line-height:18px;color:rgba(255,255,255,.88);margin-bottom:var(--s2)}
+  .gtile .meter{background:rgba(255,255,255,.3)}
+  .arow{display:flex;align-items:center;gap:var(--s3);width:100%;text-align:left;padding:var(--s3) 0;min-height:64px}
+  .arow + .arow{border-top:1px solid var(--line)}
+  .arow .tile{flex:none;width:56px;height:56px;border-radius:14px;background:var(--panel);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.02em}
+  .arow .tx{flex:1;min-width:0}
+  .arow b{display:block;font-weight:600;font-size:17px;line-height:22px}
+  .arow small{display:block;font-size:14px;line-height:20px;color:var(--ink-3)}
+  .arow .meter{margin-top:6px}
+  .arow > .i{width:20px;height:20px;color:var(--ink-3)}
+  .abar{flex:none;position:relative;height:calc(var(--safe-t) + var(--bar-h));padding:var(--safe-t) var(--s2) 0;display:flex;align-items:center;gap:var(--s1);background:var(--ground)}
+  .abar b{flex:1;min-width:0;font-size:16px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .play{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+  .play::-webkit-scrollbar{display:none}
+  .play .card{padding:0}
+  .story-c .panel{flex:1 1 42%;min-height:42%;max-height:none;aspect-ratio:auto;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:var(--s2)}
+  .story-c .panel{position:relative;overflow:hidden}
+  .story-c .panel p,.story-c .panel h2{position:relative}
+  .scene{position:absolute;inset:0 0 132px;overflow:hidden;border-bottom:3px solid rgba(255,255,255,.55)}
+  .scene .sol{position:absolute;left:62%;bottom:0;width:112px;height:112px;border-radius:50%;background:var(--amber)}
+  .scene svg{position:absolute;bottom:0;width:132px;height:88px;fill:#fff}
+  .scene .cut{fill:var(--panel)}
+  .scene .ln{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round}
+  .story-c .panel p{font-size:16px;line-height:22px;font-weight:600;color:rgba(255,255,255,.88)}
+  .story-c .panel h2{font-weight:800;font-size:34px;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+  .story-c .body{flex:0 1 auto;padding-top:var(--s5);padding-bottom:var(--s8)}
+  .play .done{padding:0}
+  .play .done .in{padding-top:var(--s6)}
+  .find{padding:0 var(--s5) var(--s3)}
+  .find input{width:100%;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--fill);color:var(--ink);font:500 16px var(--ui);padding:0 var(--s4)}
+  .find input::placeholder{color:var(--ink-3)}
+  .find label{display:block;font-size:14px;line-height:20px;color:var(--ink-3);margin-bottom:var(--s1)}
+  .glist{padding:0 var(--s5) var(--s6)}
+  .glist details{border-top:1px solid var(--line)}
+  .glist summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--s3);min-height:52px;font-weight:600;font-size:17px;line-height:22px}
+  .glist summary::-webkit-details-marker{display:none}
+  .glist summary .i{width:18px;height:18px;color:var(--ink-3);transition:transform .15s}
+  .glist details[open] summary .i{transform:rotate(180deg)}
+  .glist .inner{padding-bottom:var(--s5)}
+  .mean{font-family:var(--read);font-size:19px;line-height:1.5;color:var(--ink-2)}
+  .formula{margin-top:var(--s4);padding:var(--s4);border-radius:14px;background:var(--fill);font-weight:600;font-size:17px;line-height:25px;overflow-wrap:anywhere}
+  .eg{margin-top:var(--s4);font-size:16px;line-height:24px;color:var(--ink-3)}
+  .eg b{color:var(--ink);font-weight:600}
+  .flash{flex:1;min-height:0;display:flex;flex-direction:column}
+  .flash .front{flex:1;min-height:0;background:var(--panel);color:#fff;padding:var(--s6) var(--s5);display:flex;flex-direction:column;justify-content:flex-end}
+  .flash .front h2{font-weight:700;font-size:30px;line-height:1.18;letter-spacing:-.02em;text-wrap:balance}
+  .flash .front p{margin-top:var(--s4);font-size:16px;line-height:22px;color:rgba(255,255,255,.88)}
+  .flash .back{flex:1;min-height:0;overflow-y:auto;padding:var(--s5)}
+  .flash .back h2{font-weight:800;font-size:32px;line-height:1.1;letter-spacing:-.025em;margin-bottom:var(--s3);color:var(--tint)}
+  .flash .foot .btn{flex:1}
+  .miss{list-style:none}
+  .miss li{padding:var(--s3) 0;border-top:1px solid var(--line);font-size:17px;line-height:23px}
+  .miss b{font-weight:600}.miss span{display:block;font-size:15px;line-height:21px;color:var(--ink-3)}
+  .res{padding:var(--s6) var(--s5)}
+  .res h2{font-weight:800;font-size:34px;line-height:1.08;letter-spacing:-.025em}
+  .res > p{font-size:17px;line-height:25px;color:var(--ink-2);margin:var(--s3) 0 var(--s5)}
+  @media (max-height:720px){.story-c .panel h2{font-size:27px}.scene{bottom:112px}.scene svg{width:96px;height:64px}.scene .sol{width:80px;height:80px}.flash .front h2{font-size:25px}.mean{font-size:17px}.ahead{padding-top:calc(var(--safe-t) + var(--s5))}.ahead h1{font-size:34px}.done .in .disc{width:84px}}
   @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
 </style>
 
@@ -256,12 +335,15 @@
 
   <main class="deck" id="deck" tabindex="0" aria-label="Stories" hidden></main>
 
+  <section class="arcade" id="arcade" aria-label="Arcade" hidden></section>
+
   <aside class="explain" id="explain" role="status" hidden></aside>
 
   <nav class="tabbar" id="tabbar" hidden aria-label="Sections of the app">
     <button data-mode="news" aria-pressed="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H6a2 2 0 0 1-2-2V5z"/><path d="M16 9h4v8a2 2 0 0 1-2 2h-2"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3"/></svg><span>News</span></button>
     <button data-mode="ai" aria-pressed="false" id="aiTab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3.5l1.9 4.6 4.6 1.9-4.6 1.9L11 16.5l-1.9-4.6L4.5 10l4.6-1.9z"/><path d="M18.5 14.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg><span>AI</span></button>
     <button data-mode="ipo" aria-pressed="false" id="ipoTab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 16.5l5.5-5.5 4 4 7.5-7.5"/><path d="M15 7.5h5.5V13"/><path d="M3.5 20.5h17"/></svg><span>IPOs</span></button>
+    <button id="arcTab" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4.5 4.5 0 0 1 4.4 3.6l.7 3.5a2.6 2.6 0 0 1-4.5 2.2L15.8 15H8.2l-1.8 2.3a2.6 2.6 0 0 1-4.5-2.2l.7-3.5A4.5 4.5 0 0 1 7 8z"/><path d="M8 10.2v2.6M6.7 11.5h2.6M15 11.5h.01M17.3 11.5h.01"/></svg><span>Arcade</span></button>
     <button id="openSaved" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg><span>Saved</span><span class="count" id="savedCount" hidden>0</span></button>
   </nav>
 
@@ -497,13 +579,13 @@
       var iso=isoOf(d),on=DAYS[iso];return '<li class="'+(on?"on ":"")+(iso===isoOf(now)?"now":"")+'"><i></i><span>'+n+(on?'<span hidden> finished</span>':'')+'</span></li>';}).join("")+'</ul>';
   }
   function doneCard(c){
-    return '<div class="in"><div class="disc"></div><h2>That’s today’s '+c.total+'.</h2><p>You know what’s going on. This is a good place to put the phone down.</p>'+weekHTML()+
-      '<div class="stack"><button class="btn main" data-quiz>Quiz me on 3 terms</button>'+(c.more?'<button class="btn quiet" data-next>Browse '+c.more+' more</button>':'')+'</div></div>';
+    return '<div class="in"><div class="disc"></div><h2>That’s today’s '+c.total+'.</h2><p>You know what’s going on. Put the phone down, or pick a story.</p>'+weekHTML()+
+      '<div class="stack"><button class="btn main" data-arcade>Open a story in the Arcade</button><button class="btn quiet" data-quiz>Quiz me on 3 terms</button>'+(c.more?'<button class="btn quiet" data-next>Browse '+c.more+' more</button>':'')+'</div></div>';
   }
   function endCard(){
     var d=EDITIONS[CUR].deck;
     return '<div class="in"><div class="disc"></div><h2>'+(d==="ipo"?"That’s every IPO.":"Nothing left to read.")+'</h2><p>'+(d==="ipo"?"GMP and subscription figures update through the day.":"New stories arrive every few hours. Your next set of 10 is ready tomorrow morning.")+'</p>'+
-      '<div class="stack" style="margin-top:24px">'+(d==="ipo"?"":'<button class="btn main" data-quiz>Quiz me on 3 terms</button>')+'<button class="btn quiet" data-go="0">Back to the start</button></div></div>';
+      '<div class="stack" style="margin-top:24px">'+(d==="ipo"?"":'<button class="btn main" data-arcade>Open a story in the Arcade</button><button class="btn quiet" data-quiz>Quiz me on 3 terms</button>')+'<button class="btn quiet" data-go="0">Back to the start</button></div></div>';
   }
   function cardHTML(c,i){
     var cls=c.kind==="cover"?"cover":c.kind==="done"||c.kind==="end"?"done":c.deck==="ipo"?"ipo":"story";
@@ -586,6 +668,107 @@
     sheetList.querySelector("[data-qnext]").focus({preventScroll:true});sheetList.scrollTop=9999;
   }
 
+  // ---------- Arcade ----------
+  // Stories (data/arcade/stories.json) remember the card you stopped on. Glossary cards (glossary.json) ask for
+  // the term first; a miss comes back in the same round, a hit comes back after 1, 3, 7, 16 then 35 days.
+  var arcade=$("arcade"),ARC=lsGet("md_arc")||{s:{},c:{}},AD=null,VIEW=[{v:"home"}],FL=null,GAPS=[0,1,3,7,16,35],arcRaf=false;
+  function arcSave(){lsSet("md_arc",ARC);}
+  function arcLoad(cb){
+    if(AD){cb&&cb();return;}
+    Promise.all(["stories","glossary"].map(function(n){return fetch("data/arcade/"+n+".json").then(function(r){if(!r.ok)throw 0;return r.json();});}))
+      .then(function(a){AD={stories:a[0].stories,sets:a[1].sets};lsSet("md_arcdata",AD);cb&&cb();})
+      .catch(function(){AD=lsGet("md_arcdata");if(AD)cb&&cb();else if(cb)arcade.innerHTML='<div class="state"><b>Couldn’t load the Arcade</b><span>Check your connection, then try again.</span><button class="btn main" data-a="retry">Try again</button></div>';});
+  }
+  function setOf(id){return AD.sets.filter(function(s){return s.id===id;})[0];}
+  function storyOf(id){return AD.stories.filter(function(s){return s.id===id;})[0];}
+  function ck(set,t){return set.id+":"+t.t;}
+  function known(set){return set.terms.filter(function(t){var c=ARC.c[ck(set,t)];return c&&c.b>0;}).length;}
+  function due(set){var now=Date.now();return set.terms.filter(function(t){var c=ARC.c[ck(set,t)];return c&&c.d<=now;});}
+  function fresh(set){return set.terms.filter(function(t){return !ARC.c[ck(set,t)];});}
+  function meter(p){return '<span class="meter"><i style="width:'+Math.round(p*100)+'%"></i></span>';}
+  function abar(title,pos){return '<div class="abar"><button class="icon" data-a="back" aria-label="Back">'+IC.l+'</button><b>'+esc(title)+'</b><span class="pos" id="apos">'+(pos||"")+'</span></div>';}
+  function storyMins(s){return Math.max(1,Math.round(s.cards.reduce(function(n,c){return n+(c.h+" "+c.t).split(/\s+/).length;},0)/190));}
+  function arcHome(){
+    var going=AD.stories.filter(function(s){var p=ARC.s[s.id];return p&&!p.done&&p.i>0;}).sort(function(a,b){return ARC.s[b.id].at-ARC.s[a.id].at;})[0];
+    var h='<div class="av"><div class="ascroll"><header class="ahead"><h1>Arcade</h1><p>Stories to get lost in, and terms to keep sharp.</p></header>';
+    if(going){var p=ARC.s[going.id];h+='<section class="asec"><button class="cont" data-tint="'+going.tint+'" data-a="story" data-id="'+going.id+'"><small>Continue at card '+(p.i+1)+' of '+going.cards.length+'</small><b>'+esc(going.title)+'</b>'+meter(p.i/going.cards.length)+'</button></section>';}
+    h+='<section class="asec"><h2>Glossary</h2><div class="gtiles">'+AD.sets.map(function(s){var k=known(s),d=due(s).length;
+      return '<button class="gtile" data-tint="'+s.tint+'" data-a="set" data-id="'+s.id+'"><b>'+esc(s.id==="mkt"?"Marketing, sales":s.name)+'</b><span><small>'+(d?d+" to review":k?k+" of "+s.terms.length:s.terms.length+" terms")+'</small>'+meter(k/s.terms.length)+'</span></button>';}).join("")+'</div></section>';
+    h+='<section class="asec"><h2>Stories</h2>'+AD.stories.map(function(s){var p=ARC.s[s.id]||{i:0},yr=(s.cards.map(function(c){return c.d;}).join(" ").match(/\b1\d{3}\b/)||[""])[0];
+      return '<button class="arow" data-tint="'+s.tint+'" data-a="story" data-id="'+s.id+'"><span class="tile">'+(s.year||yr)+'</span><span class="tx"><b>'+esc(s.title)+'</b><small>'+(p.done?"Finished. Read it again anytime.":p.i>0?"Card "+(p.i+1)+" of "+s.cards.length:s.cards.length+" cards, about "+storyMins(s)+" minutes")+'</small></span>'+IC.r+'</button>';}).join("")+'</section>';
+    h+='</div></div>';
+    arcade.innerHTML=h;
+  }
+  var SHIP='<path d="M8 62h116l-14 24H26z"/><path d="M40 58V14c16 6 24 22 24 44zM70 58V6c20 8 32 28 32 52z"/><path class="ln" d="M36 60V8M68 60V4"/>';
+  var ART={
+    toyota:'<path d="M6 66c0-10 6-14 18-15l14-17c3-4 7-6 12-6h26c6 0 10 2 14 6l14 16c14 1 22 6 22 16v8H6z"/><path class="cut" d="M46 48l9-11h11v11zM72 37h7l10 11H72z"/><circle cx="34" cy="74" r="13"/><circle cx="98" cy="74" r="13"/><circle class="cut" cx="34" cy="74" r="6"/><circle class="cut" cx="98" cy="74" r="6"/>',
+    oil:'<path class="ln" d="M22 86L46 20l24 66M31 62h30M38 42h16"/><path d="M34 16l62-10 4 8-62 12z"/><path d="M94 4h12v22a6 6 0 0 1-12 0z"/><path class="ln" d="M100 30v56"/><path d="M84 78h32v10H84z"/>',
+    ww1:'<path d="M10 40h58V20h34v52H10z"/><path class="cut" d="M76 28h18v14H76z"/><path d="M20 40V20h12v20zM46 40V30h12v10zM102 60h14l8 14h-22z"/><circle cx="28" cy="76" r="11"/><circle cx="54" cy="76" r="11"/><circle cx="88" cy="74" r="13"/><circle class="cut" cx="28" cy="76" r="4"/><circle class="cut" cx="54" cy="76" r="4"/><circle class="cut" cx="88" cy="74" r="5"/>',
+    hitler:'<path d="M26 42h80v45H26z"/><path class="cut" d="M46 48h40v5H46z"/><path d="M52 6h28v34H52z"/><path class="cut" d="M58 14h16v4H58zM58 23h16v4H58z"/>',
+    ww2:'<path d="M6 40l14 2 26-2 22-30h12L66 40l34 2c14 1 24 5 24 9s-10 8-24 8l-34 1 10 22H66L44 60l-26-2L6 64l6-12z"/>',
+    france:'<path d="M44 26h34l6 16H36z"/><path d="M78 30h46v6H80z"/><path d="M12 46h104l8 12-10 26H20L6 60z"/><circle class="cut" cx="30" cy="68" r="8"/><circle class="cut" cx="54" cy="68" r="8"/><circle class="cut" cx="78" cy="68" r="8"/><circle class="cut" cx="100" cy="68" r="8"/>',
+    jamestown:SHIP,colonies:'<path d="M24 30h84v57H24z"/><path class="cut" d="M24 44h84v4H24zM24 68h84v4H24z"/><path d="M18 24h96v8H18z"/><path d="M66 24c-12-2-20-10-22-22 14 0 22 8 22 22zM68 24c0-10 6-18 18-20 0 12-6 19-18 20z"/>',eic:SHIP};
+  function scene(s,i){var q=i/(s.cards.length-1),down={ww1:1,hitler:1,ww2:1,france:1}[s.id];       // the sun sets over the war stories
+    return '<div class="scene" aria-hidden="true"><div class="sol" style="transform:translateY('+Math.round((down?-60+q*175:105-q*170))+'%)"></div><svg viewBox="0 0 132 88" style="left:'+Math.round(4+q*58)+'%">'+ART[s.id]+'</svg></div>';}
+  function arcStory(id){
+    var s=storyOf(id),p=ARC.s[id]||(ARC.s[id]={i:0}),n=s.cards.length;if(p.done&&p.i>=n-1)p.i=0;
+    var order=AD.stories,next=order.slice(order.indexOf(s)+1).concat(order).filter(function(x){return x!==s&&!(ARC.s[x.id]&&ARC.s[x.id].done);})[0];
+    arcade.innerHTML='<div class="av" data-tint="'+s.tint+'">'+abar(s.title)+'<div class="play" id="play" tabindex="0" aria-label="'+esc(s.title)+'">'+
+      s.cards.map(function(c,i){return '<section class="card story-c"><div class="panel">'+scene(s,i)+'<p>'+esc(c.d)+'</p><h2>'+esc(c.h)+'</h2></div><div class="body"><p class="sum">'+esc(c.t)+'</p></div></section>';}).join("")+
+      '<section class="card done"><div class="in"><div class="disc"></div><h2>The end.</h2><p>Try telling this story to someone in one minute. That’s how it sticks.</p><p style="font-size:14px;line-height:20px">Dates checked against: '+esc(s.src)+'.</p>'+
+      '<div class="stack" style="margin-top:24px">'+(next?'<button class="btn main" data-a="next" data-id="'+next.id+'">Next: '+esc(next.title)+'</button>':'')+'<button class="btn quiet" data-a="back">Back to the Arcade</button></div></div></section></div></div>';
+    var bar=arcade.querySelector(".abar"),pl=$("play");bar.insertAdjacentHTML("beforeend",'<div class="progress"><i></i></div>');
+    function mark(){var i=Math.min(n,Math.round(pl.scrollTop/(pl.clientHeight||1)));
+      $("apos").textContent=i<n?(i+1)+" of "+n:"";bar.querySelector(".progress i").style.transform="scaleX("+Math.min(1,(i+1)/n)+")";
+      if(i>=n){if(!p.done){p.done=1;}p.i=n-1;}else p.i=i;p.at=Date.now();arcSave();}
+    pl.scrollTop=p.i*pl.clientHeight;mark();
+    pl.addEventListener("scroll",function(){if(arcRaf)return;arcRaf=true;requestAnimationFrame(function(){arcRaf=false;if(pl.isConnected)mark();});},{passive:true});
+  }
+  function termBody(t){return '<p class="mean">'+esc(t.m)+'</p>'+(t.f?'<div class="formula">'+esc(t.f)+'</div>':'')+'<p class="eg"><b>Example:</b> '+esc(t.e)+'</p>';}
+  function arcSet(id){
+    var s=setOf(id),d=due(s).length,left=fresh(s).length,k=known(s);
+    var line=k||d?k+" of "+s.terms.length+" remembered"+(d?", "+d+" to review.":"."):"See the clue, say the term out loud, then check yourself.";
+    arcade.innerHTML='<div class="av" data-tint="'+s.tint+'">'+abar(s.name)+'<div class="ascroll"><div class="res" style="padding-top:8px;padding-bottom:20px"><p style="margin:0 0 16px">'+line+'</p><button class="btn main" style="width:100%" data-a="flash" data-id="'+s.id+'">'+(d||left?"Practise 10 cards":"Practise anyway")+'</button></div>'+
+      '<div class="find"><label for="gfind">Look up a term</label><input id="gfind" type="search" autocomplete="off" placeholder="For example, '+esc(s.id==="ops"?"EOQ":s.id==="fin"?"slump sale":"CAC")+'"></div><div class="glist" id="glist"></div></div></div>';
+    function list(q){q=q.toLowerCase().trim();var r=s.terms.filter(function(t){return !q||(t.t+" "+t.m+" "+t.q).toLowerCase().indexOf(q)>=0;});
+      r.sort(function(a,b){var x=a.t.toLowerCase().indexOf(q)>=0?0:1,y=b.t.toLowerCase().indexOf(q)>=0?0:1;return q&&x!==y?x-y:a.t.localeCompare(b.t);});
+      $("glist").innerHTML=r.length?r.map(function(t){return '<details><summary>'+esc(t.t)+ic('<path d="M6 9l6 6 6-6"/>')+'</summary><div class="inner">'+termBody(t)+'</div></details>';}).join(""):'<p class="empty">No term matches that. Try a shorter word.</p>';}
+    list("");$("gfind").addEventListener("input",function(){list(this.value);});
+  }
+  function startFlash(id){var s=setOf(id),q=shuffle(due(s)).concat(shuffle(fresh(s))).slice(0,10);
+    if(!q.length)q=shuffle(s.terms.slice()).slice(0,10);
+    FL={id:id,q:q,n:q.length,done:0,hit:0,miss:[],open:false,seen:{}};}
+  function arcFlash(){
+    var s=setOf(FL.id),t=FL.q[0];
+    if(!t){arcade.innerHTML='<div class="av" data-tint="'+s.tint+'">'+abar(s.name)+'<div class="ascroll"><div class="res"><h2>'+FL.hit+' of '+FL.n+' first time.</h2><p>'+(FL.miss.length===1?"This one slipped away. It’ll come back first next time.":FL.miss.length?"These slipped away. They’ll come back first next time.":"Every one. They’ll come back in a few days, just before you’d forget them.")+'</p>'+
+      '<ul class="miss">'+FL.miss.map(function(m){return '<li><b>'+esc(m.t)+'</b><span>'+esc(m.q)+'</span></li>';}).join("")+'</ul><div class="stack" style="margin-top:20px"><button class="btn main" data-a="again" data-id="'+s.id+'">Practise 10 more</button><button class="btn quiet" data-a="back">Done</button></div></div></div></div>';return;}
+    arcade.innerHTML='<div class="av" data-tint="'+s.tint+'">'+abar(s.name,Math.min(FL.n,FL.done+1)+" of "+FL.n)+'<div class="flash">'+
+      (FL.open?'<div class="back"><h2>'+esc(t.t)+'</h2>'+termBody(t)+'</div><div class="foot"><button class="btn quiet" data-a="miss">Missed it</button><button class="btn main" data-a="hit">Got it</button></div>'
+        :'<div class="front"><h2>'+esc(t.q)+'</h2><p>What’s the term? Say it out loud.</p></div><div class="foot"><button class="btn main" data-a="flip">Show the answer</button></div>')+'</div></div>';
+    arcade.querySelector(".abar").insertAdjacentHTML("beforeend",'<div class="progress"><i style="transform:scaleX('+FL.done/FL.n+')"></i></div>');
+  }
+  function grade(ok){
+    var s=setOf(FL.id),t=FL.q.shift(),k=ck(s,t),c=ARC.c[k]||{b:0,d:0},first=!FL.seen[k];FL.seen[k]=1;
+    if(ok){FL.done++;if(first){FL.hit++;c.b=Math.min(5,c.b+1);}else c.b=Math.max(1,c.b);c.d=Date.now()+GAPS[c.b]*864e5-36e5*4;}
+    else{c.b=0;c.d=Date.now();if(first)FL.miss.push(t);FL.q.splice(Math.min(3,FL.q.length),0,t);}
+    ARC.c[k]=c;arcSave();FL.open=false;arcFlash();
+  }
+  function arcDraw(){var v=VIEW[VIEW.length-1];if(v.v==="home")arcHome();else if(v.v==="story")arcStory(v.id);else if(v.v==="set")arcSet(v.id);else arcFlash();}
+  function arcGo(v){VIEW.push(v);try{history.pushState({arc:VIEW.length},"");}catch(e){}arcDraw();}
+  function arcBack(){if(VIEW.length>1){VIEW.pop();arcDraw();}}
+  window.addEventListener("popstate",arcBack);     // the phone's back gesture steps back inside the Arcade
+  function arcOpen(){arcade.hidden=false;hideExplain();closeMenu();reflectMode();if(!AD)arcade.innerHTML='<div class="state">Loading the Arcade…</div>';arcLoad(function(){if(!arcade.hidden)arcDraw();});}
+  function arcClose(){arcade.hidden=true;reflectMode();}
+  $("arcTab").addEventListener("click",function(){if(!arcade.hidden){if(VIEW.length>1)history.go(1-VIEW.length);VIEW=[{v:"home"}];if(AD)arcHome();return;}arcOpen();});
+  arcade.addEventListener("click",function(e){var b=e.target.closest("[data-a]");if(!b)return;var a=b.dataset.a,id=b.dataset.id;
+    if(a==="back")history.back();else if(a==="story")arcGo({v:"story",id:id});else if(a==="set")arcGo({v:"set",id:id});
+    else if(a==="next"){VIEW[VIEW.length-1]={v:"story",id:id};arcDraw();}
+    else if(a==="flash"){startFlash(id);arcGo({v:"flash"});}else if(a==="again"){startFlash(id);arcFlash();}
+    else if(a==="flip"){FL.open=true;arcFlash();}else if(a==="hit")grade(true);else if(a==="miss")grade(false);else if(a==="retry")arcOpen();});
+  function arcKey(e){var p=$("play");if(!p||["ArrowDown","PageDown","ArrowUp","PageUp"," "].indexOf(e.key)<0)return;e.preventDefault();
+    p.scrollBy({top:(e.key==="ArrowUp"||e.key==="PageUp"?-1:1)*p.clientHeight,behavior:CALM?"auto":"smooth"});}
+  setTimeout(function(){arcLoad();},4000);          // fetched early so it also opens without a connection
+
   // ---------- saving ----------
   function showToast(m){toast.textContent=m;toast.classList.add("on");clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("on");},1400);}
   function toggleSave(id){
@@ -614,6 +797,7 @@
     if(b=hit(".t-item,.ipo-row")){goTo(CARDS.findIndex(function(c){return c.id===b.dataset.id;}));return;}
     if(hit("[data-next]")){goTo(AT+1);return;}
     if(hit("[data-quiz]")){startQuiz();return;}
+    if(hit("[data-arcade]")){arcOpen();return;}
     if(b=hit(".save")){toggleSave(b.closest(".card").dataset.id);return;}
     if(hit("#secTrigger")){var o=secMenu.hidden;secMenu.hidden=!o;secTrigger.setAttribute("aria-expanded",String(o));return;}
     if(!hit(".sec-menu"))closeMenu();
@@ -632,16 +816,18 @@
       if(e.key==="Tab"){var f=sheet.querySelectorAll("button:not(:disabled),a[href]"),a=f[0],z=f[f.length-1];
         if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}}
       return;}
-    if(e.target.closest&&e.target.closest("button,a")&&e.key===" ")return;
+    if(e.target.closest&&(e.target.closest("input")||e.target.closest("button,a,summary")&&e.key===" "))return;
+    if(!arcade.hidden){arcKey(e);return;}
     if(e.key==="ArrowDown"||e.key==="PageDown"||e.key===" "){e.preventDefault();goTo(Math.min(CARDS.length-1,AT+1));}
     else if(e.key==="ArrowUp"||e.key==="PageUp"){e.preventDefault();goTo(Math.max(0,AT-1));}
   });
   // Tab bar: switch deck (keeping the date); tapping the current tab goes back to its cover.
   tabbar.addEventListener("click",function(e){var b=e.target.closest("button[data-mode]");if(!b||!BY[b.dataset.mode].length)return;
-    if(b.dataset.mode===MODE){goTo(0);return;}
+    var was=!arcade.hidden;if(was)arcClose();
+    if(b.dataset.mode===MODE){if(!was)goTo(0);return;}
     var date=EDITIONS[CUR]&&EDITIONS[CUR].date;MODE=b.dataset.mode;lsSet("md_mode",MODE);EDITIONS=BY[MODE];
     CUR=Math.max(0,EDITIONS.findIndex(function(x){return x.date===date;}));reflectMode();render();});
-  function reflectMode(){tabbar.querySelectorAll("button[data-mode]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.mode===MODE));});}
+  function reflectMode(){tabbar.querySelectorAll("button[data-mode]").forEach(function(b){b.setAttribute("aria-pressed",String(arcade.hidden&&b.dataset.mode===MODE));});$("arcTab").setAttribute("aria-pressed",String(!arcade.hidden));}
   window.addEventListener("resize",function(){var i=AT;if(i>0)deck.scrollTop=i*deck.clientHeight;});
 
   // ---------- data ----------
