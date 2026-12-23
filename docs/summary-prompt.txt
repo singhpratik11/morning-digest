@@ -8,7 +8,7 @@ RULES - READ FIRST
 
 STEP 1 - In one Bash call run: git pull --rebase origin main; date -u +%Y-%m-%dT%H:%M:%SZ   (keep the output as STARTED)
 
-STEP 2 - Read data/todo.json once. It has {date, items:[{url, deck, section, headline, source, blurb, text}]} and lists only stories that have no summary yet. If items is empty, finish with "Nothing new to summarise." and stop.
+STEP 2 - Read data/todo.json once. It has {date, items:[{url, deck, section, headline, source, blurb, text}]} and lists only stories that have no summary yet. If items is empty, skip STEPS 3 and 4, write {"items": {}} in STEP 5, and still do STEP 6: that marks the summaries as fresh, and the morning top stories depend on it.
 
 STEP 3 - For EVERY item write one summary of 45-60 words in 2-3 plain sentences:
 (1) what happened - who, what, and the key number if the text gives one;
