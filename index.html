@@ -208,7 +208,7 @@
   .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;flex:none}
   .icon .i{width:20px;height:20px}
 
-  /* sheet: saved stories, quiz */
+  /* sheet: saved stories */
   .scrim{position:absolute;inset:0;background:rgba(10,14,34,.55);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
   .scrim.on{opacity:1;pointer-events:auto}
   .sheet{position:absolute;inset:auto 0 0;z-index:21;background:var(--ground);border-radius:24px 24px 0 0;transform:translateY(100%);visibility:hidden;
@@ -223,13 +223,6 @@
   .srow b{display:block;font-weight:600;font-size:17px;line-height:22px}
   .srow small{display:block;font-size:14px;line-height:20px;color:var(--ink-3);margin-top:2px}
   .empty{font-size:16px;line-height:24px;color:var(--ink-3);padding:var(--s2) 0 var(--s8)}
-  .q-n{font-size:14px;line-height:20px;color:var(--ink-3)}
-  .q{font-weight:700;font-size:21px;line-height:27px;letter-spacing:-.01em;margin:var(--s1) 0 var(--s4)}
-  .opt{display:block;width:100%;text-align:left;min-height:52px;padding:var(--s3) var(--s4);border-radius:14px;background:var(--fill);
-    border:2px solid transparent;font-size:16px;line-height:22px;margin-bottom:var(--s2)}
-  .opt.right{border-color:var(--up)}.opt.wrong{border-color:var(--down)}
-  .opt em{display:block;font-style:normal;font-weight:700;font-size:14px}
-  .opt.right em{color:var(--up)}.opt.wrong em{color:var(--down)}
   .sheet .btn{width:100%;margin-top:var(--s2)}
 
   .state{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:var(--s4);text-align:center;padding:var(--s8);font-size:16px;line-height:24px;color:var(--ink-3)}
@@ -411,7 +404,7 @@
   function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
   var GONE={"Case brief":1,"Guesstimate":1,"Framework":1};      // practice lanes in older editions
 
-  // Terms: full name + what it means in plain words. They are underlined in stories, and the quiz draws on them.
+  // Terms: full name + what it means in plain words. They are underlined in stories.
   var TERMS={
     "RBI":["Reserve Bank of India","India's central bank. It sets interest rates, manages the rupee and supervises banks."],
     "SEBI":["Securities and Exchange Board of India","The regulator for India's stock markets, mutual funds and IPOs."],
@@ -518,7 +511,7 @@
   // ---------- cards ----------
   function linkOf(c){return c.kind==="worth"?safeUrl(c.url):(c.links&&c.links[0]?safeUrl(c.links[0].url):"");}
   function srcOf(c){return c.kind==="worth"?(c.source||host(c.url)):(c.links&&c.links[0]?c.links[0].label:"");}
-  // News: cover -> today's 10 -> finish card -> everything else by section. AI and IPOs: cover -> stories -> end.
+  // News: cover -> top stories -> finish card -> everything else by section. AI and IPOs: cover -> stories -> end.
   function toCards(ed){
     var out=[{kind:"cover"}],seen={},brief=[],rest=[];
     function add(list,s){s.items.forEach(function(it){var u=linkOf(it)||it.id;if(seen[u])return;seen[u]=1;
@@ -539,7 +532,6 @@
 
   var TERM_KEYS=Object.keys(TERMS).sort(function(a,b){return b.length-a.length;});
   function termRe(k){return new RegExp("(^|[^A-Za-z0-9&;])("+esc(k).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")(?![A-Za-z0-9]|\\(M\\))");}
-  function termsIn(text){var t=esc(text);return TERM_KEYS.filter(function(k){return termRe(k).test(t);});}
   function rich(s){
     var h=inlineMd(esc(s)),slots=[];
     TERM_KEYS.forEach(function(k){h=h.replace(termRe(k),function(_,pre,w){
@@ -564,11 +556,11 @@
       '<button class="btn quiet save" aria-pressed="'+on+'" aria-label="Save this story">'+IC.bm+'</button></div>';
   }
   function ipoCard(c){
-    var f=ipoFields(c.why),lot=(f["Lot"]||"").match(/^(.*?)\s*\((₹[^)]+)\)$/),type=f["Type"]||"",split=/\+/.test(type);
+    var f=ipoFields(c.why),g=f["GMP"]||"",lot=(f["Lot"]||"").match(/^(.*?)\s*\((₹[^)]+)\)$/),type=f["Type"]||"",split=/\+/.test(type);
     function row(k,v,small){return v?'<div><dt>'+k+'</dt><dd>'+esc(v)+(small?'<small>'+esc(small)+'</small>':'')+'</dd></div>':"";}
     return '<div class="body"><p class="meta'+(/today/i.test(f["Status"])?' today':'')+'">'+esc(f["Status"]||"")+'</p><h2 class="hl">'+esc(c.headline)+'</h2>'+
       (f["Industry"]?'<p class="ind">'+esc(f["Industry"])+'</p>':'')+
-      '<div class="big2"><div><div class="k"><button class="term" data-term="GMP">GMP</button></div>'+(f.gv?'<div class="v">'+esc(f.gv)+'</div><div class="x">'+pct(f.gp)+' over price</div>':'<div class="v na">Not quoted yet</div>')+'</div>'+
+      '<div class="big2"><div><div class="k"><button class="term" data-term="GMP">GMP</button></div>'+(f.gv?'<div class="v">'+esc(f.gv)+'</div><div class="x">'+pct(f.gp)+' over price</div>':'<div class="v na">'+(/could not/i.test(g)?"Couldn’t read it":"Not quoted yet")+'</div>')+'</div>'+
       '<div><div class="k">Subscribed</div>'+(f.sv?'<div class="v">'+esc(f.sv)+'</div><div class="x">'+esc(f.sa)+'</div>':'<div class="v na">'+(/^opens/i.test(f["Status"])?"Not open yet":"No figure yet")+'</div>')+'</div></div>'+
       '<dl class="facts">'+row("Price band",f["Price band"])+row("One lot",lot?lot[2]:f["Lot"],lot?lot[1]:"")+row("Bidding",f["Dates"])+row("Listing",f["Listing"])+
         row("Issue size",f["Size"])+row("Type",split?type.replace(/^fresh/,"Fresh").replace(/ \+ /," + "):type.charAt(0).toUpperCase()+type.slice(1))+'</dl>'+
@@ -615,13 +607,13 @@
       var iso=isoOf(d),on=DAYS[iso];return '<li class="'+(on?"on ":"")+(iso===isoOf(now)?"now":"")+'"><i></i><span>'+n+(on?'<span hidden> finished</span>':'')+'</span></li>';}).join("")+'</ul>';
   }
   function doneCard(c){
-    return '<div class="in"><div class="disc"></div><h2>That’s today’s '+c.total+'.</h2><p>You know what’s going on. Put the phone down, or pick a story.</p>'+weekHTML()+
-      '<div class="stack"><button class="btn main" data-arcade>Open a story in the Arcade</button><button class="btn quiet" data-quiz>Quiz me on 3 terms</button>'+(c.more?'<button class="btn quiet" data-next>Browse '+c.more+' more</button>':'')+'</div></div>';
+    return '<div class="in"><div class="disc"></div><h2>That’s the news that matters.</h2><p>You know what’s going on. You can put the phone down.</p>'+weekHTML()+
+      ''+(c.more?'<div class="stack"><button class="btn quiet" data-next>Browse '+c.more+' more</button></div>':'')+'</div>';
   }
   function endCard(){
     var d=EDITIONS[CUR].deck;
-    return '<div class="in"><div class="disc"></div><h2>'+(d==="ipo"?"That’s every IPO.":"Nothing left to read.")+'</h2><p>'+(d==="ipo"?"GMP and subscription figures update through the day.":"New stories arrive every few hours. Your next set of 10 is ready tomorrow morning.")+'</p>'+
-      '<div class="stack" style="margin-top:24px">'+(d==="ipo"?"":'<button class="btn main" data-arcade>Open a story in the Arcade</button><button class="btn quiet" data-quiz>Quiz me on 3 terms</button>')+'<button class="btn quiet" data-go="0">Back to the start</button></div></div>';
+    return '<div class="in"><div class="disc"></div><h2>'+(d==="ipo"?"That’s every IPO.":d==="ai"?"That’s all the AI news.":"Nothing left to read.")+'</h2><p>'+(d==="ipo"?"GMP and subscription figures update through the day.":d==="ai"?"New stories arrive every few hours.":"New stories arrive every few hours. Tomorrow’s top stories are ready in the morning.")+'</p>'+
+      '<div class="stack" style="margin-top:24px"><button class="btn quiet" data-go="0">Back to the start</button></div></div>';
   }
   function cardHTML(c,i){
     var cls=c.kind==="cover"?"cover":c.kind==="done"||c.kind==="end"?"done":c.deck==="ipo"?"ipo":"story";
@@ -641,7 +633,7 @@
     if(!EDITIONS.length)return;
     CARDS=toCards(EDITIONS[CUR]);
     deck.innerHTML=CARDS.map(cardHTML).join("");
-    FILTERS=[];CARDS.forEach(function(c,i){if(!c.group)return;var l=c.group==="brief"?"Today’s "+c.total:c.chip,p=FILTERS[FILTERS.length-1];
+    FILTERS=[];CARDS.forEach(function(c,i){if(!c.group)return;var l=c.group==="brief"?"Top stories":c.chip,p=FILTERS[FILTERS.length-1];
       if(p&&p.label===l)p.n++;else FILTERS.push({label:l,idx:i,n:1});});
     secMenu.innerHTML=FILTERS.map(function(f){return '<button class="sec-item" data-go="'+f.idx+'"><span>'+esc(f.label)+'</span><span>'+f.n+'</span></button>';}).join("");
     deck.hidden=false;state.hidden=true;deck.scrollTop=0;fit();AT=-1;track();
@@ -682,27 +674,7 @@
         '<button class="icon" data-remove aria-label="Remove from saved">'+IC.x+'</button></div>';}).join("")
       :'<p class="empty">Nothing saved yet. Tap the bookmark on a story to keep it here. Saved stories stay on this phone.</p>';
   }
-  // Quiz: three terms, taken first from the stories in this edition.
-  var QUIZ;
   function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
-  function startQuiz(){
-    var pool=shuffle(termsIn(CARDS.map(function(c){return c.group&&c.deck!=="ipo"?c.headline+" "+(c.why||""):"";}).join(" ")));
-    shuffle(TERM_KEYS.slice()).forEach(function(k){if(pool.length<3&&pool.indexOf(k)<0)pool.push(k);});
-    QUIZ={keys:pool.slice(0,3),i:0,score:0};openSheet("Quick quiz");askQuiz();
-  }
-  function askQuiz(){
-    if(QUIZ.i>=QUIZ.keys.length){sheetList.innerHTML='<p class="q">'+QUIZ.score+' of '+QUIZ.keys.length+' right.</p><p class="empty" style="padding-bottom:8px">Any underlined word in a story explains itself when you tap it.</p><button class="btn main" data-close>Done</button>';return;}
-    var k=QUIZ.keys[QUIZ.i],opts=shuffle([k].concat(shuffle(TERM_KEYS.filter(function(x){return x!==k;})).slice(0,2)));
-    sheetList.innerHTML='<p class="q-n">Question '+(QUIZ.i+1)+' of '+QUIZ.keys.length+'</p><p class="q">What is '+esc(k)+'?</p>'+
-      opts.map(function(o){return '<button class="opt" data-opt="'+esc(o)+'">'+esc(TERMS[o][1])+'</button>';}).join("");
-  }
-  function answer(b){
-    var k=QUIZ.keys[QUIZ.i],ok=b.dataset.opt===k;if(ok)QUIZ.score++;
-    sheetList.querySelectorAll(".opt").forEach(function(o){o.disabled=true;if(o.dataset.opt===k){o.classList.add("right");o.insertAdjacentHTML("afterbegin","<em>"+(ok?"Correct: ":"Right answer: ")+esc(TERMS[k][0])+"</em>");}
-      else if(o===b){o.classList.add("wrong");o.insertAdjacentHTML("afterbegin","<em>That’s "+esc(o.dataset.opt)+"</em>");}});
-    sheetList.insertAdjacentHTML("beforeend",'<button class="btn main" data-qnext>'+(QUIZ.i<QUIZ.keys.length-1?"Next question":"See score")+'</button>');
-    sheetList.querySelector("[data-qnext]").focus({preventScroll:true});sheetList.scrollTop=9999;
-  }
 
   // ---------- Arcade ----------
   // Stories (data/arcade/stories.json) remember the card you stopped on. Glossary cards (glossary.json) ask for
@@ -848,16 +820,12 @@
     if(b=hit("[data-go]")){closeMenu();goTo(+b.dataset.go);return;}
     if(b=hit(".t-item,.ipo-row")){goTo(CARDS.findIndex(function(c){return c.id===b.dataset.id;}));return;}
     if(hit("[data-next]")){goTo(AT+1);return;}
-    if(hit("[data-quiz]")){startQuiz();return;}
-    if(hit("[data-arcade]")){arcOpen();return;}
     if(b=hit(".save")){toggleSave(b.closest(".card").dataset.id);return;}
     if(hit("#secTrigger")){var o=secMenu.hidden;secMenu.hidden=!o;secTrigger.setAttribute("aria-expanded",String(o));return;}
     if(!hit(".sec-menu"))closeMenu();
   });
   sheetList.addEventListener("click",function(e){var b;
     if(b=e.target.closest("[data-remove]")){toggleSave(b.closest(".srow").dataset.id);renderSaved();return;}
-    if(b=e.target.closest(".opt")){answer(b);return;}
-    if(e.target.closest("[data-qnext]")){QUIZ.i++;askQuiz();return;}
     if(e.target.closest("[data-close]"))closeSheet();
   });
   $("openSaved").addEventListener("click",function(){renderSaved();openSheet("Saved");});

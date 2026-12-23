@@ -7,3 +7,4 @@ node_modules/
 .claude/
 __pycache__/
 *.pyc
+data/new_summaries.json

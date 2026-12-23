@@ -53,8 +53,10 @@ BUCKET_ORDER = [
     ("Sports", 6),
 ]
 
-# "Today's 10": the short edition that opens the News tab (build_digest.build_brief). It is chosen
-# once a day, from the morning stories that have full summaries, and then stays put.
+# Top stories that open the News tab (build_digest.build_brief): every story the summary run scored 4 or 5
+# out of 5, so the number changes with the news. These two are only guard rails for odd days.
+BRIEF_MIN, BRIEF_MAX = 5, 15
+# Used only when a summary run gave no scores.
 BRIEF_QUOTA = [("World", 2), ("India", 2), ("Business & markets", 3),
                ("Marketing & sales", 1), ("Startups & tech", 1), ("Sports", 1)]
 

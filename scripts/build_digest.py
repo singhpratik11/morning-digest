@@ -12,6 +12,7 @@ import re
 import sys
 import html
 import time
+import unicodedata
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -19,7 +20,7 @@ from datetime import datetime, timezone, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from feeds import (FEEDS, BUCKET_ORDER, LLM_ORDER, AI_ORDER, AI_FEEDS, AI_RSS_ORDER,  # noqa: E402
-                   MIN_ITEMS, BRIEF_QUOTA, IPO_LIST_URL, IPO_GMP_URL, IPO_ORDER)
+                   MIN_ITEMS, BRIEF_QUOTA, BRIEF_MIN, BRIEF_MAX, IPO_LIST_URL, IPO_GMP_URL, IPO_ORDER)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "digests.json")
@@ -27,7 +28,8 @@ DECK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "deck_worth_know
 NEWS_LLM = os.path.join(ROOT, "data", "news_llm.json")   # written by the 07:00 IST cloud routine
 AI_LLM = os.path.join(ROOT, "data", "ai_llm.json")       # written by the 07:30 IST AI routine
 POOL = os.path.join(ROOT, "data", "pool.json")            # article text for the morning summary run
-SUMMARIES = os.path.join(ROOT, "data", "summaries.json")  # written by the 07:15 IST summary routine
+TODO = os.path.join(ROOT, "data", "todo.json")            # the pool stories that still need a summary
+SUMMARIES = os.path.join(ROOT, "data", "summaries.json")  # written by the summary routine (scripts/merge_summaries.py)
 MAX_EDITIONS = 21
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -357,8 +359,10 @@ def short_date(d):
 
 
 def ipo_gmp(today):
-    # {ipo_key: (rupees, percent)} from ipomarket's GMP tables. Columns are found by their HEADING, so a
-    # layout change gives "not quoted yet" instead of another column's number shown as the GMP.
+    # {ipo_key: (rupees, percent)} from ipomarket's GMP tables, or {ipo_key: None} for a row that is there
+    # but could not be read. Columns are found by their HEADING, so a layout change never shows another
+    # column's number as the GMP. The price cell of an open issue also holds a note ("₹15 updated 13h ago"),
+    # so only the start of the cell has to be the price.
     raw = fetch(IPO_GMP_URL)
     page = raw.decode("utf-8", "ignore").replace("<!-- -->", "") if raw else ""
     out = {}
@@ -375,9 +379,12 @@ def ipo_gmp(today):
         for cells in rows[1:]:
             if len(cells) != len(head):
                 continue
-            g = re.fullmatch(r"([+\u2212-]?)\s*\u20b9\s*([+\u2212-]?)([\d,]+(?:\.\d+)?)", cells[c_gmp])
-            p = re.fullmatch(r"([+\u2212-]?)([\d.]+)\s*%", cells[c_pct])
+            g = re.match(r"([+\u2212-]?)\s*\u20b9\s*([+\u2212-]?)([\d,]+(?:\.\d+)?)(?=\s+[A-Za-z(]|\s*$)", cells[c_gmp])
+            p = re.match(r"([+\u2212-]?)(\d+(?:\.\d+)?)\s*%(?=\s|$)", cells[c_pct])
             if not g or not p:
+                if re.search(r"\d", cells[c_gmp]):         # a figure we failed to read, not an empty cell
+                    out[ipo_key(cells[c_name])] = None
+                    log("  ! GMP: could not read", repr(cells[c_gmp]), "for", cells[c_name])
                 continue
             upd = re.match(r"(\d{1,2}) ([A-Za-z]{3})", cells[c_upd]) if c_upd is not None else None
             if upd and MON.get(upd.group(2).lower()):      # skip quotes nobody has refreshed for 3+ days
@@ -456,8 +463,10 @@ def ipo_card(url, name, status, today, gmps):
     parts.append("**Price band:** " + price)
     parts.append("**Lot:** " + lot_txt)
     gmp = next((v for k, v in gmps.items() if k and (k.startswith(ipo_key(name)[:8]) or
-                                                     ipo_key(name).startswith(k[:8]))), None)
-    if gmp is None:
+                                                     ipo_key(name).startswith(k[:8]))), 0)
+    if gmp is None or not gmps:                             # our failure, so do not call it "not quoted"
+        parts.append("**GMP:** could not be read")
+    elif not gmp:
         parts.append("**GMP:** not quoted yet")
     else:
         parts.append("**GMP:** %s₹%s (%+.1f%% est. listing, unofficial)"
@@ -509,7 +518,7 @@ def build_ipos(now):
             if c:
                 cards.append(c)
         cards.sort(key=lambda c: (c[0], c[1]))
-        log("IPOs:", len(cards), "| GMP quotes:", len(gmps))
+        log("IPOs:", len(cards), "| GMP quotes:", sum(1 for v in gmps.values() if v))
         return {"Open now": [c[2] for c in cards if c[0] == 0],
                 "Upcoming": [c[2] for c in cards if c[0] == 1]}
     except Exception as e:  # noqa: BLE001
@@ -634,9 +643,10 @@ def build_markdown(buckets, now, order, overview=None, mix=NEWS_MIX):
 
 
 # --- Story summaries -----------------------------------------------------------------
-# Feeds mostly carry a one-sentence blurb. The morning builds also save each story's article
-# text to data/pool.json; a short cloud run at 07:15 IST (no web access) turns that into
-# data/summaries.json, and every build uses those summaries in place of the blurbs.
+# Feeds mostly carry a one-sentence blurb. Every build also saves each story's article
+# text to data/pool.json and lists the ones still without a summary in data/todo.json. A short cloud
+# run (no web access) writes a summary and an importance score, 1 to 5, for each story on that list,
+# and every build uses them. Prompt: docs/summary-prompt.txt.
 BOILER = re.compile(r"(?i)cookie|subscri|sign up|newsletter|copyright|all rights reserved|follow us|"
                     r"javascript|video can ?not be played|listen \d|ai narration|catch all the|"
                     r"download the app|also read|click here|whatsapp|unlock these|advertisement")
@@ -659,7 +669,7 @@ def deck_items(buckets, order):
             for it in buckets.get(b, [])[:cap] if it.get("url")]
 
 
-def write_pool(now, news, ai):
+def write_pool(now, news, ai, summ):
     try:
         prev = {x["url"]: x.get("text", "") for x in json.load(open(POOL, encoding="utf-8")).get("items", [])}
     except Exception:  # noqa: BLE001
@@ -685,6 +695,12 @@ def write_pool(now, news, ai):
         json.dump({"date": now.strftime("%Y-%m-%d"), "builtAt": now.strftime("%Y-%m-%d %H:%M IST"),
                    "items": items}, f, ensure_ascii=False, indent=1)
         f.write("\n")
+    todo = [{k: x[k] for k in ("url", "deck", "section", "headline", "source", "blurb", "text")}
+            for x in items if not summ.get("items", {}).get(x["url"]) or x["url"] not in summ.get("scores", {})]
+    with open(TODO, "w", encoding="utf-8") as f:
+        json.dump({"date": now.strftime("%Y-%m-%d"), "items": todo}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    log("To summarise:", len(todo))
     log("Pool:", len(items), "stories,", fetched, "articles fetched,",
         sum(1 for x in items if x["text"]), "with text.")
 
@@ -697,51 +713,152 @@ def title_words(s):
     return {w for w in re.findall(r"[a-z0-9]{3,}", s.lower()) if w not in STOP}
 
 
-def build_brief(now, prev):
-    # "Today's 10": BRIEF_QUOTA stories from the pool that the morning run summarised. Stories that
-    # several outlets are covering rank first, then ones with a photo. Once today's brief exists it is
-    # kept as it is, so finishing it means you are finished. Returns markdown, or None before the run.
-    if prev:
-        return prev
+# Words too common in headlines to show that two stories are the same one.
+GENERIC = set("the and for with from that this into over after says will have been their amid what about more than "
+              "your new how why who are was were its his her not but can may out all india indian "
+              "court high supreme crore lakh government govt centre raises raised minister chief said year years day days today "
+              "first round funding led million billion percent case police man woman held bags gets plans plan launch launches "
+              "launched market markets company companies deal set sale sales news brand brands top best world state states two "
+              "three four five six delhi mumbai ahead against under between during before since live updates people series win "
+              "wins won beat match final cup test icc bcci odi t20i cricket election elections poll polls bjp congress modi "
+              "trump president prime ceo bank stock stocks share shares ipo dies dead death died aged killed singer iconic "
+              "report reports could would should has had now one time make made just being them they year's 2025 2026 2027".split())
+
+
+def story_words(s):
+    # Specific words of a text: accents folded (Mainrōse = Mainrose), possessives and generic words dropped.
+    s = unicodedata.normalize("NFKD", str(s or "").lower())
+    s = re.sub(r"['\u2019]s\b", "", "".join(c for c in s if not unicodedata.combining(c)))
+    return [w for w in re.findall(r"[a-z0-9]{3,}|\s|[^a-z0-9\s]", s) if w not in GENERIC]
+
+
+def same_story(a, b):
+    # Two outlets on one event. Strict on purpose: hiding a different story is worse than showing a repeat.
+    if a.get("source") == b.get("source"):
+        return False
+    ta, tb = story_words(a["headline"]), story_words(b["headline"])
+    wa, wb = ({w for w in t if w.isalnum()} for t in (ta, tb))
+    both = wa & wb
+    if len(both) < 2:
+        return False
+    def pairs(t):
+        return {(t[i], t[i + 2]) for i in range(len(t) - 2) if t[i + 1] == " " and t[i] in both and t[i + 2] in both}
+    n = len(both) - len(pairs(ta) & pairs(tb))          # "Jensen Huang" or "Saudi Arabia" is one clue, not two
+    share = len(both) / min(len(wa), len(wb))
+    if n >= 3 and share >= .34:
+        return True
+    ba, bb = ({w for w in story_words(x["headline"] + " " + (x.get("body") or "")) if w.isalnum()} for x in (a, b))
+    return n >= 2 and share >= .4 and len((ba & bb) - both) >= 3
+
+
+STORY_RE = re.compile(r"^\*\*(.+?)\*\*\s*(.*?)\s*\[([^\]]+)\]\(([^)]+)\)", re.M)
+
+
+def stories_in(md):
+    # The stories in an edition's markdown, as {headline, body, source, url}.
+    return [dict(zip(("headline", "body", "source", "url"), m)) for m in STORY_RE.findall(md or "")]
+
+
+def read_summaries():
     try:
         d = json.load(open(SUMMARIES, encoding="utf-8"))
         made = datetime.strptime(str(d.get("generatedAt", ""))[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+        return d, made
+    except Exception:  # noqa: BLE001
+        return {}, None
+
+
+def brief_markdown(picks, now, start=None):
+    # Most important first, so a section heading may come up more than once.
+    lines = [start.rstrip(), ""] if start else [
+        "# %s, %d %s %d" % (WEEKDAYS[now.weekday()], now.day, MONTHS[now.month], now.year), "",
+        "**%d picks**, fresh as of %02d:%02d IST." % (len(picks), now.hour, now.minute), ""]
+    last = None
+    for x in picks:
+        if x["section"] != last:
+            lines += ["## " + x["section"], ""]
+            last = x["section"]
+        lines += ["**%s** %s [%s](%s)%s" % (x["headline"], x["body"], x["source"], x["url"],
+                                            " ![](%s)" % x["img"] if x.get("img") else ""), ""]
+    return "\n".join(lines).strip() + "\n"
+
+
+def build_brief(now, prev, yesterday=None):
+    # The top stories that open the News tab: everything the summary run scored 4 or 5 out of 5, best first,
+    # each event once. There is no fixed number; BRIEF_MIN and BRIEF_MAX only catch odd days. Once today's
+    # list exists, finishing it means you are finished, so later runs add only stories scored 5.
+    # Returns markdown, or None before the morning run.
+    d, made = read_summaries()
+    if not made or made.astimezone(IST).date() != now.date():
+        return prev
+    try:
         pool = [x for x in json.load(open(POOL, encoding="utf-8"))["items"] if x["deck"] == "news"]
     except Exception:  # noqa: BLE001
-        return None
-    if made.astimezone(IST).date() != now.date():
-        return None
-    summ = d.get("items") or {}
-    words = {x["url"]: title_words(x["headline"]) for x in pool}
+        return prev
+    summ, scores = d.get("items") or {}, d.get("scores") or {}
+    ready = [dict(x, body=clean_text(summ[x["url"]], 700), score=scores.get(x["url"], 0))
+             for x in pool if len(summ.get(x["url"], "").split()) >= 18]
 
-    def score(x):
-        others = {y["source"] for y in pool if y["source"] != x["source"]
-                  and len(words[x["url"]] & words[y["url"]]) >= 3}
-        return (len(others), bool(x.get("img")))
-    buckets, total = {}, 0
-    for section, quota in BRIEF_QUOTA:
-        ready = [x for x in pool if x["section"] == section and len(summ.get(x["url"], "").split()) >= 25]
-        ready.sort(key=score, reverse=True)          # stable: feed order breaks ties
-        chosen, used = [], set()
-        for x in ready:                              # one per outlet first, so one paper can't fill a section
-            if len(chosen) < quota and x["source"] not in used:
-                chosen.append(x)
-                used.add(x["source"])
-        chosen += [x for x in ready if x not in chosen][:quota - len(chosen)]
-        buckets[section] = [{"headline": x["headline"], "body": clean_text(summ[x["url"]], 700),
-                             "source": x["source"], "url": x["url"], "img": x.get("img", "")} for x in chosen]
-        total += len(chosen)
-    if total < 6:
+    def outlets(x):
+        return len({y["source"] for y in pool if same_story(x, dict(y, body=y.get("blurb")))})
+
+    if prev:
+        have = stories_in(prev)
+        late = [x for x in ready if x["score"] >= 5 and all(x["url"] != h["url"] and not same_story(x, h) for h in have)]
+        late = pick_once(late, 3)
+        if late:
+            log("Added to the top stories:", [x["headline"][:60] for x in late])
+        return brief_markdown(late, now, prev) if late else prev
+
+    old = {x["url"] for x in stories_in(yesterday)}
+    ready = [x for x in ready if x["url"] not in old]
+    ready.sort(key=lambda x: (x["score"], outlets(x)), reverse=True)     # stable: feed order breaks ties
+    if any(x["score"] for x in ready):
+        picks = pick_once([x for x in ready if x["score"] >= 4], BRIEF_MAX)
+        if len(picks) < BRIEF_MIN:
+            picks = pick_once(ready, BRIEF_MIN)
+    else:                                                    # a run without scores: a few from each section
+        picks = []
+        for section, quota in BRIEF_QUOTA:
+            picks = pick_once([x for x in ready if x["section"] == section], len(picks) + quota, picks)
+    if len(picks) < BRIEF_MIN:
         return None
-    log("Today's brief:", total, "stories chosen.")
-    return build_markdown(buckets, now, BRIEF_QUOTA)[0]
+    log("Top stories:", len(picks))
+    return brief_markdown(picks, now)
+
+
+def pick_once(items, limit, start=()):
+    out = list(start)
+    for x in items:
+        if len(out) < limit and not any(same_story(x, y) for y in out):
+            out.append(x)
+    return out
+
+
+def tidy_deck(buckets, order, summ, scores, brief=None):
+    # One card per event across the whole deck (the version with a summary wins), and inside each section
+    # the summarised stories first, most important on top.
+    lead, taken = stories_in(brief), []
+    in_brief = {x["url"] for x in lead}
+    every = [(b, it) for b, _ in order for it in buckets.get(b, [])]
+    every.sort(key=lambda p: (p[1]["url"] in in_brief, bool(summ.get(p[1]["url"])), scores.get(p[1]["url"], 0),
+                              bool(p[1].get("img"))), reverse=True)
+    drop = set()
+    for _, it in every:
+        if it["url"] not in in_brief and any(same_story(it, y) for y in lead + taken):
+            drop.add(id(it))
+        else:
+            taken.append(it)
+    for b, _ in order:
+        keep = [it for it in buckets.get(b, []) if id(it) not in drop]
+        keep.sort(key=lambda it: (bool(summ.get(it["url"])), scores.get(it["url"], 0)), reverse=True)
+        buckets[b] = keep
+    return len(drop)
 
 
 def load_summaries(now):
-    try:
-        d = json.load(open(SUMMARIES, encoding="utf-8"))
-        made = datetime.strptime(str(d.get("generatedAt", ""))[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
-    except Exception:  # noqa: BLE001
+    d, made = read_summaries()
+    if not made:
         return {}
     if now - made > timedelta(hours=36):
         log("  summaries.json is older than 36h - using the feed blurbs.")
@@ -782,11 +899,15 @@ def main():
     except Exception:  # noqa: BLE001
         editions = []
     # Choose the brief before the pool is rewritten: the summaries belong to the pool as it stands.
-    brief = build_brief(now, next((e.get("brief") for e in editions if e.get("date") == date), None))
-    # Every build saves article text for the 07:15 summary run. (It used to be only 04:00-09:00, but
-    # GitHub delays scheduled runs, so the summaries were often written for the day before.)
-    write_pool(now, deck_items(buckets, order), deck_items(ai_buckets, ai_order))
-    log("Summaries used:", apply_summaries(load_summaries(now), buckets, ai_buckets))
+    brief = build_brief(now, next((e.get("brief") for e in editions if e.get("date") == date), None),
+                        next((e.get("brief") for e in editions if e.get("date") != date), None))
+    # Every build saves article text for the next summary run, whenever that is: GitHub delays scheduled runs.
+    done, summ = read_summaries()[0], load_summaries(now)
+    write_pool(now, deck_items(buckets, order), deck_items(ai_buckets, ai_order), done)
+    log("Summaries used:", apply_summaries(summ, buckets, ai_buckets))
+    scores = done.get("scores") or {}
+    log("Repeats dropped:", tidy_deck(buckets, order, summ, scores, brief), "news,",
+        tidy_deck(ai_buckets, ai_order, summ, scores), "AI")
     markdown, total = build_markdown(buckets, now, order, overview)
 
     story_count = sum(min(len(buckets.get(b, [])), cap)
