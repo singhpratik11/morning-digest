@@ -71,6 +71,10 @@
   .hud{transition:opacity .15s ease-out}.hud.off{visibility:hidden;opacity:0}
   .sec-trigger{display:flex;align-items:center;gap:var(--s1);height:44px;padding:0 var(--s3);font-weight:700;font-size:16px;color:var(--ink)}
   .sec-trigger .i{width:18px;height:18px;color:var(--ink-3)}
+  .home{width:44px;height:44px;flex:none;display:grid;place-items:center;transition:transform .2s cubic-bezier(.16,1,.3,1)}
+  .home svg{width:30px;height:30px;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+  .home:active{transform:scale(.88);transition-duration:.1s}
+  .home + .sec-trigger{padding-left:var(--s1);margin-right:auto}
   .pos{font-size:14px;font-weight:500;color:var(--ink-3);padding:0 var(--s3)}
   .progress{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--line)}
   .progress i{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:var(--amber);transition:transform .25s ease}
@@ -397,6 +401,8 @@
 <div class="statusbar" aria-hidden="true"></div>
 <div class="app" id="app">
   <header class="hud off" id="hud">
+    <button class="home" id="home" aria-label="Back to all stories"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><clipPath id="r"><rect width="1024" height="1024" rx="230"/></clipPath><g clip-path="url(#r)"><defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4678"/><stop offset="1" stop-color="#6b7ab3"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#ga)"/><g transform="translate(0 -23)"><path d="M262 520a250 250 0 0 1 500 0z" fill="#f6b04a"/>
+<g fill="#fffdf8"><rect x="172" y="572" width="680" height="62" rx="31"/><rect x="172" y="686" width="520" height="62" rx="31"/><rect x="172" y="800" width="340" height="62" rx="31"/></g></g></g></svg></button>
     <button class="sec-trigger" id="secTrigger" aria-haspopup="true" aria-expanded="false"><span id="secCurrent"></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M5 12h14"/></svg></button>
     <span class="pos" id="pos"></span>
     <div class="progress"><i id="progressFill"></i></div>
@@ -740,6 +746,18 @@
     GHOST=function(){a.onfinish=a.oncancel=null;deck.scrollTo({top:i*deck.clientHeight});track();g.remove();};
     g.addEventListener("pointerdown",endGhost);a.onfinish=a.oncancel=endGhost;
   }
+  // Back to the cover: the card shrinks into its row there, or fades if the cover doesn't list it.
+  function goHome(){
+    endGhost();var i=AT,c=CARDS[i],src=deck.children[i];if(i<1)return;
+    if(CALM||!deck.animate||!src){deck.scrollTo({top:0});track();return;}
+    var g=document.createElement("div");g.className="ghost";g.setAttribute("aria-hidden","true");g.style.pointerEvents="none";g.appendChild(src.cloneNode(true));
+    app.appendChild(g);deck.scrollTo({top:0});track();
+    var row=c.id&&Array.prototype.filter.call(deck.children[0].querySelectorAll(".t-item,.ipo-row"),function(r){return r.dataset.id===c.id&&r.offsetHeight;})[0],list=row&&row.closest(".ipo-list");
+    if(list){var d=row.getBoundingClientRect(),b=list.getBoundingClientRect();if(d.bottom>b.bottom)list.scrollTop+=d.bottom-b.bottom;}
+    var a=row?anim(g,[{clipPath:"inset(0px 0px 0px 0px round 0px)",opacity:1},{opacity:1,offset:.5},{clipPath:cut(within(row)),opacity:0}],300)
+      :anim(g,[{opacity:1,transform:"none"},{opacity:0,transform:"scale(.96)"}],200);
+    GHOST=function(){a.onfinish=a.oncancel=null;g.remove();};a.onfinish=a.oncancel=endGhost;
+  }
   // Swaps the whole deck sideways: dir 1 comes in from the right, -1 from the left.
   function slideTo(dir,change){
     endGhost();var cur=deck.children[Math.max(0,AT)];
@@ -763,7 +781,7 @@
     hud.classList.toggle("off",!c.group);
     if(c.group){
       var f=0;FILTERS.forEach(function(x,k){if(x.idx<=i)f=k;});
-      $("secCurrent").textContent=FILTERS[f].label;roll($("pos"),c.n+" of "+c.total);
+      $("secCurrent").textContent=FILTERS[f].label;roll($("pos"),c.n+" of "+c.total);$("home").setAttribute("aria-label",MODE==="ipo"?"Back to all IPOs":MODE==="ai"?"Back to the AI cover":"Back to the News cover");
       $("progressFill").style.transform="scaleX("+c.n/c.total+")";
       Array.prototype.forEach.call(secMenu.children,function(b,k){b.classList.toggle("active",k===f);});
       // read = on screen for a second and a half
@@ -1006,6 +1024,7 @@
     if(b=hit("[data-day]")){var by=+b.dataset.day;slideTo(-by,function(){CUR=Math.max(0,Math.min(EDITIONS.length-1,CUR+by));render();});return;}
     if(b=hit("[data-go]")){closeMenu();goTo(+b.dataset.go);return;}
     if(b=hit(".t-item,.ipo-row")){openFrom(b,CARDS.findIndex(function(c){return c.id===b.dataset.id;}));return;}
+    if(hit("#home")){closeMenu();goHome();return;}
     if(hit("[data-next]")){goTo(AT+1);return;}
     if(b=hit(".save")){toggleSave(b.closest(".card").dataset.id);return;}
     if(hit("#secTrigger")){var o=!secMenu.classList.contains("on");secMenu.classList.toggle("on",o);secTrigger.setAttribute("aria-expanded",String(o));return;}
@@ -1033,7 +1052,7 @@
   // Tab bar: switch deck (keeping the date); tapping the current tab goes back to its cover.
   tabbar.addEventListener("click",function(e){var b=e.target.closest("button[data-mode]");if(!b||!BY[b.dataset.mode].length)return;
     var was=!arcade.hidden;if(was)arcClose();
-    if(b.dataset.mode===MODE){if(!was)goTo(0);return;}
+    if(b.dataset.mode===MODE){if(!was)goHome();return;}
     var date=EDITIONS[CUR]&&EDITIONS[CUR].date,ord=["news","ai","ipo"];
     slideTo(was||ord.indexOf(b.dataset.mode)<ord.indexOf(MODE)?-1:1,function(){MODE=b.dataset.mode;lsSet("md_mode",MODE);EDITIONS=BY[MODE];
       CUR=Math.max(0,EDITIONS.findIndex(function(x){return x.date===date;}));reflectMode();render();});});
